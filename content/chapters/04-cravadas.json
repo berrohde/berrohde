@@ -1,0 +1,523 @@
+{
+  "id": "cap4",
+  "ordem": 4,
+  "titulo": "Cravadas",
+  "subtitulo": "Peixe preso no anzol",
+  "professor": "fischer",
+  "icone": "📌",
+  "conjuntoProblemas": "cap4",
+  "aulas": [
+    {
+      "id": "c4-a1",
+      "titulo": "Cravada absoluta",
+      "resumo": "A peça que não pode mexer porque o rei está atrás.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Cravada! É quando uma peça não pode se mexer porque, atrás dela, tem uma peça mais importante. Peixe preso no anzol. E quando a peça de trás é o rei, a gente chama de absoluta.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/8/8/1b6/2N5/8/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "b4",
+              "para": "e1",
+              "cor": "vermelho"
+            }
+          ],
+          "casas": [
+            {
+              "casa": "c3",
+              "cor": "amarelo"
+            }
+          ],
+          "texto": "O bispo preto em b4 olha para o rei em e1. O cavalo em c3 está no meio. Se ele sair, o rei fica em xeque. Por isso é proibido: o jogo nem deixa tu mover o cavalo.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Cravada absoluta: a peça cravada nem pode mover, é lance ilegal. Boa notícia: se o adversário está cravado, tu pode atacar a peça à vontade, porque ela não foge.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/3n4/8/8/8/8/8/4KB2 w - - 0 1",
+          "texto": "Crava o cavalo preto no rei. Onde tu moveria?",
+          "corretos": [
+            "Bb5"
+          ],
+          "dica": "O bispo precisa ficar na mesma diagonal do cavalo e do rei preto.",
+          "erroComum": "Mexer o bispo para uma casa que não está alinhada com o rei. Tem que ser a diagonal b5-e8.",
+          "feedback": {
+            "acerto": "Cravou! O cavalo agora é só enfeite.",
+            "erro": "A diagonal b5-c6-d7-e8 liga o bispo ao rei, com o cavalo no meio."
+          },
+          "setas": [
+            {
+              "de": "f1",
+              "para": "b5",
+              "cor": "verde"
+            }
+          ],
+          "conceito": true
+        },
+        {
+          "tipo": "fala",
+          "texto": "Agora o pulo do gato: com a peça cravada, tu soma atacantes. Ela não pode fugir nem se defender direito.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/3n4/8/1B6/8/8/8/3QK3 w - - 0 1",
+          "texto": "O cavalo está cravado. Onde tu moveria?",
+          "corretos": [
+            "Bxd7+",
+            "Qxd7+"
+          ],
+          "dica": "O cavalo está atacado por duas peças tuas. O rei defende, mas sozinho.",
+          "erroComum": "Pensar que o cavalo está defendido pelo rei. O rei não pode capturar uma peça protegida.",
+          "feedback": {
+            "acerto": "Cavalo preso e capturado. Peixe no anzol!",
+            "erro": "O cavalo em d7 é atacado pelo bispo e pela dama; o rei sozinho não dá conta."
+          },
+          "setas": [
+            {
+              "de": "b5",
+              "para": "d7",
+              "cor": "vermelho"
+            },
+            {
+              "de": "d1",
+              "para": "d7",
+              "cor": "vermelho"
+            }
+          ]
+        },
+        {
+          "tipo": "fala",
+          "texto": "Agora é prática. Procura peças adversárias alinhadas com o rei.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap4",
+          "tema": "cravada-absoluta",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c4-a2",
+      "titulo": "Cravada relativa",
+      "resumo": "A peça pode mexer, mas aí perde algo mais valioso.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Cravada relativa é parecida, mas a peça de trás não é o rei: é uma peça valiosa, tipo a dama. A peça da frente PODE mexer. Mas aí tu leva a de trás.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "3qk3/8/5n2/6B1/8/8/8/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "g5",
+              "para": "d8",
+              "cor": "vermelho"
+            }
+          ],
+          "casas": [
+            {
+              "casa": "f6",
+              "cor": "amarelo"
+            }
+          ],
+          "texto": "O bispo em g5 crava o cavalo em f6 contra a dama em d8. O cavalo pode se mexer, mas a dama fica pendurada.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "fen": "3qk3/8/5n2/6B1/8/8/8/4K3 b - - 0 1",
+          "lances": [
+            "Nd5",
+            "Bxd8"
+          ],
+          "texto": "Se o cavalo sair, o bispo leva a dama. Quem tenta fugir paga caro.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "É por isso que se chama relativa: só vale a pena cravar quando a peça de trás vale mais do que a da frente.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/4q3/5n2/8/8/8/3B4/3Q2K1 w - - 0 1",
+          "texto": "Crava o cavalo contra a dama. Onde tu moveria?",
+          "corretos": [
+            "Bg5"
+          ],
+          "dica": "A diagonal precisa passar pelo cavalo e acabar na dama preta.",
+          "erroComum": "Escolher uma casa fora da diagonal e7-f6-g5. O bispo precisa estar alinhado.",
+          "feedback": {
+            "acerto": "Cravou o cavalo contra a dama. Hmpf, nada mal.",
+            "erro": "g5, f6 e e7 estão na mesma diagonal. Bg5 crava o cavalo contra a dama."
+          },
+          "setas": [
+            {
+              "de": "d2",
+              "para": "g5",
+              "cor": "verde"
+            }
+          ],
+          "conceito": true
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "3qk3/8/5n2/6B1/4P3/8/8/4K3 w - - 0 1",
+          "texto": "O cavalo está cravado contra a dama. Como tu aproveita?",
+          "corretos": [
+            "e5"
+          ],
+          "dica": "Ataca o cavalo com um peão. Ele não pode fugir sem perder a dama.",
+          "erroComum": "Capturar o cavalo com o bispo. Dá troca de peças, quando o peão ganha uma peça inteira.",
+          "feedback": {
+            "acerto": "Boa! O cavalo está atacado e não pode ir embora.",
+            "erro": "O peão em e5 ataca o cavalo. Se o cavalo sair, o bispo leva a dama."
+          },
+          "setas": [
+            {
+              "de": "e4",
+              "para": "e5",
+              "cor": "verde"
+            }
+          ]
+        },
+        {
+          "tipo": "fala",
+          "texto": "Resumindo: absoluta é proibido mover. Relativa é permitido, mas custa caro. Nos dois casos, a peça fica imobilizada na prática.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap4",
+          "tema": "cravada-relativa",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c4-a3",
+      "titulo": "Como explorar uma cravada",
+      "resumo": "Atacar a peça cravada e ganhar material.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Cravou? Agora vem a parte boa: atacar a peça cravada. Ela não foge e não se defende direito. É só adicionar atacantes até o anzol pegar.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/4n3/8/8/1B6/8/8/3KR3 w - - 0 1",
+          "setas": [
+            {
+              "de": "e1",
+              "para": "e8",
+              "cor": "vermelho"
+            },
+            {
+              "de": "b4",
+              "para": "e7",
+              "cor": "verde"
+            }
+          ],
+          "casas": [
+            {
+              "casa": "e7",
+              "cor": "amarelo"
+            }
+          ],
+          "texto": "O cavalo em e7 está cravado pela torre. O bispo em b4 também olha para ele. Quem defende o cavalo? Só o rei.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/4n3/8/8/1B6/8/8/3KR3 w - - 0 1",
+          "texto": "O cavalo está cravado e atacado duas vezes. Onde tu moveria?",
+          "corretos": [
+            "Bxe7",
+            "Rxe7+"
+          ],
+          "dica": "O rei não pode capturar uma peça protegida. Quem protege a casa e7?",
+          "erroComum": "Mexer o rei ou fazer outro lance, e deixar o cavalo preso respirar.",
+          "feedback": {
+            "acerto": "Cravada explorada. Cavalo no anzol, jantar servido.",
+            "erro": "A torre e o bispo atacam e7, e o rei preto não pode capturar de volta."
+          },
+          "conceito": true
+        },
+        {
+          "tipo": "fala",
+          "texto": "Outra ideia: ataque com peão. Peça cravada atacada por peão é peça perdida.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/4b3/8/3P4/8/8/3KR3 w - - 0 1",
+          "texto": "O bispo preto está cravado na coluna e. Onde tu moveria?",
+          "corretos": [
+            "d5",
+            "Rxe6+"
+          ],
+          "dica": "O bispo cravado não consegue sair da coluna e. Ataca ele.",
+          "erroComum": "Fazer um lance qualquer. O bispo está preso: cada lance que tu perde é um lance que ele não aproveita.",
+          "feedback": {
+            "acerto": "ISSO! O bispo nem pode se mexer. Foi pescaria pura.",
+            "erro": "d5 ataca o bispo por um peão, e ele não pode sair da coluna sem expor o rei. Ou captura com a torre."
+          },
+          "setas": [
+            {
+              "de": "d4",
+              "para": "d5",
+              "cor": "verde"
+            }
+          ]
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/1p6/2n5/1B6/3P4/8/8/4K3 w - - 0 1",
+          "texto": "O cavalo está cravado pelo bispo e protegido pelo peão. Onde tu moveria?",
+          "corretos": [
+            "d5"
+          ],
+          "dica": "Cavalo cravado não pode fugir. Ataca ele com algo que valha menos.",
+          "erroComum": "Capturar com Bxc6+: o peão recaptura e a troca fica igual.",
+          "errosEspecificos": [
+            {
+              "lance": "Bxc6+",
+              "texto": "Bxc6+ bxc6 e ficou tudo igual. O jeito de lucrar é atacar o cavalo com um peão: ele não pode fugir."
+            }
+          ],
+          "feedback": {
+            "acerto": "Peão atacando peça cravada. É material de graça.",
+            "erro": "O peão em d5 ataca o cavalo. Ele está cravado e não pode fugir. Tu ganha a peça."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Aprendeu? Peça cravada é peça parada. Ataca com algo mais barato e deixa o anzol trabalhar.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Antes de mexer, sempre olha: tem alguma peça adversária alinhada com o rei dele? Se tiver, tu já ganhou.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap4",
+          "tema": "cravada-explorar",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c4-a4",
+      "titulo": "Como criar uma cravada",
+      "resumo": "Procurar a linha certa e cravar com bispo, torre ou dama.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Agora tu no anzol. Cravar é achar uma peça adversária alinhada com o rei (ou com uma peça maior) e colocar um bispo, uma torre ou uma dama na mesma linha.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/4n3/8/8/8/8/8/3K3R w - - 0 1",
+          "setas": [
+            {
+              "de": "h1",
+              "para": "e1",
+              "cor": "verde"
+            },
+            {
+              "de": "e1",
+              "para": "e8",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "A torre pode ir para e1. Dali ela olha a coluna e: o cavalo preto fica entre ela e o rei. Cravado.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/4n3/8/8/8/8/8/3K3R w - - 0 1",
+          "texto": "Crava o cavalo com a torre. Onde tu moveria?",
+          "corretos": [
+            "Re1"
+          ],
+          "dica": "A torre precisa ir para a mesma coluna do rei e do cavalo.",
+          "erroComum": "Mover a torre para uma fileira. A cravada pede a coluna e.",
+          "feedback": {
+            "acerto": "Cavalo cravado! Agora ele só atrapalha o rei.",
+            "erro": "Re1: a torre fica na coluna e, o cavalo em e7 no meio e o rei em e8 atrás."
+          },
+          "setas": [
+            {
+              "de": "h1",
+              "para": "e1",
+              "cor": "verde"
+            }
+          ],
+          "conceito": true
+        },
+        {
+          "tipo": "fala",
+          "texto": "Cuidado com o óbvio: antes de cravar, olha se a tua peça cravadora não é capturada. Cravar com a peça pendurada é dar presente.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/4q3/5n2/8/8/8/3B4/3Q2K1 w - - 0 1",
+          "texto": "Crava, com uma casa segura. Onde tu moveria?",
+          "corretos": [
+            "Bg5"
+          ],
+          "dica": "A diagonal d2-g5 pega o cavalo e a dama.",
+          "erroComum": "Escolher uma casa fora da diagonal. Cravar é questão de alinhamento.",
+          "feedback": {
+            "acerto": "Cravada relativa. O cavalo não pode ir embora sem trazer a dama junto.",
+            "erro": "Bg5 fica na diagonal do cavalo e da dama pretas."
+          },
+          "conceito": true
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/3n4/8/8/8/8/4B3/4K3 w - - 0 1",
+          "texto": "Agora o bispo. Crava o cavalo contra o rei. Onde tu moveria?",
+          "corretos": [
+            "Bb5"
+          ],
+          "dica": "O bispo precisa ficar na diagonal que liga o cavalo ao rei.",
+          "erroComum": "Escolher uma casa que ataca o cavalo mas não está alinhada com o rei.",
+          "conceito": true,
+          "feedback": {
+            "acerto": "Cravada! O cavalo não pode mais sair da diagonal.",
+            "erro": "Bb5 coloca o bispo na diagonal b5-e8: o cavalo em d7 fica entre o bispo e o rei."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Cravar é isso: achar o alinhamento. Peça do adversário, tua peça longa e o rei (ou a dama) atrás.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Perfeito. Agora treina: procura sempre uma peça alinhada com algo mais valioso.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap4",
+          "tema": "cravada-absoluta",
+          "quantidade": 4,
+          "inicio": 5
+        }
+      ]
+    },
+    {
+      "id": "c4-a5",
+      "titulo": "Como escapar de uma cravada",
+      "resumo": "Quando a peça cravada é tua: três saídas.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Agora tu no anzol. Sentiu o puxão? Tem três jeitos de escapar: capturar quem crava, tirar o rei (ou a peça de trás) da linha, ou colocar uma peça no meio.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/8/8/1b6/2N5/8/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "b4",
+              "para": "e1",
+              "cor": "vermelho"
+            }
+          ],
+          "casas": [
+            {
+              "casa": "c3",
+              "cor": "amarelo"
+            }
+          ],
+          "texto": "O cavalo branco em c3 está cravado pelo bispo em b4. Ele não pode mover. Tu precisa agir no resto do tabuleiro.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "animar",
+          "fen": "4k3/8/8/8/1b6/2N5/8/4K3 b - - 0 1",
+          "lances": [
+            "Bxc3+"
+          ],
+          "texto": "Se tu ignora, o bispo captura o cavalo, e ainda dá xeque. Foi a cravada cobrando a conta.",
+          "expressao": "triste"
+        },
+        {
+          "tipo": "fala",
+          "texto": "O melhor jeito é capturar quem crava. Se tu tem um peão ou uma peça que ataca o bispo, usa.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/8/8/1b6/P1N5/8/4K3 w - - 0 1",
+          "texto": "O cavalo está cravado. Onde tu moveria?",
+          "corretos": [
+            "axb4"
+          ],
+          "dica": "Um peão ataca o bispo cravador.",
+          "erroComum": "Mexer o rei para fugir da cravada. Dá certo, mas deixa o cavalo ser atacado depois.",
+          "feedback": {
+            "acerto": "Isso! Capturou o bispo e ganhou uma peça.",
+            "erro": "O peão em a3 ataca b4. Axb4 ganha o bispo e acaba com a cravada."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Se não dá para capturar, tira o rei da linha. A peça cravada volta a ser livre.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/8/8/1b6/2N5/8/4K3 w - - 0 1",
+          "texto": "Tira o rei da diagonal da cravada.",
+          "corretos": [
+            "Kd1",
+            "Ke2",
+            "Kf1",
+            "Kf2"
+          ],
+          "dica": "O bispo ataca a diagonal b4-e1. Tira o rei dela.",
+          "erroComum": "Escolher d2, que também é atacada pelo bispo.",
+          "feedback": {
+            "acerto": "Livre! O cavalo volta a respirar.",
+            "erro": "Escolhe uma casa fora da diagonal do bispo b4. d2 também é atacada."
+          }
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap4",
+          "tema": "cravada-escapar",
+          "quantidade": 5
+        }
+      ]
+    }
+  ]
+}

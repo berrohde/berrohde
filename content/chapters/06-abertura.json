@@ -1,0 +1,479 @@
+{
+  "id": "cap6",
+  "ordem": 6,
+  "titulo": "Abertura e desenvolvimento",
+  "subtitulo": "Montar a casa com calma",
+  "professor": "torre",
+  "icone": "🏰",
+  "conjuntoProblemas": "cap6",
+  "passaBastao": "Cansei de tanta tática! Agora é com o {{torre}}, que gosta de casa bem montada. Escuta ele, que ele tem razão, e raramente reclama.",
+  "aulas": [
+    {
+      "id": "c6-a1",
+      "titulo": "O centro manda",
+      "resumo": "Por que os peões do centro importam tanto.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Bem-vindo de volta. Toda casa começa com a fundação. No xadrez, a fundação é o centro: as casas e4, d4, e5 e d5.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "casas": [
+            {
+              "casa": "d4",
+              "cor": "azul"
+            },
+            {
+              "casa": "e4",
+              "cor": "azul"
+            },
+            {
+              "casa": "d5",
+              "cor": "azul"
+            },
+            {
+              "casa": "e5",
+              "cor": "azul"
+            }
+          ],
+          "texto": "Estas quatro casas azuis são o coração do tabuleiro. Quem controla elas tem espaço para as peças e domina o jogo.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Da casa do centro, as peças alcançam os dois lados. Nas casas das bordas, elas perdem força. Um cavalo no centro vê oito casas. Na borda, só quatro.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "lances": [
+            "e4",
+            "e5",
+            "d4",
+            "exd4",
+            "Nf3"
+          ],
+          "texto": "Os dois primeiros lances ocupam o centro. Depois as brancas oferecem um peão e jogam o cavalo, para recuperar o centro com vantagem de desenvolvimento.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "texto": "Tu começa a partida. Onde tu moveria?",
+          "corretos": [
+            "e4",
+            "d4"
+          ],
+          "dica": "Abre com um peão central. Qual deixa a dama e o bispo respirarem?",
+          "erroComum": "Começar com um peão da borda, como a4 ou h4. Eles não ajudam a ocupar o centro nem a desenvolver peças.",
+          "feedback": {
+            "acerto": "Boa. O peão no centro abre caminho para o bispo e a dama.",
+            "erro": "Os melhores primeiros lances são e4 ou d4: peão no centro."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "O centro não é só ocupar. Também é controlar: peças que olham para essas casas, mesmo de longe.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/8/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+          "texto": "As pretas responderam e5. Onde tu moveria para continuar bem?",
+          "corretos": [
+            "Nf3",
+            "Nc3",
+            "Bc4"
+          ],
+          "dica": "Desenvolve uma peça que olhe para o centro.",
+          "erroComum": "Mover o mesmo peão de novo ou mexer um peão da borda. Falta ainda sair com as peças.",
+          "feedback": {
+            "acerto": "Isso! Uma peça nova entra em jogo, olhando para o centro.",
+            "erro": "Boas opções: Nf3 (ataca e5), Nc3 ou Bc4. Todas põem uma peça em jogo."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Perfeito. Agora tu treina o que fazer logo nos primeiros lances.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap6",
+          "tema": "centro",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": "c6-a2",
+      "titulo": "Desenvolver as peças",
+      "resumo": "Cavalos e bispos primeiro, para a obra andar.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Desenvolver é tirar as peças da fileira de trás e colocá-las para jogar. Peça no canto é como pedreiro dormindo na obra: não ajuda.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "casas": [
+            {
+              "casa": "b1",
+              "cor": "verde"
+            },
+            {
+              "casa": "g1",
+              "cor": "verde"
+            },
+            {
+              "casa": "c1",
+              "cor": "amarelo"
+            },
+            {
+              "casa": "f1",
+              "cor": "amarelo"
+            }
+          ],
+          "texto": "Os cavalos (verde) e os bispos (amarelo) são as primeiras peças a sair. Cavalo para a frente, bispo para fora da cerca dos peões.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "lances": [
+            "e4",
+            "e5",
+            "Nf3",
+            "Nc6",
+            "Bc4",
+            "Nf6",
+            "Nc3",
+            "Bc5"
+          ],
+          "texto": "Olha o ritmo de um jogo bem montado: peão central, cavalos para fora, bispos para a diagonal boa. Cada lance põe uma peça a trabalhar.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Regra de ouro: cada lance, uma peça nova. Evita mexer a mesma peça duas vezes e, no começo, evita gastar lances com peões da borda.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+          "texto": "Tu é as pretas. As brancas atacam e5. Onde tu moveria?",
+          "corretos": [
+            "Nc6",
+            "Nf6",
+            "d6"
+          ],
+          "dica": "Defende o peão ou desenvolve uma peça que o proteja.",
+          "erroComum": "Fazer um lance de peão da borda e deixar e5 sem proteção.",
+          "feedback": {
+            "acerto": "Boa! Defendeu e desenvolveu ao mesmo tempo.",
+            "erro": "Nc6 defende e5 e desenvolve. Nf6 e d6 também são boas."
+          }
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+          "texto": "Tu é as brancas. Que peça tu desenvolve agora?",
+          "corretos": [
+            "Bc4",
+            "Bb5",
+            "Nc3",
+            "d4"
+          ],
+          "dica": "Bispo ou cavalo, olhando para o centro.",
+          "erroComum": "Mover a dama cedo ou fazer um lance de peão sem propósito. Vamos desenvolver primeiro.",
+          "feedback": {
+            "acerto": "Perfeito. Mais uma peça trabalhando.",
+            "erro": "Bc4, Bb5 ou Nc3 são desenvolvimentos clássicos."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Desenvolve com calma, tijolo por tijolo. O ataque depois vem sozinho.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap6",
+          "tema": "desenvolver",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c6-a3",
+      "titulo": "Roque: rei em segurança",
+      "resumo": "Esconder o rei e ativar a torre em um lance.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "O rei é a peça que não pode cair. Uma fortaleza bem feita protege o rei. O roque é o lance que constrói essa fortaleza.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 6 5",
+          "setas": [
+            {
+              "de": "e1",
+              "para": "g1",
+              "cor": "verde"
+            },
+            {
+              "de": "h1",
+              "para": "f1",
+              "cor": "verde"
+            }
+          ],
+          "texto": "No roque, o rei anda duas casas para o lado e a torre pula para o outro lado dele. Dois movimentos num só.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "O-O"
+          ],
+          "texto": "Pronto: o rei foi para g1, escondido atrás dos peões, e a torre foi para f1, já pronta para jogar.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Para roquear: nem rei nem torre podem ter se mexido, não pode ter peça entre eles, e o rei não pode estar em xeque, nem passar ou chegar numa casa atacada.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "r1bqk2r/pppp1ppp/2n2n2/2b1p3/2B1P3/2N2N2/PPPP1PPP/R1BQK2R w KQkq - 6 5",
+          "texto": "O rei ainda está no meio. Onde tu moveria?",
+          "corretos": [
+            "O-O"
+          ],
+          "dica": "Tira o rei do centro e ativa a torre num lance só.",
+          "erroComum": "Continuar mexendo peças e deixar o rei no centro. Quando as colunas abrirem, ele fica exposto.",
+          "feedback": {
+            "acerto": "Roque! Rei em segurança e torre no jogo.",
+            "erro": "Todas as peças menores já saíram. É a hora do roque curto, O-O."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "O roque curto (O-O) é mais comum: o rei vai para g1 (ou g8). O longo (O-O-O) leva o rei para c1 (ou c8).",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "r1bqk2r/ppp2ppp/2np1n2/2b1p3/2B1P3/2NP1N2/PPP2PPP/R1BQK2R w KQkq - 0 6",
+          "texto": "Mais uma vez, o rei no meio. Onde tu moveria?",
+          "corretos": [
+            "O-O"
+          ],
+          "dica": "O espaço entre rei e torre está livre.",
+          "erroComum": "Adiar o roque por um lance qualquer de peão. Isso dá tempo ao adversário.",
+          "feedback": {
+            "acerto": "Isso! Fundação pronta.",
+            "erro": "Com as peças fora e sem xeque, O-O é o melhor lance."
+          }
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap6",
+          "tema": "roque",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c6-a4",
+      "titulo": "Armadilhas de iniciante",
+      "resumo": "Iscas comuns no começo do jogo.",
+      "duracaoMin": 4,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Muitos jogos acabam nos primeiros lances por causa de armadilhas. Uma obra sem inspeção desaba. Vamos conhecer as mais comuns.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "animar",
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "lances": [
+            "f3",
+            "e5",
+            "g4",
+            "Qh4#"
+          ],
+          "texto": "O mate do louco: as brancas enfraquecem a diagonal do rei com f3 e g4, e a dama preta dá mate em dois lances. Nunca abre a casa do rei assim.",
+          "expressao": "triste"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Primeira armadilha: não enfraquece a diagonal do rei. Peões f e g jogados cedo abrem a porta para a dama adversária.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "lances": [
+            "e4",
+            "e5",
+            "Nf3",
+            "Nc6",
+            "Bc4",
+            "Nd4",
+            "Nxe5",
+            "Qg5",
+            "Nxf7",
+            "Qxg2",
+            "Rf1",
+            "Qxe4+",
+            "Be2",
+            "Nf3#"
+          ],
+          "texto": "Essa é a armadilha Blackburne: as pretas oferecem o peão e5 com Nd4. Se as brancas pegarem com Nxe5?, a dama preta vai para g5 e ataca g2 e e4 ao mesmo tempo. Resultado: mate com o cavalo em f3. Peão de graça no começo do jogo é, quase sempre, isca.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "r1bqkbnr/pppp1ppp/8/4p3/2BnP3/5N2/PPPP1PPP/RNBQK2R w KQkq - 4 4",
+          "casas": [
+            {
+              "casa": "e5",
+              "cor": "amarelo"
+            },
+            {
+              "casa": "d4",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "Foco nessa posição: o peão e5 parece de graça, mas o cavalo em d4 está lá de propósito. O certo para as brancas é Nxd4 exd4, e tudo fica equilibrado. Repara como a jogada gulosa vira problema.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+          "texto": "As brancas atacam o peão e5. Qual é a defesa mais natural? Onde tu moveria?",
+          "corretos": [
+            "Nc6",
+            "d6",
+            "Nf6",
+            "Bd6"
+          ],
+          "dica": "Defende o peão e5 com uma peça ou um peão. Evita as iscas que parecem atacar mas deixam algo para trás.",
+          "erroComum": "Jogar Qf6 ou Qe7 sem necessidade: a dama sai cedo e perde tempo.",
+          "feedback": {
+            "acerto": "Boa defesa. Sem isca nenhuma.",
+            "erro": "Nc6, d6 ou Nf6 defendem e5 sem arriscar nada."
+          },
+          "conceito": true
+        },
+        {
+          "tipo": "fala",
+          "texto": "Regra de ouro: o peão que está de graça no começo do jogo muitas vezes é isca. Pergunta: o que eu perco se eu pegar?",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap6",
+          "tema": "armadilha",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c6-a5",
+      "titulo": "O que evitar na abertura",
+      "resumo": "Dama cedo, mexer a mesma peça e outros vícios.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Última aula do capítulo. Falemos do que NÃO fazer. Primeiro erro: sair com a dama cedo demais.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "lances": [
+            "e4",
+            "e5",
+            "Nf3",
+            "Nc6",
+            "Nc3",
+            "Qf6",
+            "Nd5",
+            "Qd6",
+            "d4"
+          ],
+          "texto": "A dama preta saiu cedo e agora corre de um lado para o outro. As brancas ganham tempo com cada ameaça.",
+          "expressao": "triste"
+        },
+        {
+          "tipo": "fala",
+          "texto": "A dama é muito valiosa. Se ela sai cedo, qualquer peça menor a ataca, e ela perde tempo fugindo. Deixa ela guardada até o meio do jogo.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "rnb1kbnr/pppp1ppp/5q2/4p3/4P3/2N2N2/PPPP1PPP/R1BQKB1R w KQkq - 3 4",
+          "texto": "A dama preta saiu cedo. Onde tu moveria para ganhar tempo?",
+          "corretos": [
+            "Nd5",
+            "d4",
+            "Bc4"
+          ],
+          "dica": "Ataca a dama com uma peça menor, desenvolvendo ao mesmo tempo.",
+          "erroComum": "Fazer um lance passivo e deixar a dama preta em paz.",
+          "feedback": {
+            "acerto": "Boa! Ataca e desenvolve, sem perder tempo.",
+            "erro": "Nd5 e d4 atacam a dama e desenvolvem. Bc4 também é um bom lance."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Segundo erro: mexer a mesma peça várias vezes. Cada lance deve trazer uma peça nova. Mexer o cavalo três vezes é perder dois lances.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "rnbqkbnr/pppp1ppp/8/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R b KQkq - 1 2",
+          "texto": "Qual lance desenvolve uma peça nova, sem mexer a mesma de novo?",
+          "corretos": [
+            "Nc6",
+            "Nf6",
+            "d6"
+          ],
+          "dica": "Não mexe o peão e5 de novo. Traz uma peça nova.",
+          "erroComum": "Jogar e4 de novo com um peão já mexido ou fazer lances de borda.",
+          "feedback": {
+            "acerto": "Perfeito. Uma peça nova a cada lance.",
+            "erro": "Nc6 e Nf6 trazem um cavalo novo, e d6 liberta o bispo."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Fecha com chave de ouro: centro, desenvolver, roque. Nessa ordem, quase sempre. A obra começa bem e o rei fica seguro.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap6",
+          "tema": "dama-cedo",
+          "quantidade": 5
+        }
+      ]
+    }
+  ]
+}

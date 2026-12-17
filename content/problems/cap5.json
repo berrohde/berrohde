@@ -1,0 +1,582 @@
+{
+ "id": "cap5",
+ "capitulo": 5,
+ "problemas": [
+  {
+   "id": "c5-descoberto-15",
+   "fen": "4b1r1/1p3pkp/2p1p3/4qpQ1/8/R5P1/P4PBK/8 b - - 0 1",
+   "lances": [
+    "g7f8"
+   ],
+   "aceitos": [
+    "g7h8"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 760,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O rei sai de g7 e abre a linha da torre em g8, que passa a atacar a dama em g5. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-07",
+   "fen": "1rb3k1/2p1br1p/8/p3P3/3P2P1/P1PQ1p2/q1PKB3/3R1R2 b - - 0 1",
+   "lances": [
+    "f3e2"
+   ],
+   "aceitos": [
+    "e7g5"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 790,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O peão sai de f3 e abre a linha da torre em f7, que passa a atacar a torre em f1. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-16",
+   "fen": "1qk5/1pbb4/pr6/P3Np2/2QN4/2P5/1P2B1R1/R4K1r w - - 0 1",
+   "lances": [
+    "f1f2"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 790,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O rei sai de f1 e abre a linha da torre em a1, que passa a atacar a torre em h1. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-02",
+   "fen": "2q5/3kp3/r1bp4/p1P3Q1/1p1B4/PP3PNp/7P/2R2RK1 w - - 0 1",
+   "lances": [
+    "c5d6"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 800,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O peão sai de c5 e abre a linha da torre em c1, que passa a atacar o bispo em c6. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-10",
+   "fen": "5r1r/p1pk2b1/1p4P1/5P1p/P2p4/3Pqb2/1PP1BQP1/R4RK1 w - - 0 1",
+   "lances": [
+    "f2e3"
+   ],
+   "aceitos": [
+    "e2f3"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 800,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "A dama sai de f2 e abre a linha da torre em f1, que passa a atacar o bispo em f3. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-09",
+   "fen": "r5k1/pp2q1p1/8/b1n1p2p/3BB1b1/P2P2P1/5r1P/R1K4R b - - 0 1",
+   "lances": [
+    "e5d4"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 810,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O peão sai de e5 e abre a linha da dama em e7, que passa a atacar o bispo em e4. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-17",
+   "fen": "r3k1r1/ppp2p1p/2b1p3/4p3/2P2P2/4Qn2/PP3KPP/3R2R1 w q - 0 1",
+   "lances": [
+    "g2f3"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 810,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O peão sai de g2 e abre a linha da torre em g1, que passa a atacar a torre em g8. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-03",
+   "fen": "2r2rk1/pp1nBpp1/1q1p4/3Pp2p/6n1/2N3P1/PPN1P1BP/R2Q1RK1 w - - 0 1",
+   "lances": [
+    "e2e3"
+   ],
+   "aceitos": [
+    "g1h1"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 820,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O peão sai de e2 e abre a linha da dama em d1, que passa a atacar o cavalo em g4. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-12",
+   "fen": "1rb1k2r/3n2pp/8/2bPpp2/2N5/2Q3PB/PP2PP1P/R1BR2K1 w - - 0 1",
+   "lances": [
+    "c4e5"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 820,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O cavalo sai de c4 e abre a linha da dama em c3, que passa a atacar o bispo em c5. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-13",
+   "fen": "rq1r2k1/p3ppb1/R1n4p/3NP1pP/1p1P4/1P1Q1N1b/1PP2P2/2B1R1K1 w - - 0 1",
+   "lances": [
+    "f3g5"
+   ],
+   "aceitos": [
+    "a6c6"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 820,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O cavalo sai de f3 e abre a linha da dama em d3, que passa a atacar o bispo em h3. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-05",
+   "fen": "2kr1b1r/1bpnqp2/1p4Pp/6B1/QpPp4/5NP1/P3PPB1/R3K2R b KQ - 0 1",
+   "lances": [
+    "h6g5"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 840,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O peão sai de h6 e abre a linha da torre em h8, que passa a atacar a torre em h1. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-06",
+   "fen": "r3k3/p1q1pPb1/Pppn1n2/4N3/1P1Pp2r/2N2BpP/R1P5/2B1K1R1 b q - 0 1",
+   "lances": [
+    "d6f7"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 840,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O cavalo sai de d6 e abre a linha da dama em c7, que passa a atacar o cavalo em e5. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-11",
+   "fen": "r6r/1p1b1k1p/pq2p1P1/3pb3/nP1Nn3/P3B2Q/2P1BPP1/1R2K2R b K - 0 1",
+   "lances": [
+    "h7g6"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 840,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O peão sai de h7 e abre a linha da torre em h8, que passa a atacar a dama em h3. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-14",
+   "fen": "r1bqk2r/pp3p1p/2n1pp2/2b5/3N4/2P1B3/PP3PPP/R2QKB1R w KQkq - 0 1",
+   "lances": [
+    "d4c6"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 840,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O cavalo sai de d4 e abre a linha do bispo em e3, que passa a atacar o bispo em c5. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-18",
+   "fen": "r2qr1k1/1p1NRp1p/2p3p1/p2n1BBn/3P3Q/P4b1P/1P3PP1/R5K1 w - - 0 1",
+   "lances": [
+    "e7f7"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 840,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "A torre sai de e7 e abre a linha do bispo em g5, que passa a atacar a dama em d8. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-20",
+   "fen": "rn1qk2r/pppbbppp/3p4/3PP3/2B2Bn1/2P2N2/PP2Q1PP/RN2K2R w KQkq - 0 1",
+   "lances": [
+    "e5d6"
+   ],
+   "aceitos": [
+    "e5e6"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 840,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O peão sai de e5 e abre a linha da dama em e2, que passa a atacar o bispo em e7. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-04",
+   "fen": "1bb1k2r/rpq3pp/4pn2/p1p1N3/N1Pp1B2/1P1P4/P3QPPP/3RR1K1 w - - 0 1",
+   "lances": [
+    "e5d7"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 850,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O cavalo sai de e5 e abre a linha do bispo em f4, que passa a atacar a dama em c7. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-19",
+   "fen": "rnbq1rk1/pp2b1pp/4p3/2p2p1P/2PPB3/2P2N2/P1Q2PP1/R1B1K2R b KQ - 0 1",
+   "lances": [
+    "f5e4"
+   ],
+   "temas": [
+    "descoberto"
+   ],
+   "rating": 850,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O peão sai de f5 e abre a linha da torre em f8, que passa a atacar o cavalo em f3. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-01",
+   "fen": "r2qkb1r/pp2pp1p/8/2p1n1p1/3p2b1/3B1N1N/PPPP1PPP/R1BQK2R w KQkq - 0 1",
+   "lances": [
+    "f3e5"
+   ],
+   "temas": [
+    "descoberto",
+    "descoberto-mix"
+   ],
+   "rating": 860,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O cavalo sai de f3 e abre a linha da dama em d1, que passa a atacar o bispo em g4. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-descoberto-08",
+   "fen": "r1bqkb1r/pp3pnp/2p1p1p1/3np1N1/P2PN3/4B3/1PP1BPPP/R2Q1RK1 w kq - 0 1",
+   "lances": [
+    "d4e5"
+   ],
+   "temas": [
+    "descoberto",
+    "descoberto-mix"
+   ],
+   "rating": 870,
+   "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
+   "explicacao": "O peão sai de d4 e abre a linha da dama em d1, que passa a atacar o cavalo em d5. São duas ameaças de uma vez: ataque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-06",
+   "fen": "5r1k/R4p2/8/1P5p/1bP1b2P/p1n5/8/4K3 b - - 0 1",
+   "lances": [
+    "c3b5"
+   ],
+   "temas": [
+    "xeque-descoberto"
+   ],
+   "rating": 780,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o cavalo para b5, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-05",
+   "fen": "2r5/1Q1bkpp1/8/2p2P2/pP1q3P/P5p1/2K5/8 b - - 0 1",
+   "lances": [
+    "c5b4"
+   ],
+   "temas": [
+    "xeque-descoberto"
+   ],
+   "rating": 790,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o peão para b4, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-10",
+   "fen": "3rk3/1pq2p2/p1p1bB2/P7/5pr1/4P3/1PP1R2K/R5Q1 b - - 0 1",
+   "lances": [
+    "f4f3"
+   ],
+   "aceitos": [
+    "f4e3"
+   ],
+   "temas": [
+    "xeque-descoberto"
+   ],
+   "rating": 790,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o peão para f3, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-01",
+   "fen": "b4r2/p4kpp/8/4R3/1P3p2/P2Kbq1P/5P2/5R2 b - - 0 1",
+   "lances": [
+    "e3d4"
+   ],
+   "temas": [
+    "xeque-descoberto"
+   ],
+   "rating": 800,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o bispo para d4, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-03",
+   "fen": "5k1r/4r1q1/p1p5/1p3B2/5Q2/4P3/PP4PP/1KR5 w - - 0 1",
+   "lances": [
+    "f5e6"
+   ],
+   "temas": [
+    "xeque-descoberto"
+   ],
+   "rating": 800,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o bispo para e6, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-07",
+   "fen": "3q1r2/5ppk/p3r2N/4p3/1P1P4/8/4RP2/R5KQ w - - 0 1",
+   "lances": [
+    "h6f7"
+   ],
+   "temas": [
+    "xeque-descoberto"
+   ],
+   "rating": 800,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o cavalo para f7, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-04",
+   "fen": "1r6/2pk4/4p3/pp2qp1p/3P1B1P/2P1P3/PP5R/3RK3 w - - 0 1",
+   "lances": [
+    "d4e5"
+   ],
+   "temas": [
+    "xeque-descoberto"
+   ],
+   "rating": 810,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o peão para e5, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-14",
+   "fen": "r6k/1p6/p1n4p/2pq4/P6b/2PbP2Q/1P4rP/3R1R1K b - - 0 1",
+   "lances": [
+    "g2g3"
+   ],
+   "temas": [
+    "xeque-descoberto"
+   ],
+   "rating": 820,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover a torre para g3, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-11",
+   "fen": "1r3k1r/3b1Npp/4n3/p6B/1bp2Q2/3P4/PP4PP/4RR1K w - - 0 1",
+   "lances": [
+    "f7d8"
+   ],
+   "temas": [
+    "xeque-descoberto"
+   ],
+   "rating": 830,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o cavalo para d8, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-02",
+   "fen": "1k3r2/rB3ppp/3Np1n1/p7/PnR1PB1P/5NP1/1P3P2/3R1K2 w - - 0 1",
+   "lances": [
+    "d6e8"
+   ],
+   "temas": [
+    "xeque-descoberto"
+   ],
+   "rating": 840,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o cavalo para e8, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-08",
+   "fen": "2rrq1k1/pp3ppp/8/3p1B2/Nn6/1P2b3/PB1R1nPP/R3Q1K1 b - - 0 1",
+   "lances": [
+    "f2d3"
+   ],
+   "temas": [
+    "xeque-descoberto"
+   ],
+   "rating": 840,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o cavalo para d3, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-09",
+   "fen": "r2q1rk1/1p2bp2/3n1n1p/pPP3P1/8/P1N1Pp2/2Q1BP2/3RK1R1 w - - 0 1",
+   "lances": [
+    "g5f6"
+   ],
+   "temas": [
+    "xeque-descoberto"
+   ],
+   "rating": 840,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o peão para f6, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-12",
+   "fen": "4rk1r/p1p3pp/1p1p4/1B1P1pq1/8/P3n1N1/1P1B2PP/R3K2R b - - 0 1",
+   "lances": [
+    "e3c4"
+   ],
+   "temas": [
+    "xeque-descoberto",
+    "descoberto-mix"
+   ],
+   "rating": 840,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o cavalo para c4, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-descoberto-13",
+   "fen": "1k3r2/rB2nppp/3Np3/p7/PnR1PB1P/5N2/1P3PP1/3R1K2 w - - 0 1",
+   "lances": [
+    "d6c8"
+   ],
+   "temas": [
+    "xeque-descoberto",
+    "descoberto-mix"
+   ],
+   "rating": 840,
+   "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
+   "explicacao": "Ao mover o cavalo para c8, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+  },
+  {
+   "id": "c5-xeque-duplo-01",
+   "fen": "2r5/6pp/p3b3/1k3p2/1P3B1P/3R4/P3B1P1/2R3K1 w - - 0 1",
+   "lances": [
+    "d3d5"
+   ],
+   "temas": [
+    "xeque-duplo"
+   ],
+   "rating": 820,
+   "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
+   "explicacao": "Rd5+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+  },
+  {
+   "id": "c5-xeque-duplo-04",
+   "fen": "4r3/1R2pk2/4Rpr1/p1pQ4/2P3pP/3P4/P1P2K2/8 w - - 0 1",
+   "lances": [
+    "e6e7"
+   ],
+   "temas": [
+    "xeque-duplo"
+   ],
+   "rating": 820,
+   "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
+   "explicacao": "Rexe7+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+  },
+  {
+   "id": "c5-xeque-duplo-07",
+   "fen": "2r5/6pp/p7/1k1b1p2/1P3b1P/3RB3/P3B1P1/2R3K1 w - - 0 1",
+   "lances": [
+    "d3d5"
+   ],
+   "temas": [
+    "xeque-duplo"
+   ],
+   "rating": 820,
+   "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
+   "explicacao": "Rxd5+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+  },
+  {
+   "id": "c5-xeque-duplo-08",
+   "fen": "5rkn/3p1pp1/B1p5/5qp1/8/1PPP4/P1K1br1P/6R1 b - - 0 1",
+   "lances": [
+    "e2d3"
+   ],
+   "temas": [
+    "xeque-duplo"
+   ],
+   "rating": 830,
+   "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
+   "explicacao": "Bxd3+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+  },
+  {
+   "id": "c5-xeque-duplo-05",
+   "fen": "2r2rk1/5Rpb/3p2q1/nQ1B4/1p1PP3/1P4B1/P1P3PP/6NK w - - 0 1",
+   "lances": [
+    "f7f8"
+   ],
+   "temas": [
+    "xeque-duplo"
+   ],
+   "rating": 850,
+   "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
+   "explicacao": "Rxf8+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+  },
+  {
+   "id": "c5-xeque-duplo-02",
+   "fen": "rn1q1b1r/ppp2k2/7p/4P1p1/3P4/P1N2N1b/1P2BPnP/R1BQ1KR1 b - - 0 1",
+   "lances": [
+    "g2e3"
+   ],
+   "temas": [
+    "xeque-duplo"
+   ],
+   "rating": 880,
+   "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
+   "explicacao": "Ne3+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+  },
+  {
+   "id": "c5-xeque-duplo-03",
+   "fen": "r1b1kbnr/1pqNpppp/p7/1B1p4/3p4/4P3/PPP2PPP/RNBQK2R w KQkq - 0 1",
+   "lances": [
+    "d7f6"
+   ],
+   "aceitos": [
+    "d7b6"
+   ],
+   "temas": [
+    "xeque-duplo",
+    "descoberto-mix"
+   ],
+   "rating": 880,
+   "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
+   "explicacao": "Nf6+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+  },
+  {
+   "id": "c5-xeque-duplo-06",
+   "fen": "r1bq1k1r/2pp1pNp/1p2pn1B/p1b5/2PnP3/2N3P1/PP3P1P/R2QKB1R w KQ - 0 1",
+   "lances": [
+    "g7e6"
+   ],
+   "temas": [
+    "xeque-duplo",
+    "descoberto-mix"
+   ],
+   "rating": 900,
+   "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
+   "explicacao": "Nxe6+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+  }
+ ]
+}

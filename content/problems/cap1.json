@@ -1,0 +1,749 @@
+{
+ "id": "cap1",
+ "capitulo": 1,
+ "problemas": [
+  {
+   "id": "c1-isca-02",
+   "fen": "8/1pN2npk/7p/P2B4/5q2/5R1b/P1P2P2/7K b - - 0 1",
+   "lances": [
+    "f4c1"
+   ],
+   "aceitos": [
+    "f4h4",
+    "f4c7"
+   ],
+   "temas": [
+    "isca"
+   ],
+   "rating": 710,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Qxf3+ parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Qc1+.",
+   "erros": [
+    {
+     "lance": "f4f3",
+     "texto": "Caiu na isca! Depois de Qxf3+, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c1-isca-09",
+   "fen": "4k2r/3p1p2/1pp1n3/6PR/1rPP4/P3P1b1/3N2B1/3K4 b k - 0 1",
+   "lances": [
+    "b4b1"
+   ],
+   "aceitos": [
+    "h8h5"
+   ],
+   "temas": [
+    "isca"
+   ],
+   "rating": 730,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Nxd4 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Rb1+.",
+   "erros": [
+    {
+     "lance": "e6d4",
+     "texto": "Caiu na isca! Depois de Nxd4, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c1-isca-10",
+   "fen": "2N1r2k/p2qP1pp/5B2/8/1p4P1/1P4Kn/P6P/2RR4 b - - 0 1",
+   "lances": [
+    "d7e6"
+   ],
+   "temas": [
+    "isca"
+   ],
+   "rating": 750,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Rxe7 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Qe6.",
+   "erros": [
+    {
+     "lance": "e8e7",
+     "texto": "Caiu na isca! Depois de Rxe7, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c1-isca-06",
+   "fen": "r4rk1/p4pbp/4p1p1/3p4/P1PPn3/B3PP2/6PP/4RRK1 b - - 0 1",
+   "lances": [
+    "e4d2"
+   ],
+   "temas": [
+    "isca"
+   ],
+   "rating": 770,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Bxd4 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Nd2.",
+   "erros": [
+    {
+     "lance": "g7d4",
+     "texto": "Caiu na isca! Depois de Bxd4, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c1-isca-04",
+   "fen": "r1bq3r/p2nb2p/3Np1pk/2p5/1p1PP3/2Q2N2/PP2BPPP/R3K2R w KQ - 0 1",
+   "lances": [
+    "c3d2"
+   ],
+   "aceitos": [
+    "c3e3",
+    "c3c1"
+   ],
+   "temas": [
+    "isca"
+   ],
+   "rating": 780,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Qxb4 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Qd2+.",
+   "erros": [
+    {
+     "lance": "c3b4",
+     "texto": "Caiu na isca! Depois de Qxb4, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c1-isca-01",
+   "fen": "r3k2r/n1p1qppp/1p3n2/p2Pp3/2P1P1b1/2BB1P2/PPQ3PP/R4RK1 b kq - 0 1",
+   "lances": [
+    "g4h5"
+   ],
+   "aceitos": [
+    "g4c8",
+    "g4d7"
+   ],
+   "temas": [
+    "isca"
+   ],
+   "rating": 790,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Bxf3 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Bh5.",
+   "erros": [
+    {
+     "lance": "g4f3",
+     "texto": "Caiu na isca! Depois de Bxf3, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c1-isca-05",
+   "fen": "r1q1k2r/p2nb1pp/P1p1pp2/1p1p3b/3PnBP1/2P2N1P/1P2PPN1/R2QKB1R b KQkq - 0 1",
+   "lances": [
+    "h5f7"
+   ],
+   "aceitos": [
+    "h5g6"
+   ],
+   "temas": [
+    "isca"
+   ],
+   "rating": 810,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Bxg4 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Bf7.",
+   "erros": [
+    {
+     "lance": "h5g4",
+     "texto": "Caiu na isca! Depois de Bxg4, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c1-isca-07",
+   "fen": "r2qr1k1/1bp1bppp/ppnp4/2n1p3/1PP1P3/P1N2N2/1BQPBPPP/2R2RK1 b - - 0 1",
+   "lances": [
+    "c5e6"
+   ],
+   "aceitos": [
+    "c6d4",
+    "c5d7"
+   ],
+   "temas": [
+    "isca"
+   ],
+   "rating": 810,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Nxb4 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Ne6.",
+   "erros": [
+    {
+     "lance": "c6b4",
+     "texto": "Caiu na isca! Depois de Nxb4, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c1-isca-03",
+   "fen": "r2qkb1r/pp3p2/3pb1pp/n1pNp3/2B1n3/3P1N1P/1PP2PP1/R1BQK2R w KQkq - 0 1",
+   "lances": [
+    "c4b5"
+   ],
+   "temas": [
+    "isca"
+   ],
+   "rating": 820,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Nxe5 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Bb5+.",
+   "erros": [
+    {
+     "lance": "f3e5",
+     "texto": "Caiu na isca! Depois de Nxe5, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c1-isca-08",
+   "fen": "rnbqkb1r/ppp2p2/4pn1p/3p2p1/3P3B/2P2N2/PP2PPPP/RN1QKB1R w KQkq - 0 1",
+   "lances": [
+    "h4g3"
+   ],
+   "temas": [
+    "isca",
+    "checklist"
+   ],
+   "rating": 830,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Bxg5 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Bg3.",
+   "erros": [
+    {
+     "lance": "h4g5",
+     "texto": "Caiu na isca! Depois de Bxg5, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c1-pendurada-11",
+   "fen": "4nk1r/4p3/5p2/4QP2/3r3p/2p2P1B/6R1/R5K1 w - - 0 1",
+   "lances": [
+    "e5d4"
+   ],
+   "temas": [
+    "pendurada"
+   ],
+   "rating": 510,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "A torre em d4 estava pendurada: ninguém a protegia. Qxd4 é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-04",
+   "fen": "6k1/1p5p/5rp1/1P4P1/p1q5/R4N1P/2P2PK1/Q3R3 w - - 0 1",
+   "lances": [
+    "a1f6"
+   ],
+   "temas": [
+    "pendurada"
+   ],
+   "rating": 520,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "A torre em f6 estava pendurada: ninguém a protegia. Qxf6 é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-07",
+   "fen": "4k3/2pp4/7p/1p1P1pbP/rqP5/4P1P1/1B2K3/2R5 b - - 0 1",
+   "lances": [
+    "b4b2"
+   ],
+   "temas": [
+    "pendurada"
+   ],
+   "rating": 520,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "O bispo em b2 estava pendurado: ninguém a protegia. Qxb2+ é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-12",
+   "fen": "5r1k/3rR3/p1p3pP/2P1R3/PPb3N1/8/7P/6K1 w - - 0 1",
+   "lances": [
+    "e7d7"
+   ],
+   "temas": [
+    "pendurada"
+   ],
+   "rating": 520,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "A torre em d7 estava pendurada: ninguém a protegia. Rxd7 é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-14",
+   "fen": "2k2r2/1p4p1/7p/3R1N1P/1Pp5/2Pb4/P2Q1bP1/2K5 w - - 0 1",
+   "lances": [
+    "d2f2"
+   ],
+   "temas": [
+    "pendurada"
+   ],
+   "rating": 520,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "O bispo em f2 estava pendurado: ninguém a protegia. Qxf2 é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-09",
+   "fen": "q1r1r1k1/2p2ppp/1p1p4/8/1pn3K1/1R4P1/5PQP/7R b - - 0 1",
+   "lances": [
+    "a8g2"
+   ],
+   "temas": [
+    "pendurada"
+   ],
+   "rating": 530,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "A dama em g2 estava pendurada: ninguém a protegia. Qxg2 é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-10",
+   "fen": "b1r2rk1/5p1p/p5p1/1p6/1P6/P3P1P1/1Q5q/2R1KR2 b - - 0 1",
+   "lances": [
+    "h2b2"
+   ],
+   "temas": [
+    "pendurada"
+   ],
+   "rating": 530,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "A dama em b2 estava pendurada: ninguém a protegia. Qxb2 é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-06",
+   "fen": "r4rk1/p1q3p1/P7/3N2Bp/2P5/2PR3P/1p3PP1/R2Q2K1 w - - 0 1",
+   "lances": [
+    "d5c7"
+   ],
+   "temas": [
+    "pendurada"
+   ],
+   "rating": 540,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "A dama em c7 estava pendurada: ninguém a protegia. Nxc7 é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-01",
+   "fen": "r1bqk2r/p1ppNppp/2p5/8/3Q1B2/8/PnP2PPP/R3K2R b KQkq - 0 1",
+   "lances": [
+    "d8e7"
+   ],
+   "temas": [
+    "pendurada"
+   ],
+   "rating": 560,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "O cavalo em e7 estava pendurado: ninguém a protegia. Qxe7+ é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-05",
+   "fen": "4kb2/1p1np3/1q2pn1r/pP1p2NP/3P1BP1/3Q4/P7/2r1KB1R w K - 0 1",
+   "lances": [
+    "f4c1"
+   ],
+   "temas": [
+    "pendurada"
+   ],
+   "rating": 560,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "A torre em c1 estava pendurada: ninguém a protegia. Bxc1 é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-02",
+   "fen": "r1bq1rk1/ppp1bppp/4pn2/4n3/2B2P2/2N1P1Q1/PP1P2PP/R1B1K2R b KQ - 0 1",
+   "lances": [
+    "e5c4"
+   ],
+   "aceitos": [
+    "e5d3"
+   ],
+   "temas": [
+    "pendurada"
+   ],
+   "rating": 570,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "O bispo em c4 estava pendurado: ninguém a protegia. Nxc4 é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-08",
+   "fen": "1r1qk2r/2p2p2/p3pn2/1p1pB2p/3P4/2P1nNPP/PPQ1BP2/R4K1R w k - 0 1",
+   "lances": [
+    "f2e3"
+   ],
+   "temas": [
+    "pendurada"
+   ],
+   "rating": 580,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "O cavalo em e3 estava pendurado: ninguém a protegia. fxe3 é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-13",
+   "fen": "rnb1k2r/pppp1ppp/8/4P3/1b2N2q/6P1/PPPP3P/R1BQKBNR b KQkq - 0 1",
+   "lances": [
+    "h4e4"
+   ],
+   "temas": [
+    "pendurada",
+    "checklist"
+   ],
+   "rating": 590,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "O cavalo em e4 estava pendurado: ninguém a protegia. Qxe4+ é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-pendurada-03",
+   "fen": "r2qkb1r/pp2pp1p/8/2p1n1p1/3p2b1/3B1N1N/PPPP1PPP/R1BQK2R w KQkq - 0 1",
+   "lances": [
+    "f3e5"
+   ],
+   "temas": [
+    "pendurada",
+    "checklist"
+   ],
+   "rating": 600,
+   "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
+   "explicacao": "O cavalo em e5 estava pendurado: ninguém a protegia. Nxe5 é captura de graça, sem risco nenhum!"
+  },
+  {
+   "id": "c1-proteger-12",
+   "fen": "3r1rk1/p4pp1/1p3B1b/8/6QP/1P6/P4PP1/1n4K1 b - - 0 1",
+   "lances": [
+    "d8e8"
+   ],
+   "aceitos": [
+    "d8d5",
+    "d8c8"
+   ],
+   "temas": [
+    "proteger"
+   ],
+   "rating": 580,
+   "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
+   "explicacao": "Tua torre em d8 estava em perigo. Rde8 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+  },
+  {
+   "id": "c1-proteger-02",
+   "fen": "6rk/p5pp/1n1r1p2/1B3N2/2b5/6QP/PB2qPP1/R5K1 w - - 0 1",
+   "lances": [
+    "f5d6"
+   ],
+   "aceitos": [
+    "b5c4"
+   ],
+   "temas": [
+    "proteger"
+   ],
+   "rating": 600,
+   "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
+   "explicacao": "Teu bispo em b5 estava em perigo. Nxd6 resolve: tu captura quem ameaçava, sem criar outro problema."
+  },
+  {
+   "id": "c1-proteger-09",
+   "fen": "r1b2k1r/1p1n4/2p1p2p/1p3N2/8/4PN1P/4BPP1/1Q3RK1 w - - 0 1",
+   "lances": [
+    "f5h4"
+   ],
+   "aceitos": [
+    "f5g3"
+   ],
+   "temas": [
+    "proteger"
+   ],
+   "rating": 600,
+   "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
+   "explicacao": "Teu cavalo em f5 estava em perigo. N5h4 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+  },
+  {
+   "id": "c1-proteger-07",
+   "fen": "7R/p1p2kp1/p3p2p/4bp2/6PP/5n2/P4P2/2B2KQR w - - 0 1",
+   "lances": [
+    "g1g2"
+   ],
+   "temas": [
+    "proteger"
+   ],
+   "rating": 610,
+   "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
+   "explicacao": "Tua dama em g1 estava em perigo. Qg2 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+  },
+  {
+   "id": "c1-proteger-11",
+   "fen": "2r1k2r/3nbpp1/4p1B1/2p1P2p/7P/p4NB1/4KPP1/1RR5 w - - 0 1",
+   "lances": [
+    "g6e4"
+   ],
+   "aceitos": [
+    "g6d3",
+    "g6c2"
+   ],
+   "temas": [
+    "proteger"
+   ],
+   "rating": 610,
+   "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
+   "explicacao": "Teu bispo em g6 estava em perigo. Be4 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+  },
+  {
+   "id": "c1-proteger-03",
+   "fen": "r7/p2bkp2/1p2pq1p/2pp4/2P2P2/1P2P3/n2N2PP/2QR1R1K w - - 0 1",
+   "lances": [
+    "c1c2"
+   ],
+   "aceitos": [
+    "c1a3"
+   ],
+   "temas": [
+    "proteger"
+   ],
+   "rating": 620,
+   "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
+   "explicacao": "Tua dama em c1 estava em perigo. Qc2 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+  },
+  {
+   "id": "c1-proteger-01",
+   "fen": "r1bq1rk1/pp3ppp/2p1nn2/8/2p5/1P1B4/P3NPPP/R1BQR1K1 w - - 0 1",
+   "lances": [
+    "b3c4"
+   ],
+   "aceitos": [
+    "d3c4"
+   ],
+   "temas": [
+    "proteger"
+   ],
+   "rating": 640,
+   "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
+   "explicacao": "Teu bispo em d3 estava em perigo. bxc4 resolve: tu captura quem ameaçava, sem criar outro problema."
+  },
+  {
+   "id": "c1-proteger-06",
+   "fen": "2r5/pp1r1kpp/1n2pp2/8/Pb1nN2P/1P3N2/1BR1KPP1/R7 w - - 0 1",
+   "lances": [
+    "f3d4"
+   ],
+   "temas": [
+    "proteger"
+   ],
+   "rating": 640,
+   "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
+   "explicacao": "Tua torre em c2 estava em perigo. Nxd4 resolve: tu captura quem ameaçava, sem criar outro problema."
+  },
+  {
+   "id": "c1-proteger-04",
+   "fen": "2r1kb1r/pb1pqppp/1pn1p3/4P2n/2P2B2/5N2/PP1NBPPP/R1Q1K2R w KQk - 0 1",
+   "lances": [
+    "f4e3"
+   ],
+   "aceitos": [
+    "d2e4"
+   ],
+   "temas": [
+    "proteger"
+   ],
+   "rating": 660,
+   "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
+   "explicacao": "Teu bispo em f4 estava em perigo. Be3 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+  },
+  {
+   "id": "c1-proteger-05",
+   "fen": "r1bqkb1r/pp3ppp/4p3/2ppB3/P5n1/NP6/2PPPPPP/R2QKB1R w KQkq - 0 1",
+   "lances": [
+    "e5g3"
+   ],
+   "aceitos": [
+    "e5b2",
+    "e5c3",
+    "e5f4"
+   ],
+   "temas": [
+    "proteger"
+   ],
+   "rating": 660,
+   "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
+   "explicacao": "Teu bispo em e5 estava em perigo. Bg3 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+  },
+  {
+   "id": "c1-proteger-10",
+   "fen": "r1bqkb1r/pp2nppp/2n1p3/2P5/P3p3/2P2N2/1P2BPPP/RNBQK2R w KQkq - 0 1",
+   "lances": [
+    "f3d4"
+   ],
+   "aceitos": [
+    "d1d8",
+    "f3d2"
+   ],
+   "temas": [
+    "proteger",
+    "checklist"
+   ],
+   "rating": 660,
+   "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
+   "explicacao": "Teu cavalo em f3 estava em perigo. Nd4 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+  },
+  {
+   "id": "c1-proteger-08",
+   "fen": "rnbqkb1r/pp1npppp/4P3/2pp4/8/2N2N2/PPPP1PPP/R1BQKB1R b KQkq - 0 1",
+   "lances": [
+    "f7e6"
+   ],
+   "temas": [
+    "proteger",
+    "checklist"
+   ],
+   "rating": 690,
+   "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
+   "explicacao": "Teu cavalo em d7 estava em perigo. fxe6 resolve: tu captura quem ameaçava, sem criar outro problema."
+  },
+  {
+   "id": "c1-troca-boa-02",
+   "fen": "2b5/4kp1p/2n1p3/1pqp4/6P1/P3R3/2r1Q1P1/R4K2 b - - 0 1",
+   "lances": [
+    "c2e2"
+   ],
+   "aceitos": [
+    "c8a6"
+   ],
+   "temas": [
+    "troca-boa"
+   ],
+   "rating": 640,
+   "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
+   "explicacao": "A torre (vale 5) captura a dama (vale 9). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+  },
+  {
+   "id": "c1-troca-boa-11",
+   "fen": "2kr3r/pp2b3/1n6/2B1P3/2P1bQpq/3P2P1/PP2R1BP/R5K1 w - - 0 1",
+   "lances": [
+    "g3h4"
+   ],
+   "temas": [
+    "troca-boa"
+   ],
+   "rating": 700,
+   "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
+   "explicacao": "O peão (vale 1) captura a dama (vale 9). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+  },
+  {
+   "id": "c1-troca-boa-07",
+   "fen": "rn1qk2r/3pnpb1/2p1p2p/1p4p1/pPN1P3/N7/P1P2PPP/R2Q1RK1 b kq - 0 1",
+   "lances": [
+    "b5c4"
+   ],
+   "aceitos": [
+    "d7d5"
+   ],
+   "temas": [
+    "troca-boa"
+   ],
+   "rating": 710,
+   "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
+   "explicacao": "O peão (vale 1) captura o cavalo (vale 3). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+  },
+  {
+   "id": "c1-troca-boa-09",
+   "fen": "3qkb1r/3bnpp1/p2p1n2/4p2p/3BP3/2NQ1N1P/P3BPP1/1R4K1 b k - 0 1",
+   "lances": [
+    "e5d4"
+   ],
+   "temas": [
+    "troca-boa"
+   ],
+   "rating": 710,
+   "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
+   "explicacao": "O peão (vale 1) captura o bispo (vale 3). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+  },
+  {
+   "id": "c1-troca-boa-05",
+   "fen": "3k2nr/1rp2ppp/3bpq2/p4b2/Q2PN3/3pB1P1/PP3P1P/R4RK1 w - - 0 1",
+   "lances": [
+    "e4f6"
+   ],
+   "temas": [
+    "troca-boa"
+   ],
+   "rating": 720,
+   "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
+   "explicacao": "O cavalo (vale 3) captura a dama (vale 9). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+  },
+  {
+   "id": "c1-troca-boa-06",
+   "fen": "r1bqk2r/1p1n1ppp/3pp3/p3P3/1b3n2/P1NB1N2/1PPB1PPP/R2QK2R w KQkq - 0 1",
+   "lances": [
+    "a3b4"
+   ],
+   "aceitos": [
+    "d2f4"
+   ],
+   "temas": [
+    "troca-boa"
+   ],
+   "rating": 720,
+   "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
+   "explicacao": "O peão (vale 1) captura o bispo (vale 3). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+  },
+  {
+   "id": "c1-troca-boa-08",
+   "fen": "r4rk1/2pb2q1/1p1n2pB/3p3p/PP1np2P/3B1N2/2P2PP1/R1Q2RK1 w - - 0 1",
+   "lances": [
+    "h6g7"
+   ],
+   "temas": [
+    "troca-boa"
+   ],
+   "rating": 720,
+   "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
+   "explicacao": "O bispo (vale 3) captura a dama (vale 9). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+  },
+  {
+   "id": "c1-troca-boa-01",
+   "fen": "r1bqk2r/p3bppp/2p1pn2/nN6/4P3/3B1N2/PPP1QPPP/R1B1K2R b KQkq - 0 1",
+   "lances": [
+    "c6b5"
+   ],
+   "temas": [
+    "troca-boa"
+   ],
+   "rating": 730,
+   "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
+   "explicacao": "O peão (vale 1) captura o cavalo (vale 3). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+  },
+  {
+   "id": "c1-troca-boa-03",
+   "fen": "r3k2r/2qb2pp/p1pbp3/2p1Pn2/P2p4/N4N1P/1PP2PP1/R1BQ1RK1 w kq - 0 1",
+   "lances": [
+    "e5d6"
+   ],
+   "temas": [
+    "troca-boa"
+   ],
+   "rating": 730,
+   "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
+   "explicacao": "O peão (vale 1) captura o bispo (vale 3). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+  },
+  {
+   "id": "c1-troca-boa-04",
+   "fen": "rnb1k1nr/ppp1pp1p/1q4p1/1NP5/8/8/Pb1BBPPP/R2QK1NR w KQkq - 0 1",
+   "lances": [
+    "c5b6"
+   ],
+   "temas": [
+    "troca-boa"
+   ],
+   "rating": 730,
+   "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
+   "explicacao": "O peão (vale 1) captura a dama (vale 9). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+  },
+  {
+   "id": "c1-troca-boa-10",
+   "fen": "r2qk2r/pbp2ppp/1pnppn2/8/1bPPPB2/P4Q2/1P1N1PPP/RN2KB1R w KQkq - 0 1",
+   "lances": [
+    "a3b4"
+   ],
+   "temas": [
+    "troca-boa",
+    "checklist"
+   ],
+   "rating": 750,
+   "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
+   "explicacao": "O peão (vale 1) captura o bispo (vale 3). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+  }
+ ]
+}

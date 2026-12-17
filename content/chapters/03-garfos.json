@@ -1,0 +1,548 @@
+{
+  "id": "cap3",
+  "ordem": 3,
+  "titulo": "Garfos",
+  "subtitulo": "Uma peça, duas ameaças",
+  "professor": "fischer",
+  "icone": "🍴",
+  "conjuntoProblemas": "cap3",
+  "aulas": [
+    {
+      "id": "c3-a1",
+      "titulo": "Garfo de cavalo",
+      "resumo": "O cavalo pula e ataca duas peças de uma vez.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Garfo! O meu prato preferido. Uma peça ataca duas ao mesmo tempo, e o adversário só salva uma. E o cavalo é o rei do garfo: ninguém vê ele chegando.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "r3k3/8/8/3N4/8/8/8/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "d5",
+              "para": "c7",
+              "cor": "verde"
+            },
+            {
+              "de": "c7",
+              "para": "e8",
+              "cor": "vermelho"
+            },
+            {
+              "de": "c7",
+              "para": "a8",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "O cavalo vai para c7. Dali ele ataca o rei em e8 e a torre em a8. Dois alvos, um cavalo só.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Nc7+",
+            "Kd7",
+            "Nxa8"
+          ],
+          "texto": "O rei é obrigado a sair do xeque. Aí o cavalo come a torre. Foi um garfo.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Como achar: olha as peças valiosas do adversário, e procura uma casa que o cavalo alcança e que ataque duas delas. Antes de pular, confere se a casa é segura.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "k2q3r/8/8/4N3/8/8/8/4K3 w - - 0 1",
+          "texto": "A dama e a torre pretas estão desprotegidas. Onde tu moveria?",
+          "corretos": [
+            "Nf7"
+          ],
+          "dica": "Tem uma casa de onde o cavalo ataca a dama e a torre ao mesmo tempo.",
+          "erroComum": "Capturar ou atacar uma peça só, como se não tivesse garfo.",
+          "feedback": {
+            "acerto": "ISSO! Garfo na dama e na torre! Eu até esqueci de reclamar.",
+            "erro": "Nadando em águas rasas. De f7 o cavalo ataca d8 e h8, e a casa é segura."
+          },
+          "setas": [
+            {
+              "de": "e5",
+              "para": "f7",
+              "cor": "verde"
+            }
+          ],
+          "conceito": true
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "6k1/8/8/7q/4N3/8/8/4K3 w - - 0 1",
+          "texto": "Agora com xeque. Onde tu moveria?",
+          "corretos": [
+            "Nf6+"
+          ],
+          "dica": "Um xeque de cavalo que também ataque a dama.",
+          "erroComum": "Capturar ou fazer outro lance sem xeque. O xeque obriga o rei a resolver e a dama cai.",
+          "feedback": {
+            "acerto": "Xeque e garfo! O adversário só chora.",
+            "erro": "Nf6 dá xeque no rei em g8 e ataca a dama em h5."
+          },
+          "setas": [
+            {
+              "de": "e4",
+              "para": "f6",
+              "cor": "verde"
+            }
+          ]
+        },
+        {
+          "tipo": "fala",
+          "texto": "Agora, de defensor: antes de qualquer lance, olha onde o cavalo adversário pode cair. Se tiver uma casa de garfo, resolve antes.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "r3k3/8/8/8/1n6/8/8/R3K3 w - - 0 1",
+          "texto": "O cavalo preto ameaça Nc2+ garfando o rei e a torre. Como tu evita?",
+          "corretos": [
+            "Kd2",
+            "Rc1",
+            "Ra4",
+            "Rb1"
+          ],
+          "dica": "Cobre a casa c2, ou ataca o cavalo.",
+          "erroComum": "Fazer outro lance qualquer e deixar o garfo acontecer.",
+          "feedback": {
+            "acerto": "Defesa certa. Tem peixe que escapa da rede.",
+            "erro": "A casa c2 precisa ser coberta (Kd2 ou Rc1), ou o cavalo atacado (Ra4 ou Rb1)."
+          },
+          "setas": [
+            {
+              "de": "b4",
+              "para": "c2",
+              "cor": "vermelho"
+            }
+          ]
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap3",
+          "tema": "garfo-cavalo",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c3-a2",
+      "titulo": "Garfo de peão",
+      "resumo": "O peão é barato, e o garfo dele é humilhante.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Peão também sabe garfar. É o garfo mais humilhante: ninguém troca uma peça valiosa por um peão, então a vítima tem que fugir.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/3n1n2/8/4P3/8/8/6K1 w - - 0 1",
+          "setas": [
+            {
+              "de": "e4",
+              "para": "e5",
+              "cor": "verde"
+            },
+            {
+              "de": "e5",
+              "para": "d6",
+              "cor": "vermelho"
+            },
+            {
+              "de": "e5",
+              "para": "f6",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "Dois cavalos pretos, com uma casa entre eles. O peão avança para e5 e ataca os dois ao mesmo tempo.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "e5",
+            "Nfe4",
+            "exd6"
+          ],
+          "texto": "Um cavalo foge, o outro cai. Foi o peão que garfou.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "O peão ataca as duas casas diagonais da frente. Procura duas peças pretas separadas por uma casa, na mesma fileira, onde um peão teu possa chegar no meio.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/2n1r3/8/3P4/8/8/6K1 w - - 0 1",
+          "texto": "Um cavalo e uma torre pretos, com uma casa entre eles. Onde tu moveria?",
+          "corretos": [
+            "d5"
+          ],
+          "dica": "O peão avança uma casa e ataca as duas peças na diagonal.",
+          "erroComum": "Capturar algo ou mover o rei. O peão d4 está atacado pelo cavalo, e o avanço resolve isso e ainda ganha material.",
+          "feedback": {
+            "acerto": "Garfo de peão! A torre preta tá chorando.",
+            "erro": "O peão vai para d5 e ataca c6 e e6. A casa d5 é segura."
+          },
+          "setas": [
+            {
+              "de": "d4",
+              "para": "d5",
+              "cor": "verde"
+            }
+          ]
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/5n1r/8/6P1/8/8/6K1 w - - 0 1",
+          "texto": "Outro garfo de peão. Onde tu moveria?",
+          "corretos": [
+            "g5"
+          ],
+          "dica": "O peão avança e fica entre as duas peças, uma casa à frente.",
+          "erroComum": "Deixar o peão g4 onde está. O cavalo ataca ele.",
+          "feedback": {
+            "acerto": "Isso! Duas peças atacadas por um peão. Uma delas já era.",
+            "erro": "g5 ataca f6 e h6 ao mesmo tempo, e nenhuma peça preta alcança g5."
+          },
+          "setas": [
+            {
+              "de": "g4",
+              "para": "g5",
+              "cor": "verde"
+            }
+          ]
+        },
+        {
+          "tipo": "fala",
+          "texto": "Defesa: se tu vê dois dos teus bichos na mesma fileira, com uma casa no meio, e um peão adversário perto, tira um deles ou cobre a casa.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap3",
+          "tema": "garfo-peao",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": "c3-a3",
+      "titulo": "Garfo de dama",
+      "resumo": "A dama garfa, mas só se a casa for segura.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "A dama também garfa. Mas ela vale 9, então só vai se a casa for segura. Dama garfando e sendo capturada é tristeza de peixe.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "1r4k1/8/8/1n6/8/8/8/4Q1K1 w - - 0 1",
+          "setas": [
+            {
+              "de": "e1",
+              "para": "e5",
+              "cor": "verde"
+            },
+            {
+              "de": "e5",
+              "para": "b8",
+              "cor": "vermelho"
+            },
+            {
+              "de": "e5",
+              "para": "b5",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "A dama sobe para e5. De lá ela ataca a torre em b8 e o cavalo em b5. As duas estão sem proteção.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Qe5",
+            "Nd6",
+            "Qxd6"
+          ],
+          "texto": "O cavalo tentou bloquear, mas a dama captura. A torre continua atacada.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Regra de ouro: antes de garfar com a dama, pergunta se alguém pode capturar ela na casa. Dama garfando e sendo capturada é tristeza.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "1r4k1/8/8/1n6/8/8/8/4Q1K1 w - - 0 1",
+          "texto": "A torre e o cavalo pretos estão sem proteção. Onde tu moveria?",
+          "corretos": [
+            "Qe5"
+          ],
+          "dica": "A dama precisa de uma casa que alcance as duas peças.",
+          "erroComum": "Atacar só uma das peças.",
+          "feedback": {
+            "acerto": "Dama garfando! Que visão. Quase um peixe-espada.",
+            "erro": "Qe5 atinge b8 pela diagonal e b5 pela fileira."
+          },
+          "setas": [
+            {
+              "de": "e1",
+              "para": "e5",
+              "cor": "verde"
+            }
+          ],
+          "conceito": true
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "r5k1/8/8/8/8/8/8/3Q2K1 w - - 0 1",
+          "texto": "Dama com xeque e ataque na torre. Onde tu moveria?",
+          "corretos": [
+            "Qd5+"
+          ],
+          "dica": "Procura uma casa de onde a dama dê xeque no rei e ainda olhe para a torre em a8.",
+          "erroComum": "Jogar Qd8+, que dá xeque mas deixa a dama ser capturada pela torre.",
+          "errosEspecificos": [
+            {
+              "lance": "Qd8+",
+              "texto": "Qd8+ dá xeque, mas a torre em a8 captura a tua dama. Garfar com a dama exige casa segura!"
+            }
+          ],
+          "feedback": {
+            "acerto": "Garfo com xeque! O rei sai e a torre cai. Hmpf, até que enxergou.",
+            "erro": "A casa d5 dá xeque na diagonal e ataca a torre em a8, sem ninguém para capturar a dama."
+          },
+          "conceito": true
+        },
+        {
+          "tipo": "fala",
+          "texto": "Viu a diferença? Quando o garfo vem com xeque, o adversário nem tem tempo de respirar. Primeiro o rei, depois a torre. Um peixe só precisa de um anzol bem posto.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Com dama é fácil se empolgar. Mas lembra: se a casa do garfo estiver atacada, tu perde a dama.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap3",
+          "tema": "garfo-dama",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c3-a4",
+      "titulo": "Garfo com xeque",
+      "resumo": "Quando uma das peças atacadas é o rei, não tem escolha.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Garfo com o rei é o melhor de todos. O xeque é obrigatório, então o adversário nem pode escolher qual peça salvar. A outra cai.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/1q6/8/8/4N3/8/8/6K1 w - - 0 1",
+          "setas": [
+            {
+              "de": "e4",
+              "para": "d6",
+              "cor": "verde"
+            },
+            {
+              "de": "d6",
+              "para": "e8",
+              "cor": "vermelho"
+            },
+            {
+              "de": "d6",
+              "para": "b7",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "O cavalo vai para d6, dá xeque no rei e ataca a dama em b7. O rei sai, o cavalo come a dama.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Nd6+",
+            "Kd8",
+            "Nxb7+"
+          ],
+          "texto": "Garfo da dama com o rei. O adversário perdeu a peça mais valiosa de graça.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "6k1/8/2q5/3N4/8/8/8/6K1 w - - 0 1",
+          "texto": "Procura um xeque que ataque a dama. Onde tu moveria?",
+          "corretos": [
+            "Ne7+"
+          ],
+          "dica": "O cavalo precisa chegar em uma casa que ataque g8 e c6.",
+          "erroComum": "Capturar a dama com o cavalo: d5 não ataca c6. Procura outro salto.",
+          "feedback": {
+            "acerto": "Xeque e garfo! Foi uma beleza. Vou chorar um pouquinho.",
+            "erro": "Ne7+ ataca g8 e c6. A dama não pode capturar o cavalo em e7."
+          },
+          "setas": [
+            {
+              "de": "d5",
+              "para": "e7",
+              "cor": "verde"
+            }
+          ]
+        },
+        {
+          "tipo": "posicao",
+          "fen": "3q3k/8/8/6N1/8/8/8/6K1 w - - 0 1",
+          "setas": [
+            {
+              "de": "g5",
+              "para": "f7",
+              "cor": "verde"
+            },
+            {
+              "de": "f7",
+              "para": "h8",
+              "cor": "vermelho"
+            },
+            {
+              "de": "f7",
+              "para": "d8",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "Olha esse padrão: rei em h8 e dama em d8. Uma casa só, f7, alcança os dois com o cavalo.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "3q3k/8/8/6N1/8/8/8/6K1 w - - 0 1",
+          "texto": "Agora é contigo. Onde tu moveria?",
+          "corretos": [
+            "Nf7+"
+          ],
+          "dica": "Procura a casa de onde o cavalo dá xeque em h8 e ataca d8 ao mesmo tempo.",
+          "erroComum": "Atacar a dama sem dar xeque, deixando ela fugir.",
+          "feedback": {
+            "acerto": "Garfo real! Rei e dama no mesmo anzol.",
+            "erro": "O cavalo em f7 dá xeque em h8 e ataca a dama em d8. O rei sai e a dama cai."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Fica atento ao padrão: rei e dama (ou torre) a um salto de cavalo de uma mesma casa. Isso é um garfo esperando para acontecer.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap3",
+          "tema": "garfo-xeque",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c3-a5",
+      "titulo": "Caçar e evitar garfos",
+      "resumo": "O procedimento para achar garfos e se proteger deles.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Hora de ser pescador e de não ser isca. Duas habilidades: achar os garfos que tu pode fazer, e ver os garfos que ele pode fazer.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Passo 1: lista as peças valiosas dele sem defesa. Passo 2: vê se uma peça tua alcança duas delas. Passo 3: confere se a casa é segura.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "r3k3/8/8/3N4/8/8/8/4K3 w - - 0 1",
+          "texto": "Faz o passo a passo. Onde tu moveria?",
+          "corretos": [
+            "Nc7+"
+          ],
+          "dica": "O cavalo tem uma casa onde ataca o rei e a torre.",
+          "erroComum": "Tomar uma peça sem importância. O garfo ganha uma torre.",
+          "feedback": {
+            "acerto": "Isso. Nenhum peixe me engana mais!",
+            "erro": "Nc7+ é xeque e ataca a torre em a8."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Agora o defensor. Se o adversário tem um cavalo ou peão perto, olha onde ele pode cair. Se tem casa de garfo, resolve antes.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "r3k3/8/8/8/1n6/8/8/R3K3 w - - 0 1",
+          "texto": "Qual lance tira o perigo do Nc2+?",
+          "corretos": [
+            "Kd2",
+            "Rc1",
+            "Ra4",
+            "Rb1"
+          ],
+          "dica": "Cobre a casa c2 ou ataca o cavalo.",
+          "erroComum": "Se mexer para qualquer lugar sem olhar para c2.",
+          "feedback": {
+            "acerto": "Defesa certa. Hmpf. Nada mal.",
+            "erro": "Cobre c2 (Kd2, Rc1) ou ataca o cavalo (Ra4, Rb1)."
+          }
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4r1k1/7p/8/8/4N3/8/8/6K1 w - - 0 1",
+          "texto": "Mais um para a caçada. Onde tu moveria?",
+          "corretos": [
+            "Nf6+"
+          ],
+          "dica": "Tem uma casa onde o cavalo dá xeque e ainda ataca a torre em e8.",
+          "erroComum": "Mover o cavalo para uma casa que ataca só a torre, sem xeque. Ela simplesmente foge.",
+          "feedback": {
+            "acerto": "Isso! Garfo limpo. Nenhum peixe me engana mais!",
+            "erro": "Nf6+ dá xeque no rei em g8 e ataca a torre em e8. O rei sai, e o cavalo come a torre."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Fecha o caderno e vai caçar. Lembra de olhar as suas peças também: a pergunta vale para os dois lados da rede.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap3",
+          "tema": "garfo",
+          "quantidade": 5
+        }
+      ]
+    }
+  ]
+}

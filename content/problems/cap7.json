@@ -1,0 +1,818 @@
+{
+ "id": "cap7",
+ "capitulo": 7,
+ "problemas": [
+  {
+   "id": "c7-mate-dama-final-01",
+   "temas": [
+    "mate-dama-final"
+   ],
+   "fen": "8/8/Q7/8/8/5K1k/8/8 w - - 0 1",
+   "lances": [
+    "a6h6"
+   ],
+   "rating": 560,
+   "dica": "Procura um xeque com a dama em que o rei preto não tenha para onde ir. O teu rei ajuda a cobrir as casas.",
+   "explicacao": "Qh6# é mate: o rei preto está encostado na borda, a dama dá xeque e as casas de fuga estão cobertas pelo teu rei e por ela.",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c7-mate-dama-final-02",
+   "temas": [
+    "mate-dama-final"
+   ],
+   "fen": "8/3Q4/5K1k/8/8/8/8/8 w - - 0 1",
+   "lances": [
+    "d7h3"
+   ],
+   "rating": 560,
+   "dica": "Procura um xeque com a dama em que o rei preto não tenha para onde ir. O teu rei ajuda a cobrir as casas.",
+   "explicacao": "Qh3# é mate: o rei preto está encostado na borda, a dama dá xeque e as casas de fuga estão cobertas pelo teu rei e por ela.",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c7-mate-dama-final-03",
+   "temas": [
+    "mate-dama-final"
+   ],
+   "fen": "8/8/8/8/8/3K4/4Q3/2k5 w - - 0 1",
+   "lances": [
+    "e2c2"
+   ],
+   "rating": 560,
+   "dica": "Procura um xeque com a dama em que o rei preto não tenha para onde ir. O teu rei ajuda a cobrir as casas.",
+   "explicacao": "Qc2# é mate: o rei preto está encostado na borda, a dama dá xeque e as casas de fuga estão cobertas pelo teu rei e por ela.",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c7-mate-dama-final-04",
+   "temas": [
+    "mate-dama-final"
+   ],
+   "fen": "8/Q7/8/8/8/8/5K2/7k w - - 0 1",
+   "lances": [
+    "a7h7"
+   ],
+   "rating": 560,
+   "dica": "Procura um xeque com a dama em que o rei preto não tenha para onde ir. O teu rei ajuda a cobrir as casas.",
+   "explicacao": "Qh7# é mate: o rei preto está encostado na borda, a dama dá xeque e as casas de fuga estão cobertas pelo teu rei e por ela.",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c7-mate-dama-final-05",
+   "temas": [
+    "mate-dama-final"
+   ],
+   "fen": "8/8/k7/2K5/8/8/8/7Q w - - 0 1",
+   "lances": [
+    "h1a8"
+   ],
+   "rating": 560,
+   "dica": "Procura um xeque com a dama em que o rei preto não tenha para onde ir. O teu rei ajuda a cobrir as casas.",
+   "explicacao": "Qa8# é mate: o rei preto está encostado na borda, a dama dá xeque e as casas de fuga estão cobertas pelo teu rei e por ela.",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c7-mate-dama-final-08",
+   "temas": [
+    "mate-dama-final"
+   ],
+   "fen": "8/6Q1/8/8/8/K7/8/1k6 w - - 0 1",
+   "lances": [
+    "g7b2"
+   ],
+   "rating": 560,
+   "dica": "Procura um xeque com a dama em que o rei preto não tenha para onde ir. O teu rei ajuda a cobrir as casas.",
+   "explicacao": "Qb2# é mate: o rei preto está encostado na borda, a dama dá xeque e as casas de fuga estão cobertas pelo teu rei e por ela.",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c7-mate-dama-final-06",
+   "temas": [
+    "mate-dama-final"
+   ],
+   "fen": "8/8/6Q1/8/8/7k/4K3/8 w - - 0 1",
+   "lances": [
+    "e2f3",
+    "h3h4"
+   ],
+   "rating": 700,
+   "dica": "Aqui não dá mate em 1. Faz um lance de espera ou de aproximação que tire todas as casas do rei preto, sem dar afogamento.",
+   "explicacao": "Kf3 é o lance preciso: seja qual for a resposta do rei preto, tu dá mate no lance seguinte. Primeiro limita o rei, depois dá o xeque final.",
+   "mateFinal": true,
+   "enunciado": "Dá mate em 2 lances."
+  },
+  {
+   "id": "c7-mate-dama-final-07",
+   "temas": [
+    "mate-dama-final"
+   ],
+   "fen": "8/8/4K3/7k/1Q6/8/8/8 w - - 0 1",
+   "lances": [
+    "e6f6",
+    "h5h6"
+   ],
+   "rating": 700,
+   "dica": "Aqui não dá mate em 1. Faz um lance de espera ou de aproximação que tire todas as casas do rei preto, sem dar afogamento.",
+   "explicacao": "Kf6 é o lance preciso: seja qual for a resposta do rei preto, tu dá mate no lance seguinte. Primeiro limita o rei, depois dá o xeque final.",
+   "mateFinal": true,
+   "enunciado": "Dá mate em 2 lances."
+  },
+  {
+   "id": "c7-mate-dama-final-09",
+   "temas": [
+    "mate-dama-final"
+   ],
+   "fen": "8/8/8/2Q5/k7/8/2K5/8 w - - 0 1",
+   "lances": [
+    "c5b6",
+    "a4a3"
+   ],
+   "rating": 700,
+   "dica": "Aqui não dá mate em 1. Faz um lance de espera ou de aproximação que tire todas as casas do rei preto, sem dar afogamento.",
+   "explicacao": "Qb6 é o lance preciso: seja qual for a resposta do rei preto, tu dá mate no lance seguinte. Primeiro limita o rei, depois dá o xeque final.",
+   "mateFinal": true,
+   "enunciado": "Dá mate em 2 lances."
+  },
+  {
+   "id": "c7-mate-dama-final-10",
+   "temas": [
+    "mate-dama-final"
+   ],
+   "fen": "2k5/8/3K2Q1/8/8/8/8/8 w - - 0 1",
+   "lances": [
+    "g6b1",
+    "c8d8"
+   ],
+   "rating": 700,
+   "dica": "Aqui não dá mate em 1. Faz um lance de espera ou de aproximação que tire todas as casas do rei preto, sem dar afogamento.",
+   "explicacao": "Qb1 é o lance preciso: seja qual for a resposta do rei preto, tu dá mate no lance seguinte. Primeiro limita o rei, depois dá o xeque final.",
+   "mateFinal": true,
+   "enunciado": "Dá mate em 2 lances."
+  },
+  {
+   "id": "c7-mate-dama-final-11",
+   "temas": [
+    "mate-dama-final"
+   ],
+   "fen": "3k4/8/5K2/8/8/2Q5/8/8 w - - 0 1",
+   "lances": [
+    "f6e6",
+    "d8e8"
+   ],
+   "rating": 700,
+   "dica": "Aqui não dá mate em 1. Faz um lance de espera ou de aproximação que tire todas as casas do rei preto, sem dar afogamento.",
+   "explicacao": "Ke6 é o lance preciso: seja qual for a resposta do rei preto, tu dá mate no lance seguinte. Primeiro limita o rei, depois dá o xeque final.",
+   "mateFinal": true,
+   "enunciado": "Dá mate em 2 lances."
+  },
+  {
+   "id": "c7-mate-dama-final-12",
+   "temas": [
+    "mate-dama-final"
+   ],
+   "fen": "8/8/8/5Q2/5K2/8/8/4k3 w - - 0 1",
+   "lances": [
+    "f4e3",
+    "e1d1"
+   ],
+   "rating": 700,
+   "dica": "Aqui não dá mate em 1. Faz um lance de espera ou de aproximação que tire todas as casas do rei preto, sem dar afogamento.",
+   "explicacao": "Ke3 é o lance preciso: seja qual for a resposta do rei preto, tu dá mate no lance seguinte. Primeiro limita o rei, depois dá o xeque final.",
+   "mateFinal": true,
+   "enunciado": "Dá mate em 2 lances."
+  },
+  {
+   "id": "c7-mate-torre-final-05",
+   "temas": [
+    "mate-torre-final"
+   ],
+   "fen": "8/3R4/8/8/8/k1K5/8/8 w - - 0 1",
+   "lances": [
+    "d7a7"
+   ],
+   "rating": 620,
+   "dica": "Procura um xeque com a torre em que o rei preto não tenha para onde ir. O teu rei ajuda a cobrir as casas.",
+   "explicacao": "Ra7# é mate: o rei preto está encostado na borda, a torre dá xeque e as casas de fuga estão cobertas pelo teu rei e por ela mesma.",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c7-mate-torre-final-08",
+   "temas": [
+    "mate-torre-final"
+   ],
+   "fen": "8/8/8/8/2R5/K7/8/k7 w - - 0 1",
+   "lances": [
+    "c4c1"
+   ],
+   "rating": 620,
+   "dica": "Procura um xeque com a torre em que o rei preto não tenha para onde ir. O teu rei ajuda a cobrir as casas.",
+   "explicacao": "Rc1# é mate: o rei preto está encostado na borda, a torre dá xeque e as casas de fuga estão cobertas pelo teu rei e por ela mesma.",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c7-mate-torre-final-09",
+   "temas": [
+    "mate-torre-final"
+   ],
+   "fen": "8/8/5K1k/8/8/2R5/8/8 w - - 0 1",
+   "lances": [
+    "c3h3"
+   ],
+   "rating": 620,
+   "dica": "Procura um xeque com a torre em que o rei preto não tenha para onde ir. O teu rei ajuda a cobrir as casas.",
+   "explicacao": "Rh3# é mate: o rei preto está encostado na borda, a torre dá xeque e as casas de fuga estão cobertas pelo teu rei e por ela mesma.",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c7-mate-torre-final-10",
+   "temas": [
+    "mate-torre-final"
+   ],
+   "fen": "8/6R1/8/8/8/1K6/8/k7 w - - 0 1",
+   "lances": [
+    "g7g1"
+   ],
+   "rating": 620,
+   "dica": "Procura um xeque com a torre em que o rei preto não tenha para onde ir. O teu rei ajuda a cobrir as casas.",
+   "explicacao": "Rg1# é mate: o rei preto está encostado na borda, a torre dá xeque e as casas de fuga estão cobertas pelo teu rei e por ela mesma.",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c7-mate-torre-final-11",
+   "temas": [
+    "mate-torre-final"
+   ],
+   "fen": "3R4/8/8/8/8/5K1k/8/8 w - - 0 1",
+   "lances": [
+    "d8h8"
+   ],
+   "rating": 620,
+   "dica": "Procura um xeque com a torre em que o rei preto não tenha para onde ir. O teu rei ajuda a cobrir as casas.",
+   "explicacao": "Rh8# é mate: o rei preto está encostado na borda, a torre dá xeque e as casas de fuga estão cobertas pelo teu rei e por ela mesma.",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c7-mate-torre-final-12",
+   "temas": [
+    "mate-torre-final"
+   ],
+   "fen": "8/8/8/8/8/3K4/R7/3k4 w - - 0 1",
+   "lances": [
+    "a2a1"
+   ],
+   "rating": 620,
+   "dica": "Procura um xeque com a torre em que o rei preto não tenha para onde ir. O teu rei ajuda a cobrir as casas.",
+   "explicacao": "Ra1# é mate: o rei preto está encostado na borda, a torre dá xeque e as casas de fuga estão cobertas pelo teu rei e por ela mesma.",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c7-mate-torre-final-01",
+   "temas": [
+    "mate-torre-final"
+   ],
+   "fen": "8/7R/2K5/k7/8/8/8/8 w - - 0 1",
+   "lances": [
+    "h7h4",
+    "a5a6"
+   ],
+   "rating": 760,
+   "dica": "Aqui não dá mate em 1. Faz um lance de espera ou de aproximação que tire todas as casas do rei preto, sem dar afogamento.",
+   "explicacao": "Rh4 é o lance preciso: seja qual for a resposta do rei preto, tu dá mate no lance seguinte. Primeiro limita o rei, depois dá o xeque final.",
+   "mateFinal": true,
+   "enunciado": "Dá mate em 2 lances."
+  },
+  {
+   "id": "c7-mate-torre-final-02",
+   "temas": [
+    "mate-torre-final"
+   ],
+   "fen": "8/8/8/8/5K2/4R3/8/5k2 w - - 0 1",
+   "lances": [
+    "f4g3",
+    "f1g1"
+   ],
+   "rating": 760,
+   "dica": "Aqui não dá mate em 1. Faz um lance de espera ou de aproximação que tire todas as casas do rei preto, sem dar afogamento.",
+   "explicacao": "Kg3 é o lance preciso: seja qual for a resposta do rei preto, tu dá mate no lance seguinte. Primeiro limita o rei, depois dá o xeque final.",
+   "mateFinal": true,
+   "enunciado": "Dá mate em 2 lances."
+  },
+  {
+   "id": "c7-mate-torre-final-03",
+   "temas": [
+    "mate-torre-final"
+   ],
+   "fen": "3k4/8/4K3/7R/8/8/8/8 w - - 0 1",
+   "lances": [
+    "h5c5",
+    "d8e8"
+   ],
+   "rating": 760,
+   "dica": "Aqui não dá mate em 1. Faz um lance de espera ou de aproximação que tire todas as casas do rei preto, sem dar afogamento.",
+   "explicacao": "Rc5 é o lance preciso: seja qual for a resposta do rei preto, tu dá mate no lance seguinte. Primeiro limita o rei, depois dá o xeque final.",
+   "mateFinal": true,
+   "enunciado": "Dá mate em 2 lances."
+  },
+  {
+   "id": "c7-mate-torre-final-04",
+   "temas": [
+    "mate-torre-final"
+   ],
+   "fen": "5K2/7k/8/8/4R3/8/8/8 w - - 0 1",
+   "lances": [
+    "e4e6",
+    "h7h8"
+   ],
+   "rating": 760,
+   "dica": "Aqui não dá mate em 1. Faz um lance de espera ou de aproximação que tire todas as casas do rei preto, sem dar afogamento.",
+   "explicacao": "Re6 é o lance preciso: seja qual for a resposta do rei preto, tu dá mate no lance seguinte. Primeiro limita o rei, depois dá o xeque final.",
+   "mateFinal": true,
+   "enunciado": "Dá mate em 2 lances."
+  },
+  {
+   "id": "c7-mate-torre-final-06",
+   "temas": [
+    "mate-torre-final"
+   ],
+   "fen": "8/8/8/4R3/2K5/8/8/3k4 w - - 0 1",
+   "lances": [
+    "c4c3",
+    "d1c1"
+   ],
+   "rating": 760,
+   "dica": "Aqui não dá mate em 1. Faz um lance de espera ou de aproximação que tire todas as casas do rei preto, sem dar afogamento.",
+   "explicacao": "Kc3 é o lance preciso: seja qual for a resposta do rei preto, tu dá mate no lance seguinte. Primeiro limita o rei, depois dá o xeque final.",
+   "mateFinal": true,
+   "enunciado": "Dá mate em 2 lances."
+  },
+  {
+   "id": "c7-mate-torre-final-07",
+   "temas": [
+    "mate-torre-final"
+   ],
+   "fen": "8/8/8/8/5K2/7k/8/4R3 w - - 0 1",
+   "lances": [
+    "e1e2",
+    "h3h4"
+   ],
+   "rating": 760,
+   "dica": "Aqui não dá mate em 1. Faz um lance de espera ou de aproximação que tire todas as casas do rei preto, sem dar afogamento.",
+   "explicacao": "Re2 é o lance preciso: seja qual for a resposta do rei preto, tu dá mate no lance seguinte. Primeiro limita o rei, depois dá o xeque final.",
+   "mateFinal": true,
+   "enunciado": "Dá mate em 2 lances."
+  },
+  {
+   "id": "c7-oposicao-01",
+   "temas": [
+    "oposicao"
+   ],
+   "fen": "8/k7/8/8/8/8/1P1K4/8 w - - 0 1",
+   "lances": [
+    "d2c3"
+   ],
+   "aceitos": [
+    "d2d3"
+   ],
+   "rating": 800,
+   "dica": "Só o rei pode ajudar o peão aqui. Procura a casa que te dá a oposição ou que domina a casa na frente do peão.",
+   "explicacao": "Kc3 é um dos lances que mantêm a vitória (a oposição ou a casa-chave). Outros lances, como b4, deixam o rei preto segurar o empate."
+  },
+  {
+   "id": "c7-oposicao-02",
+   "temas": [
+    "oposicao"
+   ],
+   "fen": "8/8/8/K7/5P2/1k6/8/8 w - - 0 1",
+   "lances": [
+    "a5b5"
+   ],
+   "aceitos": [
+    "f4f5"
+   ],
+   "rating": 800,
+   "dica": "Só o rei pode ajudar o peão aqui. Procura a casa que te dá a oposição ou que domina a casa na frente do peão.",
+   "explicacao": "Kb5 é um dos lances que mantêm a vitória (a oposição ou a casa-chave). Outros lances, como Kb6, deixam o rei preto segurar o empate."
+  },
+  {
+   "id": "c7-oposicao-03",
+   "temas": [
+    "oposicao"
+   ],
+   "fen": "8/4k3/8/1P6/4K3/8/8/8 w - - 0 1",
+   "lances": [
+    "e4d5"
+   ],
+   "rating": 800,
+   "dica": "Só o rei pode ajudar o peão aqui. Procura a casa que te dá a oposição ou que domina a casa na frente do peão.",
+   "explicacao": "Kd5 é o único lance que mantém a vitória (a oposição ou a casa-chave). Outros lances, como Kd3, deixam o rei preto segurar o empate."
+  },
+  {
+   "id": "c7-oposicao-04",
+   "temas": [
+    "oposicao"
+   ],
+   "fen": "1k4K1/8/8/8/8/8/3P4/8 w - - 0 1",
+   "lances": [
+    "g8f7"
+   ],
+   "aceitos": [
+    "g8f8"
+   ],
+   "rating": 800,
+   "dica": "Só o rei pode ajudar o peão aqui. Procura a casa que te dá a oposição ou que domina a casa na frente do peão.",
+   "explicacao": "Kf7 é um dos lances que mantêm a vitória (a oposição ou a casa-chave). Outros lances, como Kg7, deixam o rei preto segurar o empate."
+  },
+  {
+   "id": "c7-oposicao-05",
+   "temas": [
+    "oposicao"
+   ],
+   "fen": "8/8/8/1k6/8/2P1K3/8/8 w - - 0 1",
+   "lances": [
+    "e3d4"
+   ],
+   "rating": 800,
+   "dica": "Só o rei pode ajudar o peão aqui. Procura a casa que te dá a oposição ou que domina a casa na frente do peão.",
+   "explicacao": "Kd4 é o único lance que mantém a vitória (a oposição ou a casa-chave). Outros lances, como Kd2, deixam o rei preto segurar o empate."
+  },
+  {
+   "id": "c7-oposicao-06",
+   "temas": [
+    "oposicao"
+   ],
+   "fen": "5k2/8/8/3P4/3K4/8/8/8 w - - 0 1",
+   "lances": [
+    "d4c5"
+   ],
+   "rating": 800,
+   "dica": "Só o rei pode ajudar o peão aqui. Procura a casa que te dá a oposição ou que domina a casa na frente do peão.",
+   "explicacao": "Kc5 é o único lance que mantém a vitória (a oposição ou a casa-chave). Outros lances, como Kd3, deixam o rei preto segurar o empate."
+  },
+  {
+   "id": "c7-oposicao-07",
+   "temas": [
+    "oposicao"
+   ],
+   "fen": "8/8/8/8/3P1k2/8/4K3/8 w - - 0 1",
+   "lances": [
+    "e2d3"
+   ],
+   "rating": 800,
+   "dica": "Só o rei pode ajudar o peão aqui. Procura a casa que te dá a oposição ou que domina a casa na frente do peão.",
+   "explicacao": "Kd3 é o único lance que mantém a vitória (a oposição ou a casa-chave). Outros lances, como Kd2, deixam o rei preto segurar o empate."
+  },
+  {
+   "id": "c7-oposicao-08",
+   "temas": [
+    "oposicao"
+   ],
+   "fen": "8/8/4k3/8/8/2P2K2/8/8 w - - 0 1",
+   "lances": [
+    "f3e4"
+   ],
+   "rating": 800,
+   "dica": "Só o rei pode ajudar o peão aqui. Procura a casa que te dá a oposição ou que domina a casa na frente do peão.",
+   "explicacao": "Ke4 é o único lance que mantém a vitória (a oposição ou a casa-chave). Outros lances, como Ke3, deixam o rei preto segurar o empate."
+  },
+  {
+   "id": "c7-oposicao-09",
+   "temas": [
+    "oposicao"
+   ],
+   "fen": "8/8/4K3/8/3kP3/8/8/8 w - - 0 1",
+   "lances": [
+    "e6f5"
+   ],
+   "aceitos": [
+    "e4e5"
+   ],
+   "rating": 800,
+   "dica": "Só o rei pode ajudar o peão aqui. Procura a casa que te dá a oposição ou que domina a casa na frente do peão.",
+   "explicacao": "Kf5 é um dos lances que mantêm a vitória (a oposição ou a casa-chave). Outros lances, como Kd7, deixam o rei preto segurar o empate."
+  },
+  {
+   "id": "c7-oposicao-10",
+   "temas": [
+    "oposicao"
+   ],
+   "fen": "8/8/8/2k5/8/8/1K1P4/8 w - - 0 1",
+   "lances": [
+    "b2c3"
+   ],
+   "rating": 800,
+   "dica": "Só o rei pode ajudar o peão aqui. Procura a casa que te dá a oposição ou que domina a casa na frente do peão.",
+   "explicacao": "Kc3 é o único lance que mantém a vitória (a oposição ou a casa-chave). Outros lances, como Kb3, deixam o rei preto segurar o empate."
+  },
+  {
+   "id": "c7-quadrado-01",
+   "temas": [
+    "quadrado"
+   ],
+   "fen": "1k6/8/8/8/K7/4P3/8/8 b - - 0 1",
+   "lances": [
+    "b8c7"
+   ],
+   "aceitos": [
+    "b8c8"
+   ],
+   "rating": 760,
+   "dica": "O peão branco precisa de 5 lances para promover. Imagina o quadrado que ele forma até a oitava fileira: o teu rei consegue entrar nele?",
+   "explicacao": "Kc7 leva o rei preto para dentro do \"quadrado\" do peão, e daí ele consegue alcançá-lo. Os outros lances deixam o rei fora do quadrado: o peão promove sem ninguém segurar."
+  },
+  {
+   "id": "c7-quadrado-02",
+   "temas": [
+    "quadrado"
+   ],
+   "fen": "1k2K3/8/8/2P5/8/8/8/8 b - - 0 1",
+   "lances": [
+    "b8c8"
+   ],
+   "aceitos": [
+    "b8c7"
+   ],
+   "rating": 760,
+   "dica": "O peão branco precisa de 3 lances para promover. Imagina o quadrado que ele forma até a oitava fileira: o teu rei consegue entrar nele?",
+   "explicacao": "Kc8 leva o rei preto para dentro do \"quadrado\" do peão, e daí ele consegue alcançá-lo. Os outros lances deixam o rei fora do quadrado: o peão promove sem ninguém segurar."
+  },
+  {
+   "id": "c7-quadrado-03",
+   "temas": [
+    "quadrado"
+   ],
+   "fen": "7K/8/8/3k1P2/8/8/8/8 b - - 0 1",
+   "lances": [
+    "d5e5"
+   ],
+   "rating": 760,
+   "dica": "O peão branco precisa de 3 lances para promover. Imagina o quadrado que ele forma até a oitava fileira: o teu rei consegue entrar nele?",
+   "explicacao": "Ke5 leva o rei preto para dentro do \"quadrado\" do peão, e daí ele consegue alcançá-lo. Os outros lances deixam o rei fora do quadrado: o peão promove sem ninguém segurar."
+  },
+  {
+   "id": "c7-quadrado-04",
+   "temas": [
+    "quadrado"
+   ],
+   "fen": "3k4/8/1P3K2/8/8/8/8/8 b - - 0 1",
+   "lances": [
+    "d8c8"
+   ],
+   "aceitos": [
+    "d8d7"
+   ],
+   "rating": 760,
+   "dica": "O peão branco precisa de 2 lances para promover. Imagina o quadrado que ele forma até a oitava fileira: o teu rei consegue entrar nele?",
+   "explicacao": "Kc8 leva o rei preto para dentro do \"quadrado\" do peão, e daí ele consegue alcançá-lo. Os outros lances deixam o rei fora do quadrado: o peão promove sem ninguém segurar."
+  },
+  {
+   "id": "c7-quadrado-05",
+   "temas": [
+    "quadrado"
+   ],
+   "fen": "1K6/8/8/8/8/1P6/5k2/8 b - - 0 1",
+   "lances": [
+    "f2e3"
+   ],
+   "rating": 760,
+   "dica": "O peão branco precisa de 5 lances para promover. Imagina o quadrado que ele forma até a oitava fileira: o teu rei consegue entrar nele?",
+   "explicacao": "Ke3 leva o rei preto para dentro do \"quadrado\" do peão, e daí ele consegue alcançá-lo. Os outros lances deixam o rei fora do quadrado: o peão promove sem ninguém segurar."
+  },
+  {
+   "id": "c7-quadrado-06",
+   "temas": [
+    "quadrado"
+   ],
+   "fen": "8/8/8/4P2k/K7/8/8/8 b - - 0 1",
+   "lances": [
+    "h5g6"
+   ],
+   "aceitos": [
+    "h5g5"
+   ],
+   "rating": 760,
+   "dica": "O peão branco precisa de 3 lances para promover. Imagina o quadrado que ele forma até a oitava fileira: o teu rei consegue entrar nele?",
+   "explicacao": "Kg6 leva o rei preto para dentro do \"quadrado\" do peão, e daí ele consegue alcançá-lo. Os outros lances deixam o rei fora do quadrado: o peão promove sem ninguém segurar."
+  },
+  {
+   "id": "c7-quadrado-07",
+   "temas": [
+    "quadrado"
+   ],
+   "fen": "3K4/8/8/3P4/1k6/8/8/8 b - - 0 1",
+   "lances": [
+    "b4c5"
+   ],
+   "rating": 760,
+   "dica": "O peão branco precisa de 3 lances para promover. Imagina o quadrado que ele forma até a oitava fileira: o teu rei consegue entrar nele?",
+   "explicacao": "Kc5 leva o rei preto para dentro do \"quadrado\" do peão, e daí ele consegue alcançá-lo. Os outros lances deixam o rei fora do quadrado: o peão promove sem ninguém segurar."
+  },
+  {
+   "id": "c7-quadrado-08",
+   "temas": [
+    "quadrado"
+   ],
+   "fen": "8/8/3k4/6P1/8/6K1/8/8 b - - 0 1",
+   "lances": [
+    "d6e6"
+   ],
+   "aceitos": [
+    "d6e7"
+   ],
+   "rating": 760,
+   "dica": "O peão branco precisa de 3 lances para promover. Imagina o quadrado que ele forma até a oitava fileira: o teu rei consegue entrar nele?",
+   "explicacao": "Ke6 leva o rei preto para dentro do \"quadrado\" do peão, e daí ele consegue alcançá-lo. Os outros lances deixam o rei fora do quadrado: o peão promove sem ninguém segurar."
+  },
+  {
+   "id": "c7-quadrado-09",
+   "temas": [
+    "quadrado"
+   ],
+   "fen": "8/4K3/1Pk5/8/8/8/8/8 b - - 0 1",
+   "lances": [
+    "c6b7"
+   ],
+   "aceitos": [
+    "c6b6"
+   ],
+   "rating": 760,
+   "dica": "O peão branco precisa de 2 lances para promover. Imagina o quadrado que ele forma até a oitava fileira: o teu rei consegue entrar nele?",
+   "explicacao": "Kb7 leva o rei preto para dentro do \"quadrado\" do peão, e daí ele consegue alcançá-lo. Os outros lances deixam o rei fora do quadrado: o peão promove sem ninguém segurar."
+  },
+  {
+   "id": "c7-quadrado-10",
+   "temas": [
+    "quadrado"
+   ],
+   "fen": "8/8/1k6/8/8/3K4/1P6/8 b - - 0 1",
+   "lances": [
+    "b6b5"
+   ],
+   "rating": 760,
+   "dica": "O peão branco precisa de 6 lances para promover. Imagina o quadrado que ele forma até a oitava fileira: o teu rei consegue entrar nele?",
+   "explicacao": "Kb5 leva o rei preto para dentro do \"quadrado\" do peão, e daí ele consegue alcançá-lo. Os outros lances deixam o rei fora do quadrado: o peão promove sem ninguém segurar."
+  },
+  {
+   "id": "c7-quadrado-11",
+   "temas": [
+    "quadrado"
+   ],
+   "fen": "4K3/8/2P5/2k5/8/8/8/8 b - - 0 1",
+   "lances": [
+    "c5d6"
+   ],
+   "aceitos": [
+    "c5c6"
+   ],
+   "rating": 760,
+   "dica": "O peão branco precisa de 2 lances para promover. Imagina o quadrado que ele forma até a oitava fileira: o teu rei consegue entrar nele?",
+   "explicacao": "Kd6 leva o rei preto para dentro do \"quadrado\" do peão, e daí ele consegue alcançá-lo. Os outros lances deixam o rei fora do quadrado: o peão promove sem ninguém segurar."
+  },
+  {
+   "id": "c7-rei-peao-01",
+   "temas": [
+    "rei-peao"
+   ],
+   "fen": "8/8/4P3/1k6/8/1K6/8/8 w - - 0 1",
+   "lances": [
+    "e6e7"
+   ],
+   "rating": 700,
+   "dica": "O teu rei já está bem colocado. Pensa se agora é hora de avançar o peão.",
+   "explicacao": "e7 vence: o rei está na frente do peão e agora é a hora de empurrar. Outros lances, como Kc3, deixam escapar a vitória."
+  },
+  {
+   "id": "c7-rei-peao-02",
+   "temas": [
+    "rei-peao"
+   ],
+   "fen": "8/K7/8/8/8/8/5Pk1/8 w - - 0 1",
+   "lances": [
+    "f2f4"
+   ],
+   "rating": 700,
+   "dica": "O teu rei já está bem colocado. Pensa se agora é hora de avançar o peão.",
+   "explicacao": "f4 vence: o rei está na frente do peão e agora é a hora de empurrar. Outros lances, como Kb7, deixam escapar a vitória."
+  },
+  {
+   "id": "c7-rei-peao-03",
+   "temas": [
+    "rei-peao"
+   ],
+   "fen": "8/8/8/3P4/3k4/6K1/8/8 w - - 0 1",
+   "lances": [
+    "d5d6"
+   ],
+   "rating": 700,
+   "dica": "O teu rei já está bem colocado. Pensa se agora é hora de avançar o peão.",
+   "explicacao": "d6 vence: o rei está na frente do peão e agora é a hora de empurrar. Outros lances, como Kf4, deixam escapar a vitória."
+  },
+  {
+   "id": "c7-rei-peao-04",
+   "temas": [
+    "rei-peao"
+   ],
+   "fen": "3K4/8/8/8/8/4P3/3k4/8 w - - 0 1",
+   "lances": [
+    "e3e4"
+   ],
+   "rating": 700,
+   "dica": "O teu rei já está bem colocado. Pensa se agora é hora de avançar o peão.",
+   "explicacao": "e4 vence: o rei está na frente do peão e agora é a hora de empurrar. Outros lances, como Kc7, deixam escapar a vitória."
+  },
+  {
+   "id": "c7-rei-peao-05",
+   "temas": [
+    "rei-peao"
+   ],
+   "fen": "8/8/8/8/7K/8/1P6/2k5 w - - 0 1",
+   "lances": [
+    "b2b3"
+   ],
+   "aceitos": [
+    "b2b4"
+   ],
+   "rating": 700,
+   "dica": "O teu rei já está bem colocado. Pensa se agora é hora de avançar o peão.",
+   "explicacao": "b3 vence: o rei está na frente do peão e agora é a hora de empurrar. Outros lances, como Kg5, deixam escapar a vitória."
+  },
+  {
+   "id": "c7-rei-peao-06",
+   "temas": [
+    "rei-peao"
+   ],
+   "fen": "8/8/8/3P4/3k4/8/8/3K4 w - - 0 1",
+   "lances": [
+    "d5d6"
+   ],
+   "rating": 700,
+   "dica": "O teu rei já está bem colocado. Pensa se agora é hora de avançar o peão.",
+   "explicacao": "d6 vence: o rei está na frente do peão e agora é a hora de empurrar. Outros lances, como Kc2, deixam escapar a vitória."
+  },
+  {
+   "id": "c7-rei-peao-07",
+   "temas": [
+    "rei-peao"
+   ],
+   "fen": "8/8/3P4/3k4/8/8/K7/8 w - - 0 1",
+   "lances": [
+    "d6d7"
+   ],
+   "rating": 700,
+   "dica": "O teu rei já está bem colocado. Pensa se agora é hora de avançar o peão.",
+   "explicacao": "d7 vence: o rei está na frente do peão e agora é a hora de empurrar. Outros lances, como Kb2, deixam escapar a vitória."
+  },
+  {
+   "id": "c7-rei-peao-08",
+   "temas": [
+    "rei-peao"
+   ],
+   "fen": "8/8/8/5K2/8/4Pk2/8/8 w - - 0 1",
+   "lances": [
+    "e3e4"
+   ],
+   "rating": 700,
+   "dica": "O teu rei já está bem colocado. Pensa se agora é hora de avançar o peão.",
+   "explicacao": "e4 vence: o rei está na frente do peão e agora é a hora de empurrar. Outros lances, como Kf6, deixam escapar a vitória."
+  },
+  {
+   "id": "c7-rei-peao-09",
+   "temas": [
+    "rei-peao"
+   ],
+   "fen": "8/8/3P4/k7/8/8/1K6/8 w - - 0 1",
+   "lances": [
+    "d6d7"
+   ],
+   "rating": 700,
+   "dica": "O teu rei já está bem colocado. Pensa se agora é hora de avançar o peão.",
+   "explicacao": "d7 vence: o rei está na frente do peão e agora é a hora de empurrar. Outros lances, como Kc3, deixam escapar a vitória."
+  },
+  {
+   "id": "c7-rei-peao-10",
+   "temas": [
+    "rei-peao"
+   ],
+   "fen": "8/8/8/4P3/2k5/8/8/K7 w - - 0 1",
+   "lances": [
+    "e5e6"
+   ],
+   "rating": 700,
+   "dica": "O teu rei já está bem colocado. Pensa se agora é hora de avançar o peão.",
+   "explicacao": "e6 vence: o rei está na frente do peão e agora é a hora de empurrar. Outros lances, como Kb1, deixam escapar a vitória."
+  },
+  {
+   "id": "c7-rei-peao-11",
+   "temas": [
+    "rei-peao"
+   ],
+   "fen": "8/8/8/8/1P6/k3K3/8/8 w - - 0 1",
+   "lances": [
+    "b4b5"
+   ],
+   "rating": 700,
+   "dica": "O teu rei já está bem colocado. Pensa se agora é hora de avançar o peão.",
+   "explicacao": "b5 vence: o rei está na frente do peão e agora é a hora de empurrar. Outros lances, como Kf3, deixam escapar a vitória."
+  }
+ ]
+}

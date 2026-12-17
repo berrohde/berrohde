@@ -1,0 +1,654 @@
+{
+  "id": "cap1",
+  "ordem": 1,
+  "titulo": "Não deixar peça de graça",
+  "subtitulo": "A fundação: olhar antes de mover",
+  "professor": "torre",
+  "icone": "🧱",
+  "conjuntoProblemas": "cap1",
+  "aulas": [
+    {
+      "id": "c1-a1",
+      "titulo": "Quem ataca? Quem defende?",
+      "resumo": "Aprende a ver o que está atacado e o que está defendido.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Seja bem-vindo. Eu sou {{torre}}. Primeiro a fundação, depois o telhado. E a fundação do xadrez é simples: não deixar peça de graça.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Antes de mover qualquer peça, tu olha duas coisas: quem está atacado e quem está defendido. Vamos assentar esse hábito tijolo por tijolo.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/8/3b4/8/5N2/8/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "d5",
+              "para": "f3",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "O bispo preto em d5 ataca o cavalo branco em f3. A seta vermelha mostra o ataque. E tem alguém protegendo esse cavalo? Ninguém. Ele está sozinho.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/8/3b4/8/5N2/6B1/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "d5",
+              "para": "f3",
+              "cor": "vermelho"
+            },
+            {
+              "de": "g2",
+              "para": "f3",
+              "cor": "verde"
+            }
+          ],
+          "texto": "Agora o bispo em g2 protege o cavalo, é a seta verde. Se o bispo preto capturar, tu recaptura. A casa está bem guardada.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "fen": "4k3/8/8/3b4/8/5N2/6B1/4K3 b - - 0 1",
+          "lances": [
+            "Bxf3",
+            "Bxf3"
+          ],
+          "texto": "Olha o que acontece: o bispo preto captura, tu recaptura. Foi uma troca de peças iguais: bispo por cavalo, três por três.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Guarda esta regra: peça atacada e sem defesa está pendurada. Peça atacada, mas defendida, pode ficar, se a troca não te prejudicar.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/8/2b5/4N3/8/8/4K3 w - - 0 1",
+          "texto": "Um bispo preto está atacado e ninguém o protege. Onde tu moveria?",
+          "corretos": [
+            "Nxc5"
+          ],
+          "dica": "O teu cavalo ataca uma peça preta. Olha para onde ele pode pular.",
+          "erroComum": "Mexer o rei ou outra peça e deixar o bispo em paz. Um bispo sem defesa na tua frente é presente: pega!",
+          "feedback": {
+            "acerto": "Isso! O bispo estava sem defesa, então é captura de graça.",
+            "erro": "Calma. O cavalo em e4 ataca o bispo em c5, e nada protege o bispo."
+          },
+          "setas": [
+            {
+              "de": "e4",
+              "para": "c5",
+              "cor": "vermelho"
+            }
+          ]
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "3qk3/8/8/3p1n2/4B3/8/8/4K3 w - - 0 1",
+          "texto": "O teu bispo ataca duas peças pretas. Uma está defendida, a outra não. Qual tu captura?",
+          "corretos": [
+            "Bxf5"
+          ],
+          "dica": "Olha quem protege cada peça. A dama preta defende uma delas.",
+          "erroComum": "Capturar o peão em d5. Ele está defendido pela dama: tu perde o bispo por um peão.",
+          "errosEspecificos": [
+            {
+              "lance": "Bxd5",
+              "texto": "A dama em d8 protege o peão em d5. Ela captura o teu bispo e tu fica no prejuízo."
+            }
+          ],
+          "feedback": {
+            "acerto": "Perfeito! O cavalo em f5 estava sozinho, sem defesa.",
+            "erro": "Antes de capturar, pergunta: quem protege essa peça? O peão d5 tem a dama atrás dele."
+          },
+          "setas": [
+            {
+              "de": "e4",
+              "para": "d5",
+              "cor": "vermelho"
+            },
+            {
+              "de": "e4",
+              "para": "f5",
+              "cor": "vermelho"
+            },
+            {
+              "de": "d8",
+              "para": "d5",
+              "cor": "verde"
+            }
+          ],
+          "conceito": true
+        },
+        {
+          "tipo": "fala",
+          "texto": "Muito bem. Esse olhar de antes de mover é a base de tudo. Agora tu vai treinar com problemas.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap1",
+          "tema": "proteger",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": "c1-a2",
+      "titulo": "Peça pendurada",
+      "resumo": "Como achar (e evitar) peças penduradas.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Peça pendurada é aquela que está atacada e ninguém protege. Toda vez que tu mexe, pergunta: estou pendurando alguma peça?",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/8/8/3q4/8/8/R3K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "d4",
+              "para": "a1",
+              "cor": "vermelho"
+            }
+          ],
+          "casas": [
+            {
+              "casa": "a1",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "Olha esta torre em a1. A dama preta ataca ela pela diagonal, e nenhuma peça branca a protege. Está pendurada.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/8/8/3q4/8/8/RK6 w - - 0 1",
+          "setas": [
+            {
+              "de": "d4",
+              "para": "a1",
+              "cor": "vermelho"
+            },
+            {
+              "de": "b1",
+              "para": "a1",
+              "cor": "verde"
+            }
+          ],
+          "texto": "Agora o rei está em b1 e protege a torre. Se a dama capturar, o rei captura a dama. Ninguém troca uma dama por uma torre.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "fen": "4k3/8/8/8/3q4/8/8/R3K3 b - - 0 1",
+          "lances": [
+            "Qxa1+"
+          ],
+          "texto": "E se tu ignora? A dama leva a torre de graça e ainda dá xeque. Foi uma casa sem telhado.",
+          "expressao": "triste"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Pendurar peça é o erro número um de quem está na faixa dos 400. A boa notícia é que isso se corrige com um hábito, e não com talento.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/8/8/2n5/8/8/4KB2 w - - 0 1",
+          "texto": "Tem uma peça preta pendurada. Onde tu moveria?",
+          "corretos": [
+            "Bxc4"
+          ],
+          "dica": "O teu bispo anda na diagonal. Olha para onde aponta aquela diagonal.",
+          "erroComum": "Mover o rei sem necessidade. Quando o adversário deixa peça de graça, tu pega.",
+          "feedback": {
+            "acerto": "Isso! O cavalo em c4 estava pendurado.",
+            "erro": "A diagonal f1-c4 está livre: o bispo ataca o cavalo, que ninguém defende."
+          },
+          "setas": [
+            {
+              "de": "f1",
+              "para": "c4",
+              "cor": "vermelho"
+            }
+          ]
+        },
+        {
+          "tipo": "fala",
+          "texto": "O adversário também deixa peça de graça, em geral logo depois de uma jogada nervosa. Fica de olho nas jogadas dele.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "rnb1kbnr/pppp1ppp/8/4p3/6q1/5N1P/PPPPPPP1/RNBQKB1R w KQkq - 0 3",
+          "texto": "A dama preta foi para g4. Será que ela está segura? Onde tu moveria?",
+          "corretos": [
+            "hxg4"
+          ],
+          "dica": "Um peão pode capturar uma dama. Qual peão ataca g4?",
+          "erroComum": "Continuar desenvolvendo e esquecer de olhar o que a dama preta está fazendo. Ela está dentro do alcance de um peão!",
+          "feedback": {
+            "acerto": "Sensacional! Peão captura dama. Isso pende o jogo todo.",
+            "erro": "Olha o peão em h3: ele ataca g4. A dama está pendurada para um peão."
+          },
+          "setas": [
+            {
+              "de": "h3",
+              "para": "g4",
+              "cor": "vermelho"
+            }
+          ]
+        },
+        {
+          "tipo": "fala",
+          "texto": "Viu como é? Cada peça solta no tabuleiro é uma oportunidade. Agora treina a vista.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap1",
+          "tema": "pendurada",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c1-a3",
+      "titulo": "Valor das peças e trocas",
+      "resumo": "Quanto vale cada peça e quando a troca compensa.",
+      "duracaoMin": 4,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Cada peça tem o seu peso na construção. Peão vale 1, cavalo e bispo valem 3, torre vale 5 e dama vale 9. O rei não tem preço: se cai, a obra acaba.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "casas": [
+            {
+              "casa": "a2",
+              "cor": "azul"
+            },
+            {
+              "casa": "b1",
+              "cor": "verde"
+            },
+            {
+              "casa": "c1",
+              "cor": "verde"
+            },
+            {
+              "casa": "a1",
+              "cor": "amarelo"
+            },
+            {
+              "casa": "d1",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "Olha: peão (1), cavalo e bispo (3), torre (5), dama (9). Decora essa escadinha: ela vai te acompanhar a vida toda.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Trocar é trocar peças. Troca boa: tu dá menos e leva mais. Troca ruim: o contrário. Cavalo por bispo é troca igual. Bispo por torre é lucro de dois pontos.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/4n3/3P4/8/8/8/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "d5",
+              "para": "e6",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "O peão atacando um cavalo. Peão vale 1, cavalo vale 3. O cavalo é obrigado a sair, e se ficar, tu ganha dois pontos.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "animar",
+          "fen": "4k3/8/4p3/3p4/8/8/8/3RK3 w - - 0 1",
+          "lances": [
+            "Rxd5",
+            "exd5"
+          ],
+          "texto": "Agora uma troca ruim: a torre pegou um peão defendido. Tu levou 1 ponto e perdeu 5. Prejuízo de 4.",
+          "expressao": "triste"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "r3k3/1p6/2b5/3P4/8/8/8/4K3 w - - 0 1",
+          "texto": "O bispo em c6 está defendido pelo peão b7. Mesmo assim, vale capturar? Onde tu moveria?",
+          "corretos": [
+            "dxc6"
+          ],
+          "dica": "O teu peão ataca o bispo. Quanto vale um peão? Quanto vale um bispo?",
+          "erroComum": "Pensar que, como o bispo está defendido, não dá para capturar. Com um peão, vale: tu dá 1 ponto e leva 3.",
+          "feedback": {
+            "acerto": "Isso! Se recapturarem, tu deu um peão e levou um bispo.",
+            "erro": "Peão captura bispo é troca ótima, mesmo com a peça defendida. Um peão vale 1; um bispo vale 3."
+          },
+          "setas": [
+            {
+              "de": "d5",
+              "para": "c6",
+              "cor": "vermelho"
+            },
+            {
+              "de": "b7",
+              "para": "c6",
+              "cor": "verde"
+            }
+          ],
+          "conceito": true
+        },
+        {
+          "tipo": "fala",
+          "texto": "A regra prática é: capturar com peça menor uma peça maior quase sempre compensa, mesmo que ela esteja defendida.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/4p3/3r4/4p3/2N5/8/R3K3 w - - 0 1",
+          "texto": "O teu cavalo pode capturar de dois jeitos. Qual dá mais lucro?",
+          "corretos": [
+            "Nxd5"
+          ],
+          "dica": "Compara: o peão e4 está sozinho, mas a torre d5 vale bem mais, mesmo defendida.",
+          "erroComum": "Pegar o peão e4 de graça. É bom, mas Nxd5 rende mais: cavalo (3) por torre (5).",
+          "errosEspecificos": [
+            {
+              "lance": "Nxe4",
+              "texto": "Ganhou um peão, ok. Mas tinha uma troca melhor: cavalo por torre rende dois pontos."
+            }
+          ],
+          "feedback": {
+            "acerto": "Isso! Mesmo defendida, a torre vale mais que o cavalo.",
+            "erro": "Soma os pontos: Nxd5, exd5 dá 5 por 3. Nxe4 dá só 1."
+          },
+          "setas": [
+            {
+              "de": "c3",
+              "para": "d5",
+              "cor": "vermelho"
+            },
+            {
+              "de": "c3",
+              "para": "e4",
+              "cor": "amarelo"
+            }
+          ]
+        },
+        {
+          "tipo": "fala",
+          "texto": "Agora é prática. Pensa em pontos antes de trocar.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap1",
+          "tema": "troca-boa",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c1-a4",
+      "titulo": "Capturar de graça (e fugir de iscas)",
+      "resumo": "Nem toda peça de graça é de graça. Aprende a ver a isca.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Às vezes o adversário deixa uma peça de graça. Às vezes ele finge que deixou. Isso é uma isca, e quem morde, perde.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/3p4/4p3/3Q4/8/8/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "d4",
+              "para": "e5",
+              "cor": "vermelho"
+            },
+            {
+              "de": "d6",
+              "para": "e5",
+              "cor": "verde"
+            }
+          ],
+          "texto": "A dama pode capturar o peão em e5. Mas olha a seta verde: o peão d6 protege ele.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Qxe5",
+            "dxe5"
+          ],
+          "texto": "Pegou um peão, perdeu a dama. Bem-vindo à isca.",
+          "expressao": "triste"
+        },
+        {
+          "tipo": "fala",
+          "texto": "A pergunta que protege a casa: se eu capturar, o que ele pode capturar de volta?",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/3p4/4p3/3Q2n1/8/8/4K3 w - - 0 1",
+          "texto": "Tem uma isca e uma peça de graça. Onde tu moveria?",
+          "corretos": [
+            "Qxg4"
+          ],
+          "dica": "A dama está atacada pelo peão e5. O cavalo em g4 está sozinho?",
+          "erroComum": "Capturar o peão e5 com a dama. Ele está defendido pelo peão d6.",
+          "errosEspecificos": [
+            {
+              "lance": "Qxe5",
+              "texto": "Isca! O peão d6 captura a tua dama. Tu perdeu 9 pontos por 1."
+            }
+          ],
+          "feedback": {
+            "acerto": "Ótimo! A dama saiu do ataque e ainda levou um cavalo.",
+            "erro": "A dama estava atacada pelo peão. Qxg4 tira ela de lá e pega um cavalo sem defesa."
+          },
+          "setas": [
+            {
+              "de": "d4",
+              "para": "g4",
+              "cor": "verde"
+            },
+            {
+              "de": "d4",
+              "para": "e5",
+              "cor": "vermelho"
+            }
+          ],
+          "conceito": true
+        },
+        {
+          "tipo": "fala",
+          "texto": "Agora aprende a contar. Quantos atacam? Quantos defendem? Se tu tem mais atacantes e começa com a peça menor, tu ganha.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/4p3/3r4/2B5/2N5/8/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "c3",
+              "para": "d5",
+              "cor": "vermelho"
+            },
+            {
+              "de": "c4",
+              "para": "d5",
+              "cor": "vermelho"
+            },
+            {
+              "de": "e6",
+              "para": "d5",
+              "cor": "verde"
+            }
+          ],
+          "texto": "A torre preta em d5: dois atacantes (cavalo e bispo) contra um defensor (o peão e6). Tu tem mais gente na briga.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Nxd5",
+            "exd5",
+            "Bxd5"
+          ],
+          "texto": "Cavalo pega, peão recaptura, bispo pega de novo. Tu deu um cavalo (3), levou torre e peão (6). Lucro de 3.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/4p3/3r4/2B5/2N5/8/4K3 w - - 0 1",
+          "texto": "Agora é contigo. Qual é o lance inicial dessa sequência?",
+          "corretos": [
+            "Nxd5",
+            "Bxd5"
+          ],
+          "dica": "Quando tu tem mais atacantes que o adversário tem defensores, a captura compensa.",
+          "erroComum": "Ficar com medo porque a torre está defendida. Com dois atacantes contra um defensor, a conta fecha a teu favor.",
+          "feedback": {
+            "acerto": "Isso! Contar atacantes e defensores é uma ferramenta de mestre.",
+            "erro": "Conta: dois atacantes (cavalo e bispo) contra um defensor (peão e6). Pode começar a captura."
+          }
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap1",
+          "tema": "isca",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": "c1-a5",
+      "titulo": "Checklist antes de cada lance",
+      "resumo": "Três perguntas rápidas que evitam 90% dos desastres.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Chegou a hora do telhado. Antes de cada lance, três perguntas: o que ele ameaça? O que eu deixo sem defesa? O que eu posso ganhar?",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Sempre nessa ordem. Primeiro olha a casa do vizinho, depois a tua, depois o teu plano.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/6p1/7N/8/8/8/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "g6",
+              "para": "h5",
+              "cor": "vermelho"
+            }
+          ],
+          "casas": [
+            {
+              "casa": "h5",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "Pergunta 1: o que ele ameaça? O peão g6 ataca o meu cavalo em h5. Eu preciso agir.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/6p1/7N/8/8/8/4K3 w - - 0 1",
+          "texto": "O cavalo está atacado por um peão. Onde tu moveria?",
+          "corretos": [
+            "Nf4",
+            "Ng3",
+            "Nf6+",
+            "Ng7+"
+          ],
+          "dica": "Move o cavalo para uma casa onde o peão não alcança.",
+          "erroComum": "Mexer o rei e deixar o cavalo apanhar. O peão g6 captura o cavalo no lance seguinte.",
+          "feedback": {
+            "acerto": "Isso! Cavalo salvo. Primeiro a segurança.",
+            "erro": "O cavalo precisa sair de h5. O peão g6 não alcança f4, g3, f6 e g7."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Às vezes a melhor defesa é capturar quem ataca. Vamos ver isso.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/8/8/8/2n5/R2B4/4K3 w - - 0 1",
+          "texto": "O cavalo preto em c3 ataca a tua torre. Onde tu moveria?",
+          "corretos": [
+            "Bxc3"
+          ],
+          "dica": "O teu bispo olha para c3. O cavalo está defendido?",
+          "erroComum": "Salvar a torre e deixar o cavalo lá. Tu perde a chance de ganhar uma peça.",
+          "feedback": {
+            "acerto": "Isso! Capturou quem ameaçava e ainda ganhou uma peça.",
+            "erro": "O bispo em d2 captura o cavalo em c3, que ninguém protege. Resolve a ameaça e ganha material."
+          },
+          "setas": [
+            {
+              "de": "c3",
+              "para": "a2",
+              "cor": "vermelho"
+            },
+            {
+              "de": "d2",
+              "para": "c3",
+              "cor": "verde"
+            }
+          ],
+          "conceito": true
+        },
+        {
+          "tipo": "animar",
+          "fen": "4k3/8/8/8/8/2n5/R2B4/4K3 b - - 0 1",
+          "lances": [
+            "Nxa2"
+          ],
+          "texto": "E se tu não faz o checklist? O cavalo leva a torre. É por isso que a gente pergunta antes.",
+          "expressao": "triste"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Parabéns. Tu terminou a fundação. O próximo andar é a tática, e quem te leva lá é o {{fischer}}. Ele é rabugento, mas é bom professor.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap1",
+          "tema": "checklist",
+          "quantidade": 5
+        }
+      ]
+    }
+  ]
+}

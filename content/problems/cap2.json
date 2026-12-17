@@ -1,0 +1,1028 @@
+{
+ "id": "cap2",
+ "capitulo": 2,
+ "problemas": [
+  {
+   "id": "c2-mate-corredor-10",
+   "fen": "4k3/5p2/2b2r1p/3p4/3P4/8/7q/3K4 b - - 0 1",
+   "lances": [
+    "f6f1"
+   ],
+   "temas": [
+    "mate-corredor"
+   ],
+   "rating": 520,
+   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
+   "explicacao": "A torre vai para f1 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-corredor-01",
+   "fen": "6k1/4Q3/R4p1p/2B3p1/1P1P4/3B2P1/7P/4R1K1 w - - 0 1",
+   "lances": [
+    "e7f8"
+   ],
+   "aceitos": [
+    "e7h7",
+    "a6a8"
+   ],
+   "temas": [
+    "mate-corredor"
+   ],
+   "rating": 530,
+   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
+   "explicacao": "A dama vai para f8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-corredor-06",
+   "fen": "6k1/1R3Np1/2p5/2P4Q/p1P5/P3p3/6B1/2B2K2 w - - 0 1",
+   "lances": [
+    "b7b8"
+   ],
+   "aceitos": [
+    "h5h8"
+   ],
+   "temas": [
+    "mate-corredor"
+   ],
+   "rating": 530,
+   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
+   "explicacao": "A torre vai para b8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-corredor-07",
+   "fen": "3k4/1R3Q2/5pr1/p1p5/2P3pP/3P4/P1P2K2/8 w - - 0 1",
+   "lances": [
+    "b7b8"
+   ],
+   "aceitos": [
+    "f7f8",
+    "f7d7"
+   ],
+   "temas": [
+    "mate-corredor"
+   ],
+   "rating": 530,
+   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
+   "explicacao": "A torre vai para b8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-corredor-05",
+   "fen": "5k2/Q7/2B5/4n3/PP6/3R2Pp/5P1P/5K2 w - - 0 1",
+   "lances": [
+    "d3d8"
+   ],
+   "temas": [
+    "mate-corredor"
+   ],
+   "rating": 540,
+   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
+   "explicacao": "A torre vai para d8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-corredor-08",
+   "fen": "2B2k2/1pQ4p/8/p3B1p1/P4P2/5P2/3R3P/6K1 w - - 0 1",
+   "lances": [
+    "d2d8"
+   ],
+   "temas": [
+    "mate-corredor"
+   ],
+   "rating": 550,
+   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
+   "explicacao": "A torre vai para d8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-corredor-09",
+   "fen": "2k5/p3RN2/1r4p1/2pR4/2B4p/P1P2P1P/6P1/2K5 w - - 0 1",
+   "lances": [
+    "d5d8"
+   ],
+   "temas": [
+    "mate-corredor"
+   ],
+   "rating": 570,
+   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
+   "explicacao": "A torre vai para d8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-corredor-02",
+   "fen": "2krr3/1pp2ppp/3b4/p7/Q2R2PP/5b2/1P3P2/4R1K1 b - - 0 1",
+   "lances": [
+    "e8e1"
+   ],
+   "temas": [
+    "mate-corredor"
+   ],
+   "rating": 580,
+   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
+   "explicacao": "A torre vai para e1 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-corredor-03",
+   "fen": "r1k5/1pp1Qp2/8/8/p6P/nPP2NP1/P4P2/4RBK1 w - - 0 1",
+   "lances": [
+    "e7e8"
+   ],
+   "temas": [
+    "mate-corredor"
+   ],
+   "rating": 580,
+   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
+   "explicacao": "A dama vai para e8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-corredor-04",
+   "fen": "7k/2p2pp1/1p3q2/p7/P1B2P1p/1P4rP/3r1P2/R4K2 b - - 0 1",
+   "lances": [
+    "f6a1"
+   ],
+   "temas": [
+    "mate-corredor"
+   ],
+   "rating": 580,
+   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
+   "explicacao": "A dama vai para a1 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-dama-07",
+   "fen": "2B5/1pk3pp/2p5/8/1b6/6PP/4r1NK/5q2 b - - 0 1",
+   "lances": [
+    "f1g2"
+   ],
+   "aceitos": [
+    "e2g2"
+   ],
+   "temas": [
+    "mate-dama"
+   ],
+   "rating": 560,
+   "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
+   "explicacao": "A dama vai para g2. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-dama-03",
+   "fen": "2rQ4/3Q4/p6k/4Pp2/Ppr3R1/5N2/1P4P1/3K4 w - - 0 1",
+   "lances": [
+    "d8g5"
+   ],
+   "aceitos": [
+    "d8h4"
+   ],
+   "temas": [
+    "mate-dama"
+   ],
+   "rating": 570,
+   "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
+   "explicacao": "A dama vai para g5. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-dama-01",
+   "fen": "3r1k2/p5p1/4p3/7p/2N3rP/1P3N2/P4q2/7K b - - 0 1",
+   "lances": [
+    "f2g2"
+   ],
+   "temas": [
+    "mate-dama"
+   ],
+   "rating": 580,
+   "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
+   "explicacao": "A dama vai para g2. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-dama-08",
+   "fen": "r3r2k/p3R3/6Qp/7B/3p2P1/7P/PP4p1/4R1K1 w - - 0 1",
+   "lances": [
+    "g6g7"
+   ],
+   "aceitos": [
+    "e7h7",
+    "g6h7"
+   ],
+   "temas": [
+    "mate-dama"
+   ],
+   "rating": 580,
+   "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
+   "explicacao": "A dama vai para g7. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-dama-04",
+   "fen": "2r3k1/pp4p1/8/bq2p2p/4P1b1/P5P1/1B3r1P/RK2R3 b - - 0 1",
+   "lances": [
+    "b5b2"
+   ],
+   "aceitos": [
+    "f2b2"
+   ],
+   "temas": [
+    "mate-dama"
+   ],
+   "rating": 590,
+   "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
+   "explicacao": "A dama vai para b2. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-dama-05",
+   "fen": "4kb2/1pp2pp1/4p1R1/3pP3/2bP3P/2K1Rn2/q4P2/5B2 b - - 0 1",
+   "lances": [
+    "a2b3"
+   ],
+   "aceitos": [
+    "a2d2"
+   ],
+   "temas": [
+    "mate-dama"
+   ],
+   "rating": 590,
+   "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
+   "explicacao": "A dama vai para b3. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-dama-06",
+   "fen": "5k1r/p4p2/2B1b3/R7/6Rp/2P2K2/1P1q2P1/4r3 b - - 0 1",
+   "lances": [
+    "d2e3"
+   ],
+   "temas": [
+    "mate-dama"
+   ],
+   "rating": 590,
+   "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
+   "explicacao": "A dama vai para e3. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-dama-09",
+   "fen": "2r4r/5kp1/bp5p/3nPp2/8/b5PP/2q5/K7 b - - 0 1",
+   "lances": [
+    "c2b2"
+   ],
+   "temas": [
+    "mate-dama"
+   ],
+   "rating": 590,
+   "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
+   "explicacao": "A dama vai para b2. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-dama-02",
+   "fen": "Q7/R1Nk1p1p/2p1p1rb/3pP2n/3P4/2PnqPP1/1P5P/3K1B1R b - - 0 1",
+   "lances": [
+    "e3d2"
+   ],
+   "temas": [
+    "mate-dama"
+   ],
+   "rating": 640,
+   "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
+   "explicacao": "A dama vai para d2. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-dama-10",
+   "fen": "r1b2k1r/pp3pbp/6p1/1Nn5/2P3N1/P1qPp2P/3Q1PP1/1R2KB1R b K - 0 1",
+   "lances": [
+    "c3d2"
+   ],
+   "temas": [
+    "mate-dama"
+   ],
+   "rating": 660,
+   "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
+   "explicacao": "A dama vai para d2. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-pastor-01",
+   "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+   "lances": [
+    "h5f7"
+   ],
+   "temas": [
+    "mate-pastor",
+    "ataque-pastor"
+   ],
+   "rating": 450,
+   "dica": "A dama e o bispo atacam a mesma casa. Qual é a casa mais fraca do rei preto?",
+   "explicacao": "A dama captura em f7, protegida pelo bispo em c4. O rei não pode capturar, nem fugir, nem bloquear: é o mate do pastor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-pastor-02",
+   "fen": "r1bqkbnr/ppp2ppp/2np4/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 4",
+   "lances": [
+    "h5f7"
+   ],
+   "temas": [
+    "mate-pastor",
+    "ataque-pastor"
+   ],
+   "rating": 450,
+   "dica": "A dama e o bispo atacam a mesma casa. Qual é a casa mais fraca do rei preto?",
+   "explicacao": "A dama captura em f7, protegida pelo bispo em c4. O rei não pode capturar, nem fugir, nem bloquear: é o mate do pastor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-pastor-03",
+   "fen": "r1bqkb1r/ppppnppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+   "lances": [
+    "h5f7"
+   ],
+   "aceitos": [
+    "c4f7"
+   ],
+   "temas": [
+    "mate-pastor",
+    "ataque-pastor"
+   ],
+   "rating": 450,
+   "dica": "A dama e o bispo atacam a mesma casa. Qual é a casa mais fraca do rei preto?",
+   "explicacao": "A dama captura em f7, protegida pelo bispo em c4. O rei não pode capturar, nem fugir, nem bloquear: é o mate do pastor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-pastor-04",
+   "fen": "r1bqk1nr/pppp1ppp/2n5/2b1p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+   "lances": [
+    "h5f7"
+   ],
+   "temas": [
+    "mate-pastor",
+    "ataque-pastor"
+   ],
+   "rating": 450,
+   "dica": "A dama e o bispo atacam a mesma casa. Qual é a casa mais fraca do rei preto?",
+   "explicacao": "A dama captura em f7, protegida pelo bispo em c4. O rei não pode capturar, nem fugir, nem bloquear: é o mate do pastor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-pastor-05",
+   "fen": "r1bqk1nr/ppppbppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+   "lances": [
+    "h5f7"
+   ],
+   "temas": [
+    "mate-pastor",
+    "ataque-pastor"
+   ],
+   "rating": 450,
+   "dica": "A dama e o bispo atacam a mesma casa. Qual é a casa mais fraca do rei preto?",
+   "explicacao": "A dama captura em f7, protegida pelo bispo em c4. O rei não pode capturar, nem fugir, nem bloquear: é o mate do pastor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-pastor-06",
+   "fen": "r1bqkbnr/1ppp1ppp/p1n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 4",
+   "lances": [
+    "h5f7"
+   ],
+   "temas": [
+    "mate-pastor",
+    "ataque-pastor"
+   ],
+   "rating": 450,
+   "dica": "A dama e o bispo atacam a mesma casa. Qual é a casa mais fraca do rei preto?",
+   "explicacao": "A dama captura em f7, protegida pelo bispo em c4. O rei não pode capturar, nem fugir, nem bloquear: é o mate do pastor!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-pastor-07",
+   "fen": "r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+   "lances": [
+    "g7g6"
+   ],
+   "aceitos": [
+    "d8e7",
+    "g8h6",
+    "d8f6"
+   ],
+   "temas": [
+    "mate-pastor",
+    "defesa-pastor"
+   ],
+   "rating": 560,
+   "dica": "As brancas ameaçam mate em f7 (Qxf7#). Defende f7 ou ataca a dama.",
+   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Para escapar tu precisa defender f7 (com a dama ou um cavalo) ou ganhar tempo atacando a dama.",
+   "erros": [
+    {
+     "lance": "f8e7",
+     "texto": "Depois de Be7, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "f8c5",
+     "texto": "Depois de Bc5, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "g8f6",
+     "texto": "Depois de Nf6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "g8e7",
+     "texto": "Depois de Nge7, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    }
+   ],
+   "enunciado": "Cuidado com o mate do pastor! Defende f7."
+  },
+  {
+   "id": "c2-mate-pastor-08",
+   "fen": "rnbqk1nr/pppp1ppp/8/2b1p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+   "lances": [
+    "d8e7"
+   ],
+   "aceitos": [
+    "d8f6"
+   ],
+   "temas": [
+    "mate-pastor",
+    "defesa-pastor"
+   ],
+   "rating": 560,
+   "dica": "As brancas ameaçam mate em f7 (Qxf7#). Defende f7 ou ataca a dama.",
+   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Para escapar tu precisa defender f7 (com a dama ou um cavalo) ou ganhar tempo atacando a dama.",
+   "erros": [
+    {
+     "lance": "b8c6",
+     "texto": "Depois de Nc6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "g8f6",
+     "texto": "Depois de Nf6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "a7a6",
+     "texto": "Depois de a6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "d7d6",
+     "texto": "Depois de d6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    }
+   ],
+   "enunciado": "Cuidado com o mate do pastor! Defende f7."
+  },
+  {
+   "id": "c2-mate-pastor-09",
+   "fen": "rnbqkb1r/pppp1ppp/5n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+   "lances": [
+    "f6h5"
+   ],
+   "temas": [
+    "mate-pastor",
+    "defesa-pastor"
+   ],
+   "rating": 560,
+   "dica": "As brancas ameaçam mate em f7 (Qxf7#). Defende f7 ou ataca a dama.",
+   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Para escapar tu precisa defender f7 (com a dama ou um cavalo) ou ganhar tempo atacando a dama.",
+   "erros": [
+    {
+     "lance": "b8c6",
+     "texto": "Depois de Nc6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "f8e7",
+     "texto": "Depois de Be7, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "f8c5",
+     "texto": "Depois de Bc5, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "a7a6",
+     "texto": "Depois de a6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    }
+   ],
+   "enunciado": "Cuidado com o mate do pastor! Defende f7."
+  },
+  {
+   "id": "c2-mate-pastor-10",
+   "fen": "rnbqkb1r/ppppnppp/8/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+   "lances": [
+    "d7d5"
+   ],
+   "temas": [
+    "mate-pastor",
+    "defesa-pastor"
+   ],
+   "rating": 560,
+   "dica": "As brancas ameaçam mate em f7 (Qxf7#). Defende f7 ou ataca a dama.",
+   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Para escapar tu precisa defender f7 (com a dama ou um cavalo) ou ganhar tempo atacando a dama.",
+   "erros": [
+    {
+     "lance": "a7a6",
+     "texto": "Depois de a6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "h7h6",
+     "texto": "Depois de h6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    }
+   ],
+   "enunciado": "Cuidado com o mate do pastor! Defende f7."
+  },
+  {
+   "id": "c2-mate-pastor-11",
+   "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5Q2/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+   "lances": [
+    "g8f6"
+   ],
+   "aceitos": [
+    "d8f6",
+    "f7f5",
+    "d8e7"
+   ],
+   "temas": [
+    "mate-pastor",
+    "defesa-pastor"
+   ],
+   "rating": 560,
+   "dica": "As brancas ameaçam mate em f7 (Qxf7#). Defende f7 ou ataca a dama.",
+   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Para escapar tu precisa defender f7 (com a dama ou um cavalo) ou ganhar tempo atacando a dama.",
+   "erros": [
+    {
+     "lance": "f8e7",
+     "texto": "Depois de Be7, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "f8c5",
+     "texto": "Depois de Bc5, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "g8e7",
+     "texto": "Depois de Nge7, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "a7a6",
+     "texto": "Depois de a6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    }
+   ],
+   "enunciado": "Cuidado com o mate do pastor! Defende f7."
+  },
+  {
+   "id": "c2-mate-pastor-12",
+   "fen": "rnbqk1nr/pppp1ppp/8/2b1p3/2B1P3/5Q2/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+   "lances": [
+    "g8f6"
+   ],
+   "aceitos": [
+    "d8e7",
+    "d8f6",
+    "d7d5"
+   ],
+   "temas": [
+    "mate-pastor",
+    "defesa-pastor"
+   ],
+   "rating": 560,
+   "dica": "As brancas ameaçam mate em f7 (Qxf7#). Defende f7 ou ataca a dama.",
+   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Para escapar tu precisa defender f7 (com a dama ou um cavalo) ou ganhar tempo atacando a dama.",
+   "erros": [
+    {
+     "lance": "b8c6",
+     "texto": "Depois de Nc6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "a7a6",
+     "texto": "Depois de a6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "d7d6",
+     "texto": "Depois de d6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    },
+    {
+     "lance": "h7h6",
+     "texto": "Depois de h6, as brancas jogam Qxf7# e é mate. Tu esqueceu de defender f7!"
+    }
+   ],
+   "enunciado": "Cuidado com o mate do pastor! Defende f7."
+  },
+  {
+   "id": "c2-mate-torre-02",
+   "fen": "8/1pkB2pp/2p5/8/1b6/6PP/r5NK/5q2 b - - 0 1",
+   "lances": [
+    "a2g2"
+   ],
+   "aceitos": [
+    "f1g2"
+   ],
+   "temas": [
+    "mate-torre"
+   ],
+   "rating": 540,
+   "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
+   "explicacao": "A torre vai para g2 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-torre-10",
+   "fen": "8/3R3p/5p1k/8/p3Qp1P/P4BP1/5PK1/2r5 w - - 0 1",
+   "lances": [
+    "d7h7"
+   ],
+   "aceitos": [
+    "e4h7"
+   ],
+   "temas": [
+    "mate-torre"
+   ],
+   "rating": 540,
+   "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
+   "explicacao": "A torre vai para h7 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-torre-01",
+   "fen": "8/8/p1n1kP1b/8/6PK/p3r3/P1r5/3R4 b - - 0 1",
+   "lances": [
+    "c2h2"
+   ],
+   "temas": [
+    "mate-torre"
+   ],
+   "rating": 550,
+   "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
+   "explicacao": "A torre vai para h2 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-torre-03",
+   "fen": "8/4R2p/3Q2p1/kp3p1P/8/P7/3N1R1P/7K w - - 0 1",
+   "lances": [
+    "e7a7"
+   ],
+   "temas": [
+    "mate-torre"
+   ],
+   "rating": 560,
+   "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
+   "explicacao": "A torre vai para a7 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-torre-04",
+   "fen": "8/8/p1p2Q2/1pB2p2/5kNq/P1P4P/5PB1/3R2K1 w - - 0 1",
+   "lances": [
+    "d1d4"
+   ],
+   "aceitos": [
+    "c5d6",
+    "c5e3"
+   ],
+   "temas": [
+    "mate-torre"
+   ],
+   "rating": 560,
+   "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
+   "explicacao": "A torre vai para d4 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-torre-06",
+   "fen": "6k1/1p2Q3/6pp/7P/p7/P5P1/1P3PK1/3R4 w - - 0 1",
+   "lances": [
+    "d1d8"
+   ],
+   "temas": [
+    "mate-torre"
+   ],
+   "rating": 560,
+   "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
+   "explicacao": "A torre vai para d8 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-torre-08",
+   "fen": "6k1/1R6/4N2p/r3N1B1/8/5P1P/P5P1/3R2K1 w - - 0 1",
+   "lances": [
+    "d1d8"
+   ],
+   "temas": [
+    "mate-torre"
+   ],
+   "rating": 560,
+   "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
+   "explicacao": "A torre vai para d8 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-torre-05",
+   "fen": "r2r2k1/5p1p/6P1/1P6/Q7/4P1B1/2qP1P2/K2R4 b - - 0 1",
+   "lances": [
+    "a8a4"
+   ],
+   "temas": [
+    "mate-torre"
+   ],
+   "rating": 570,
+   "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
+   "explicacao": "A torre vai para a4 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-torre-07",
+   "fen": "2k5/p3RN2/r5p1/2pR4/7p/P1P2P1P/6P1/2K5 w - - 0 1",
+   "lances": [
+    "d5d8"
+   ],
+   "temas": [
+    "mate-torre"
+   ],
+   "rating": 570,
+   "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
+   "explicacao": "A torre vai para d8 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate-torre-09",
+   "fen": "7k/2qb1ppn/4p3/1p1n4/1p3RPP/6K1/r7/3r4 b - - 0 1",
+   "lances": [
+    "d1d3"
+   ],
+   "temas": [
+    "mate-torre"
+   ],
+   "rating": 580,
+   "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
+   "explicacao": "A torre vai para d3 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate1-01",
+   "fen": "R3B2R/2B3k1/4p2p/5p2/6p1/1P3P1P/5P2/6K1 w - - 0 1",
+   "lances": [
+    "c7e5"
+   ],
+   "temas": [
+    "mate1"
+   ],
+   "rating": 560,
+   "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
+   "explicacao": "O bispo vai para e5: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate1-02",
+   "fen": "8/3R3p/5pk1/8/p4Q1P/P4BP1/5PK1/2r5 w - - 0 1",
+   "lances": [
+    "h4h5"
+   ],
+   "temas": [
+    "mate1"
+   ],
+   "rating": 560,
+   "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
+   "explicacao": "O peão vai para h5: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate1-03",
+   "fen": "8/1pN4k/6pp/P3n3/4B2K/5R2/P1P2P2/6q1 b - - 0 1",
+   "lances": [
+    "g1g4"
+   ],
+   "temas": [
+    "mate1"
+   ],
+   "rating": 560,
+   "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
+   "explicacao": "A dama vai para g4: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate1-06",
+   "fen": "3k3r/1R4p1/2Q2p2/7p/4p3/2P2NP1/P5P1/5K2 w - - 0 1",
+   "lances": [
+    "c6d7"
+   ],
+   "temas": [
+    "mate1"
+   ],
+   "rating": 560,
+   "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
+   "explicacao": "A dama vai para d7: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate1-04",
+   "fen": "k6r/3Q4/1pN3R1/p7/1N1P2pp/8/P4rPP/4R1K1 w - - 0 1",
+   "lances": [
+    "d7a7"
+   ],
+   "temas": [
+    "mate1"
+   ],
+   "rating": 580,
+   "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
+   "explicacao": "A dama vai para a7: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate1-05",
+   "fen": "7k/1p6/3P1p1P/1P1b4/5B2/2NP2Q1/BP1K3P/4R3 w - - 0 1",
+   "lances": [
+    "g3g7"
+   ],
+   "temas": [
+    "mate1"
+   ],
+   "rating": 580,
+   "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
+   "explicacao": "A dama vai para g7: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate1-07",
+   "fen": "3r2k1/1p3R1b/2p2nBP/p7/2K5/8/PPP2P2/4q3 b - - 0 1",
+   "lances": [
+    "e1b4"
+   ],
+   "temas": [
+    "mate1"
+   ],
+   "rating": 580,
+   "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
+   "explicacao": "A dama vai para b4: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-mate1-08",
+   "fen": "2bk4/2p2ppp/1q3n2/3P4/5P2/2N5/2BK2PP/Q3r3 b - - 0 1",
+   "lances": [
+    "b6e3"
+   ],
+   "temas": [
+    "mate1"
+   ],
+   "rating": 580,
+   "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
+   "explicacao": "A dama vai para e3: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "enunciado": "Dá mate em 1 lance."
+  },
+  {
+   "id": "c2-xeque-resposta-02",
+   "fen": "1r6/6p1/1P3k2/p3r3/P1p2RP1/2Pp4/8/1RK5 b - - 0 1",
+   "lances": [
+    "f6g5"
+   ],
+   "aceitos": [
+    "f6e6",
+    "f6e7",
+    "f6g6"
+   ],
+   "temas": [
+    "xeque-resposta"
+   ],
+   "rating": 490,
+   "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
+   "explicacao": "O rei foge para g5, uma casa que nenhuma peça inimiga ataca. Foi uma fuga!",
+   "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
+  },
+  {
+   "id": "c2-xeque-resposta-06",
+   "fen": "2Q3k1/8/p7/Pp6/1P1bp3/8/3BKPP1/7q b - - 0 1",
+   "lances": [
+    "g8g7"
+   ],
+   "aceitos": [
+    "g8h7",
+    "g8f7"
+   ],
+   "temas": [
+    "xeque-resposta"
+   ],
+   "rating": 490,
+   "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
+   "explicacao": "O rei foge para g7, uma casa que nenhuma peça inimiga ataca. Foi uma fuga!",
+   "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
+  },
+  {
+   "id": "c2-xeque-resposta-03",
+   "fen": "2r2n2/1p1b2k1/1P3b2/p2P4/6P1/5R2/P1K2P2/7r w - - 0 1",
+   "lances": [
+    "c2d3"
+   ],
+   "aceitos": [
+    "c2d2"
+   ],
+   "temas": [
+    "xeque-resposta"
+   ],
+   "rating": 500,
+   "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
+   "explicacao": "O rei foge para d3, uma casa que nenhuma peça inimiga ataca. Foi uma fuga!",
+   "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
+  },
+  {
+   "id": "c2-xeque-resposta-07",
+   "fen": "8/1Qpk2pp/p7/1p2r3/P3r1p1/1B6/1PPR3K/R7 b - - 0 1",
+   "lances": [
+    "d7e7"
+   ],
+   "temas": [
+    "xeque-resposta"
+   ],
+   "rating": 530,
+   "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
+   "explicacao": "O rei foge para e7, uma casa que nenhuma peça inimiga ataca. Foi uma fuga!",
+   "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
+  },
+  {
+   "id": "c2-xeque-resposta-08",
+   "fen": "R3kr2/1b2bpQ1/4pn1p/1p2N3/2Pq1B1P/8/2P1BPP1/5RK1 b - - 0 1",
+   "lances": [
+    "b7a8"
+   ],
+   "temas": [
+    "xeque-resposta"
+   ],
+   "rating": 560,
+   "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
+   "explicacao": "Bxa8 captura a peça que dava xeque. Resolver o xeque capturando ainda ganha material!",
+   "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
+  },
+  {
+   "id": "c2-xeque-resposta-01",
+   "fen": "r3r1k1/pb2Nppp/1p2pn2/8/2PP4/P1N5/1B3PPP/R2QR1K1 b - - 0 1",
+   "lances": [
+    "e8e7"
+   ],
+   "temas": [
+    "xeque-resposta"
+   ],
+   "rating": 570,
+   "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
+   "explicacao": "Rxe7 captura a peça que dava xeque. Resolver o xeque capturando ainda ganha material!",
+   "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
+  },
+  {
+   "id": "c2-xeque-resposta-04",
+   "fen": "2r5/pp1r1kpp/1n2pp2/8/Pb1nN2P/1P3N2/1BR1KPP1/R7 w - - 0 1",
+   "lances": [
+    "f3d4"
+   ],
+   "temas": [
+    "xeque-resposta"
+   ],
+   "rating": 570,
+   "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
+   "explicacao": "Nxd4 captura a peça que dava xeque. Resolver o xeque capturando ainda ganha material!",
+   "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
+  },
+  {
+   "id": "c2-xeque-resposta-05",
+   "fen": "r1b2k1r/1p4p1/pq2p2p/2B1n1NQ/8/P7/2PP1PPP/RN2R1K1 b - - 0 1",
+   "lances": [
+    "b6c5"
+   ],
+   "temas": [
+    "xeque-resposta"
+   ],
+   "rating": 570,
+   "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
+   "explicacao": "Qxc5 captura a peça que dava xeque. Resolver o xeque capturando ainda ganha material!",
+   "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
+  },
+  {
+   "id": "c2-xeque-resposta-09",
+   "fen": "4kb2/1p1np3/1q2pn1r/pP1p2NP/3P1BP1/3Q4/P7/2r1KB1R w K - 0 1",
+   "lances": [
+    "f4c1"
+   ],
+   "temas": [
+    "xeque-resposta"
+   ],
+   "rating": 570,
+   "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
+   "explicacao": "Bxc1 captura a peça que dava xeque. Resolver o xeque capturando ainda ganha material!",
+   "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
+  },
+  {
+   "id": "c2-xeque-resposta-10",
+   "fen": "1r1qk2r/2p2p2/p3pn2/1p1pB2p/3P4/2P1nNPP/PPQ1BP2/R4K1R w k - 0 1",
+   "lances": [
+    "f2e3"
+   ],
+   "temas": [
+    "xeque-resposta"
+   ],
+   "rating": 590,
+   "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
+   "explicacao": "fxe3 captura a peça que dava xeque. Resolver o xeque capturando ainda ganha material!",
+   "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
+  }
+ ]
+}

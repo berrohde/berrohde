@@ -1,0 +1,650 @@
+{
+  "id": "cap2",
+  "ordem": 2,
+  "titulo": "Xeque e mate em 1 lance",
+  "subtitulo": "Caçar o rei com a mão na isca",
+  "professor": "fischer",
+  "icone": "🎯",
+  "conjuntoProblemas": "cap2",
+  "passaBastao": "Primeiro andar pronto. Agora passo o bastão para o {{fischer}}. Ele é rabugento e vai te provocar, mas ensina como ninguém. Não leva a mal.",
+  "aulas": [
+    {
+      "id": "c2-a1",
+      "titulo": "Xeque: três saídas",
+      "resumo": "Fugir, bloquear ou capturar: como responder a um xeque.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Hmpf. Chegou o aluno novo. Eu sou {{fischer}}. Se tu veio pra nadar em água rasa, tá no lugar errado: aqui a gente caça rei.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Xeque é quando o rei está sendo atacado. Tu é obrigado a resolver na hora. Só existem três jeitos: fugir, bloquear ou capturar.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4r2k/8/8/8/6b1/8/8/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "e8",
+              "para": "e1",
+              "cor": "vermelho"
+            },
+            {
+              "de": "e1",
+              "para": "d2",
+              "cor": "verde"
+            },
+            {
+              "de": "e1",
+              "para": "f1",
+              "cor": "verde"
+            },
+            {
+              "de": "e1",
+              "para": "f2",
+              "cor": "verde"
+            }
+          ],
+          "texto": "A torre preta dá xeque pela coluna e. Primeiro jeito: fuga. O rei sai da linha, mas só para casas que ninguém ataca. O bispo em g4 cobre d1 e e2.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4r2k/8/8/8/8/R7/3B4/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "e8",
+              "para": "e1",
+              "cor": "vermelho"
+            },
+            {
+              "de": "d2",
+              "para": "e3",
+              "cor": "verde"
+            },
+            {
+              "de": "a3",
+              "para": "e3",
+              "cor": "azul"
+            }
+          ],
+          "texto": "Segundo jeito: bloqueio. Põe uma peça no meio do caminho. O bispo vai para e3, e a torre em a3 protege ele. Bloqueio com peça desprotegida é presente pro adversário.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4r2k/8/8/8/B7/8/8/4K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "e8",
+              "para": "e1",
+              "cor": "vermelho"
+            },
+            {
+              "de": "a4",
+              "para": "e8",
+              "cor": "verde"
+            }
+          ],
+          "texto": "Terceiro jeito: captura. O teu bispo enxerga a torre pela diagonal. Tira quem dá o xeque e o problema acaba.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4r2k/8/8/8/B7/8/8/4K3 w - - 0 1",
+          "texto": "Tu está em xeque. Resolve capturando a peça que ataca o teu rei.",
+          "corretos": [
+            "Bxe8"
+          ],
+          "dica": "O bispo anda na diagonal. Olha para onde ele aponta.",
+          "erroComum": "Mover o rei sem notar que dava para capturar a torre. Capturar quem dá xeque ainda ganha material.",
+          "feedback": {
+            "acerto": "ISSO! Bispo come torre! Vou até soltar uma bolha de alegria.",
+            "erro": "Ai ai ai. A diagonal a4-e8 está livre: o bispo captura a torre que dá o xeque."
+          }
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4r2k/8/8/8/8/R7/3B4/4K3 w - - 0 1",
+          "texto": "Agora resolve bloqueando o xeque, com uma peça protegida.",
+          "corretos": [
+            "Be3",
+            "Re3"
+          ],
+          "dica": "Põe uma peça entre a torre e o rei, na coluna e.",
+          "erroComum": "Tentar capturar ou fugir quando a pergunta era sobre bloquear: a casa de bloqueio é a e3.",
+          "feedback": {
+            "acerto": "Boa! Bloqueio protegido. Até um peixe velho aprova.",
+            "erro": "A única casa entre a torre e o rei que tu alcança é e3."
+          }
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4r2k/8/8/8/6b1/8/8/4K3 w - - 0 1",
+          "texto": "Agora só dá para fugir. Para onde o rei vai?",
+          "corretos": [
+            "Kd2",
+            "Kf1",
+            "Kf2"
+          ],
+          "dica": "Evita as casas atacadas pelo bispo (d1 e e2) e a coluna da torre.",
+          "erroComum": "Escolher uma casa que continua na linha da torre ou na diagonal do bispo. O jogo nem deixa: não dá para ficar em xeque.",
+          "feedback": {
+            "acerto": "Isso! Fugiu pelas casas seguras. Nadou direitinho.",
+            "erro": "Olha as casas livres: nem a coluna e, nem a diagonal do bispo g4."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "E quando não dá pra fugir, nem bloquear, nem capturar? Aí meu amigo... acabou o jogo. Isso é xeque-mate.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "animar",
+          "fen": "6k1/5ppp/8/8/8/8/8/R3K3 w - - 0 1",
+          "lances": [
+            "Ra8#"
+          ],
+          "texto": "Olha: o rei não foge (os próprios peões fecham o caminho), ninguém bloqueia e ninguém captura a torre. Mate!",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap2",
+          "tema": "xeque-resposta",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": "c2-a2",
+      "titulo": "Mate de corredor",
+      "resumo": "O rei preso na última fileira pelos próprios peões.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Mate de corredor! O clássico dos clássicos. O rei fica preso na última fileira pelos próprios peões. É pegar o peixe na rede e nem espernear.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "6k1/5ppp/8/8/8/8/8/R3K3 w - - 0 1",
+          "setas": [
+            {
+              "de": "a1",
+              "para": "a8",
+              "cor": "verde"
+            }
+          ],
+          "casas": [
+            {
+              "casa": "f7",
+              "cor": "vermelho"
+            },
+            {
+              "casa": "g7",
+              "cor": "vermelho"
+            },
+            {
+              "casa": "h7",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "Os três peões em f7, g7 e h7 fecham a saída do rei. Ele não tem casa livre. Uma torre na última fileira e acabou.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Ra8#"
+          ],
+          "texto": "Torre na última fileira. Xeque, sem fuga, sem bloqueio. Mate de corredor!",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Dica de peixe velho: toda vez que o rei adversário está trancado atrás dos peões, olha se a torre ou a dama chega na última fileira.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 w - - 0 1",
+          "texto": "O rei preto está preso atrás dos peões. Onde tu moveria?",
+          "corretos": [
+            "Rd8#"
+          ],
+          "dica": "A coluna d está livre até a última fileira.",
+          "erroComum": "Dar um xeque qualquer que o rei escapa. Aqui tem mate: procura o xeque na última fileira.",
+          "feedback": {
+            "acerto": "ISSO! Mate de corredor! Eu disse que tu levava jeito!",
+            "erro": "Nadando em águas rasas. A torre vai até d8 pela coluna aberta e o rei não tem como fugir."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "E se tu é o rei trancado? Abre uma janelinha. Um lance de peão, h6 ou g6, e o rei ganha casa para fugir. A isso a gente chama de dar um respiro.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "fen": "6k1/5ppp/8/8/8/8/5PPP/3R2K1 b - - 0 1",
+          "lances": [
+            "h6",
+            "Rd8+",
+            "Kh7"
+          ],
+          "texto": "Viu? Com h6, o rei tem a casa h7. O xeque na última fileira já não é mate.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "7k/5ppp/8/8/8/8/5PPP/4R1K1 w - - 0 1",
+          "texto": "Mais um corredor, agora com o rei em h8. Onde tu moveria?",
+          "corretos": [
+            "Re8#"
+          ],
+          "dica": "Mesma ideia: a torre sobe até a última fileira.",
+          "erroComum": "Capturar um peão ou fazer um lance bonito. Quando tem mate, mate!",
+          "feedback": {
+            "acerto": "Mate! Eu quase chorei de emoção. Quase.",
+            "erro": "A coluna e está livre. Re8 é xeque e o rei em h8 está preso pelos próprios peões."
+          }
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "6k1/5ppp/8/8/8/8/5PPP/3Q2K1 w - - 0 1",
+          "texto": "Agora com a dama. Onde tu moveria?",
+          "corretos": [
+            "Qd8#"
+          ],
+          "dica": "A dama também anda reto. Vai direto à última fileira.",
+          "erroComum": "Esquecer que a dama faz o mesmo que a torre em linha reta.",
+          "feedback": {
+            "acerto": "Dama de corredor! Aprendeu a lição, hein?",
+            "erro": "A dama sobe pela coluna d até d8. Sem defensores, é mate."
+          }
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap2",
+          "tema": "mate-corredor",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c2-a3",
+      "titulo": "Mate do pastor (e como se defender)",
+      "resumo": "O golpe mais famoso do iniciante, e como ele se desfaz.",
+      "duracaoMin": 4,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Mate do pastor! O golpe mais famoso do iniciante: dama e bispo miram em f7, o ponto mais fraco das pretas. Em quatro lances, fim de papo.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "animar",
+          "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+          "lances": [
+            "e4",
+            "e5",
+            "Bc4",
+            "Nc6",
+            "Qh5",
+            "Nf6",
+            "Qxf7#"
+          ],
+          "texto": "Olha a sequência. O bispo e a dama miram em f7, e as pretas nem desconfiam. Qxf7 é mate: o rei não pode capturar porque o bispo protege a dama.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+          "setas": [
+            {
+              "de": "h5",
+              "para": "f7",
+              "cor": "vermelho"
+            },
+            {
+              "de": "c4",
+              "para": "f7",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "O alvo é f7. Duas peças brancas atacam, só o rei preto defende. Conta: dois contra um.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "r1bqkb1r/pppp1ppp/2n2n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4",
+          "texto": "As pretas jogaram Nf6, distraídas. Onde tu moveria?",
+          "corretos": [
+            "Qxf7#"
+          ],
+          "dica": "A dama e o bispo atacam a mesma casa. Captura lá.",
+          "erroComum": "Capturar outra coisa e deixar o rei preto respirar. Aqui o mate é de graça.",
+          "feedback": {
+            "acerto": "MATE DO PASTOR! Quatro lances. Quase chorei de rir, digo, de emoção.",
+            "erro": "Dama em f7 é protegida pelo bispo em c4. O rei não captura e não tem para onde ir."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Agora o outro lado. Se tu joga com as pretas e a dama branca chega em h5 com o bispo em c4, não fica olhando que nem peixe na vitrine.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+          "setas": [
+            {
+              "de": "h5",
+              "para": "f7",
+              "cor": "vermelho"
+            },
+            {
+              "de": "c4",
+              "para": "f7",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "A ameaça é Dxf7 mate. Defende f7 ou ataca a dama. Mas olha: Nf6 é a isca. Aí a dama captura e é mate.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "r1bqkbnr/pppp1ppp/2n5/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+          "texto": "Tu é as pretas. O mate está ameaçado. Onde tu moveria?",
+          "corretos": [
+            "g6",
+            "Qe7",
+            "Nh6",
+            "Qf6"
+          ],
+          "dica": "Duas ideias: defender f7 (dama ou cavalo) ou atacar a dama branca com um peão.",
+          "erroComum": "Jogar Nf6. Ele parece defender e atacar a dama, mas f7 continua sendo atacada duas vezes: Qxf7 e mate.",
+          "errosEspecificos": [
+            {
+              "lance": "Nf6",
+              "texto": "Nf6 ataca a dama mas não defende f7. A dama captura em f7 e é mate. Tá nadando em águas perigosas!"
+            }
+          ],
+          "feedback": {
+            "acerto": "Boa! Fugiu da isca. Sabia que tu era esperto.",
+            "erro": "Cuidado. Tem que defender f7 (Qe7, Nh6, Qf6) ou atacar a dama com g6."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Regra de ouro: antes de qualquer lance, olha f7 (e f2, se tu joga de brancas). É a casa mais fraca no começo do jogo.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "r1bqkbnr/pppp1ppp/2n5/4p3/2B1P3/5Q2/PPPP1PPP/RNB1K1NR b KQkq - 3 3",
+          "texto": "Mesma ideia, agora com a dama em f3. Onde tu moveria?",
+          "corretos": [
+            "Qe7",
+            "Nh6",
+            "Qf6"
+          ],
+          "dica": "f7 está sob ataque duplo. Quem pode defendê-la?",
+          "erroComum": "Jogar g6 ou d6, como se isso resolvesse. Nenhum dos dois protege f7.",
+          "feedback": {
+            "acerto": "Isso mesmo! Defendeu f7. Mate do pastor desarmado.",
+            "erro": "Qxf7 continua ameaçando mate. Só dama ou cavalo protegem f7 aqui."
+          }
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap2",
+          "tema": "mate-pastor",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c2-a4",
+      "titulo": "Mates simples com dama",
+      "resumo": "A dama manda no tabuleiro: como ela dá mate com o rei ajudando.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "A dama é a minha peça preferida pra pescar rei. Cobre um monte de casas, e o rei fica sem chão.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "7k/4Q3/6K1/8/8/8/8/8 w - - 0 1",
+          "setas": [
+            {
+              "de": "e7",
+              "para": "g7",
+              "cor": "verde"
+            },
+            {
+              "de": "g6",
+              "para": "g7",
+              "cor": "azul"
+            }
+          ],
+          "texto": "Dama em g7, protegida pelo rei em g6. O rei preto não captura a dama porque ela tem apoio. Esse é o mate dos beijos.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Qg7#"
+          ],
+          "texto": "Viu? A dama encosta no rei e o rei dela segura. Mate.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Regra de ouro: dama sozinha encostada no rei é comida. Sempre leva o teu rei por perto, ou uma peça protegendo.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "k7/8/1K6/8/8/8/8/6Q1 w - - 0 1",
+          "texto": "Rei preto na quina, teu rei em b6. Onde tu moveria?",
+          "corretos": [
+            "Qg8#"
+          ],
+          "dica": "Procura um xeque na última fileira. O teu rei já cobre as casas da frente.",
+          "erroComum": "Dar um xeque qualquer, como Qa1+, que deixa o rei escapar para b8.",
+          "feedback": {
+            "acerto": "Mate! O rei preto não tem para onde ir. Hmpf, até que foi bonito.",
+            "erro": "Dama na última fileira dá xeque, e o teu rei em b6 cobre a7, b7 e c7."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Agora cuidado com o afogamento. Se o rei adversário não está em xeque e não tem lance legal, é empate. Muito mate se perdeu assim.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "7k/5Q2/6K1/8/8/8/8/8 b - - 0 1",
+          "casas": [
+            {
+              "casa": "g8",
+              "cor": "vermelho"
+            },
+            {
+              "casa": "g7",
+              "cor": "vermelho"
+            },
+            {
+              "casa": "h7",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "Pretas jogam. O rei não está em xeque e todas as casas ao redor estão cobertas. Afogado! Empate, e tu jogou fora a vitória.",
+          "expressao": "triste"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "7k/8/6K1/5Q2/8/8/8/8 w - - 0 1",
+          "texto": "Dá mate, e sem afogar o rei. Onde tu moveria?",
+          "corretos": [
+            "Qf8#",
+            "Qc8#"
+          ],
+          "dica": "Tem dois mates na última fileira. Mas um lance bem tentador, Qf7, deixa o rei sem lance e sem xeque.",
+          "erroComum": "Jogar Qf7, que parece forte, mas afoga o rei preto: empate.",
+          "errosEspecificos": [
+            {
+              "lance": "Qf7",
+              "texto": "Afogamento! O rei preto não está em xeque e não tem lance legal. Empate."
+            }
+          ],
+          "feedback": {
+            "acerto": "ISSO! Mate sem afogar. Aula de pescaria perfeita.",
+            "erro": "Dá xeque pela última fileira: Qf8 ou Qc8. As casas g7 e h7 já são do teu rei, e g8 é da dama."
+          }
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "5k2/7Q/5K2/8/8/8/8/8 w - - 0 1",
+          "texto": "Mais um mate com dama e rei. Onde tu moveria?",
+          "corretos": [
+            "Qh8#",
+            "Qf7#"
+          ],
+          "dica": "O rei preto está na última fileira. A dama dá xeque lá, com o teu rei cobrindo as casas.",
+          "erroComum": "Qg7+, que parece bom mas deixa o rei fugir para e8.",
+          "feedback": {
+            "acerto": "Mate! Hmpf... nada mal pra um começo.",
+            "erro": "Qh8 dá xeque na fileira 8. As casas e7, f7 e g7 já são do teu rei e da dama."
+          }
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap2",
+          "tema": "mate-dama",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c2-a5",
+      "titulo": "Mates simples com torre",
+      "resumo": "A torre dá mate na borda, com a ajuda do rei ou de outra torre.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Torre: reta, direta, sem frescura. Igualzinho a mim. Ela dá mate na borda do tabuleiro, onde o rei não tem para onde nadar.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "7k/8/6K1/8/8/8/8/R7 w - - 0 1",
+          "setas": [
+            {
+              "de": "a1",
+              "para": "a8",
+              "cor": "verde"
+            }
+          ],
+          "casas": [
+            {
+              "casa": "g7",
+              "cor": "azul"
+            },
+            {
+              "casa": "h7",
+              "cor": "azul"
+            }
+          ],
+          "texto": "Teu rei em g6 cobre g7 e h7. A torre cobre a última fileira. Só falta dar o xeque.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Ra8#"
+          ],
+          "texto": "Torre pra última fileira. O rei não foge, não bloqueia, não captura. Mate.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Rei e torre trabalham em equipe. O rei fecha a fileira de baixo, a torre fecha a de cima. Cada um na sua função.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "k7/8/K7/8/8/8/8/7R w - - 0 1",
+          "texto": "O rei preto em a8, o teu em a6. Onde tu moveria?",
+          "corretos": [
+            "Rh8#"
+          ],
+          "dica": "O teu rei já fecha a coluna a e a b7. A torre só precisa dar xeque na última fileira.",
+          "erroComum": "Mover o rei achando que é preciso se aproximar. Já está perto: é só dar o xeque.",
+          "feedback": {
+            "acerto": "Mate! Hmpf. Tá levando jeito, mas não vai ficar convencido.",
+            "erro": "A coluna h está livre, então Rh8 é xeque. O teu rei em a6 cobre a7 e b7."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Duas torres? Ainda mais fácil. É o mate da escadinha: uma torre fecha uma fileira, a outra dá o xeque na seguinte.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "7k/R7/8/8/8/8/8/1R5K w - - 0 1",
+          "setas": [
+            {
+              "de": "a7",
+              "para": "h7",
+              "cor": "azul"
+            },
+            {
+              "de": "b1",
+              "para": "b8",
+              "cor": "verde"
+            }
+          ],
+          "texto": "A torre em a7 fecha a sétima fileira. A torre em b1 sobe até a oitava, e o rei fica sem casas.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "7k/R7/8/8/8/8/8/1R5K w - - 0 1",
+          "texto": "Escadinha: qual torre dá o xeque final?",
+          "corretos": [
+            "Rb8#"
+          ],
+          "dica": "Uma torre já corta a fileira 7. A outra vai para a fileira 8.",
+          "erroComum": "Mover a torre que já está na sétima fileira. Ela está fazendo o trabalho dela de cortar a fuga.",
+          "feedback": {
+            "acerto": "Escadinha completa! Subiu os degraus sem escorregar.",
+            "erro": "A torre em b1 sobe até b8, dando xeque. A de a7 impede a fuga para a sétima fileira."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Fecha o caderno e vai pros problemas. E lembra: antes do mate, olha as três saídas do rei. Se nenhuma funciona, é mate.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap2",
+          "tema": "mate-torre",
+          "quantidade": 5
+        }
+      ]
+    }
+  ]
+}

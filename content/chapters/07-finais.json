@@ -1,0 +1,555 @@
+{
+  "id": "cap7",
+  "ordem": 7,
+  "titulo": "Finais básicos",
+  "subtitulo": "O telhado: terminar o que tu começou",
+  "professor": "torre",
+  "icone": "👑",
+  "conjuntoProblemas": "cap7",
+  "aulas": [
+    {
+      "id": "c7-a1",
+      "titulo": "Rei e peão: a oposição",
+      "resumo": "Dois reis frente a frente: quem tem que mover perde.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Chegamos ao telhado. No final, com poucas peças, cada passo conta como uma viga. Começamos pelo mais básico: rei e peão contra rei.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "3k4/8/3K4/3P4/8/8/8/8 b - - 0 1",
+          "setas": [
+            {
+              "de": "d6",
+              "para": "d8",
+              "cor": "amarelo"
+            }
+          ],
+          "casas": [
+            {
+              "casa": "d7",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "Os reis estão frente a frente, com uma casa no meio. Isso é a oposição. Aqui é a vez das pretas, e quem tem que mover perde a oposição.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Kc8",
+            "Ke7",
+            "Kc7",
+            "d6+",
+            "Kc6",
+            "Ke6",
+            "Kc5",
+            "d7"
+          ],
+          "texto": "O rei preto teve que se afastar e o rei branco avançou com o peão. O peão chega à última fileira sem ninguém para segurar.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Regra de ouro: quem está com a oposição é aquele que NÃO precisa mover. Quando o adversário tem que andar, ele cede o terreno.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+          "texto": "O teu rei está na frente do peão. Qual lance mantém a vitória?",
+          "corretos": [
+            "Kd6",
+            "Kf6"
+          ],
+          "dica": "Mantém o rei na frente do peão e avança para uma casa onde ele ainda controla a frente.",
+          "erroComum": "Avançar o peão cedo ou colocar o rei na mesma fileira do peão. Aí o rei preto toma a oposição e segura o empate.",
+          "errosEspecificos": [
+            {
+              "lance": "Kd5",
+              "texto": "Kd5 deixa o rei preto ficar com a oposição. Agora é empate."
+            },
+            {
+              "lance": "Kf5",
+              "texto": "Kf5 deixa o rei preto ficar com a oposição. Agora é empate."
+            }
+          ],
+          "feedback": {
+            "acerto": "Isso! O rei ficou na frente do peão, e o preto não consegue segurar.",
+            "erro": "O rei precisa ficar à frente do peão: Kd6 ou Kf6."
+          }
+        },
+        {
+          "tipo": "animar",
+          "fen": "4k3/8/4K3/4P3/8/8/8/8 w - - 0 1",
+          "lances": [
+            "Kd6",
+            "Kd8",
+            "e6",
+            "Ke8",
+            "e7",
+            "Kf7",
+            "Kd7"
+          ],
+          "texto": "Olha o final: rei na frente, peão atrás protegido pelo rei, até promover.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Agora o que dá empate. Se o rei adversário fica na frente do teu peão e tu tem o rei atrás dele, o jogo é empate. Só ganha quem está na frente.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "8/8/8/4k3/8/4K3/4P3/8 w - - 0 1",
+          "setas": [
+            {
+              "de": "e5",
+              "para": "e4",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "Aqui o rei preto está na frente do peão. Seja qual for o lance, é empate. Quem está atrás do peão não tem como ganhar.",
+          "expressao": "triste"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap7",
+          "tema": "oposicao",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c7-a2",
+      "titulo": "Rei na frente: casas-chave",
+      "resumo": "Para onde o rei precisa ir para o peão promover.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Todo peão tem três casas-chave: as três casas da fileira duas à frente dele. Se o teu rei chega em uma delas, o peão promove.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "3k4/8/3K4/3P4/8/8/8/8 w - - 0 1",
+          "casas": [
+            {
+              "casa": "c6",
+              "cor": "azul"
+            },
+            {
+              "casa": "d6",
+              "cor": "azul"
+            },
+            {
+              "casa": "e6",
+              "cor": "azul"
+            }
+          ],
+          "texto": "O peão está em d5. As casas-chave são c6, d6 e e6 (azul). O rei branco já está em uma delas. Isso decide o jogo.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "3k4/8/3K4/3P4/8/8/8/8 w - - 0 1",
+          "texto": "O rei já está na casa-chave. Qual lance mantém a vitória?",
+          "corretos": [
+            "Ke6",
+            "Kc6"
+          ],
+          "dica": "Anda de lado e mantém o rei na sexta fileira, na frente do peão.",
+          "erroComum": "Recuar o rei para a quinta fileira. Isso perde a casa-chave e vira empate.",
+          "errosEspecificos": [
+            {
+              "lance": "Ke5",
+              "texto": "Ke5 sai da casa-chave. O rei preto toma a oposição e é empate."
+            }
+          ],
+          "feedback": {
+            "acerto": "Isso! Rei na sexta fileira. O peão agora anda sozinho.",
+            "erro": "Ke6 ou Kc6: o rei continua em uma casa-chave, na sexta fileira."
+          }
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Ke6",
+            "Kc7",
+            "d6+",
+            "Kc6",
+            "d7",
+            "Kc7",
+            "Ke7",
+            "Kc6",
+            "d8=Q"
+          ],
+          "texto": "Rei ao lado, peão atrás, sempre protegido. Quando o rei preto chega perto, o peão avança no momento certo.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "E quando o rei não alcança uma casa-chave? Aí o adversário chega primeiro, toma a casa e é empate.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "8/4k3/8/4PK2/8/8/8/8 w - - 0 1",
+          "casas": [
+            {
+              "casa": "d6",
+              "cor": "vermelho"
+            },
+            {
+              "casa": "e6",
+              "cor": "vermelho"
+            },
+            {
+              "casa": "f6",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "As casas-chave do peão e5 são d6, e6 e f6. Mas o rei preto em e7 controla todas as três. O rei branco não passa: empate.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Ao entrar num final de rei e peão, primeiro conta: consigo chegar a uma casa-chave? Se sim, ganho. Se não, é empate.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap7",
+          "tema": "rei-peao",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c7-a3",
+      "titulo": "A regra do quadrado",
+      "resumo": "Como saber se o rei alcança um peão que corre.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Peão passado e sozinho, correndo para promover. Será que o rei adversário alcança? Tem uma regra simples: o quadrado.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "8/8/7k/8/2P5/8/8/K7 w - - 0 1",
+          "casas": [
+            {
+              "casa": "c4",
+              "cor": "azul"
+            },
+            {
+              "casa": "g4",
+              "cor": "azul"
+            },
+            {
+              "casa": "c8",
+              "cor": "azul"
+            },
+            {
+              "casa": "g8",
+              "cor": "azul"
+            }
+          ],
+          "setas": [
+            {
+              "de": "c4",
+              "para": "c8",
+              "cor": "verde"
+            }
+          ],
+          "texto": "O peão em c4 precisa de 4 lances para chegar em c8. Desenha um quadrado de lado 4 a partir dele: vai de c4 até g8. O rei preto em h6 está fora do quadrado.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "c5",
+            "Kg7",
+            "c6",
+            "Kf7",
+            "c7",
+            "Ke7",
+            "c8=Q"
+          ],
+          "texto": "O rei preto correu, mas nunca alcançou o peão. Fora do quadrado, o peão promove.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Regra: se o rei adversário está dentro do quadrado (ou consegue entrar nele no lance dele), ele alcança o peão. Se está fora, o peão corre e promove.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "8/8/7k/8/2P5/8/8/K7 w - - 0 1",
+          "texto": "O rei preto está fora do quadrado. Qual lance mantém a vitória?",
+          "corretos": [
+            "c5",
+            "Kb1",
+            "Kb2",
+            "Ka2"
+          ],
+          "dica": "Aqui qualquer lance sensato funciona: o rei preto não alcança. O mais direto é empurrar o peão.",
+          "erroComum": "Hesitar. Quando o rei adversário está fora do quadrado, não precisa de cuidado extra: corre com o peão.",
+          "feedback": {
+            "acerto": "Isso. Fora do quadrado, o peão promove.",
+            "erro": "Empurra o peão com c5, ou mexe o rei sem sair das casas seguras."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "E se tu é o rei adversário? Tu precisa entrar no quadrado a tempo. Cada lance tem que ser dentro do quadrado, nunca fora.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "8/8/8/6k1/2P5/8/8/K7 b - - 0 1",
+          "texto": "Tu é as pretas, e o rei está dentro do quadrado. Onde tu moveria para continuar dentro?",
+          "corretos": [
+            "Kf4",
+            "Kf5",
+            "Kf6"
+          ],
+          "dica": "Move o rei em direção ao peão, ficando dentro do quadrado.",
+          "erroComum": "Sair do quadrado, indo para a coluna h. Aí o peão corre e promove.",
+          "errosEspecificos": [
+            {
+              "lance": "Kh4",
+              "texto": "Kh4 sai do quadrado. O peão promove sem ninguém para pará-lo."
+            },
+            {
+              "lance": "Kh5",
+              "texto": "Kh5 sai do quadrado. O peão promove sem ninguém para pará-lo."
+            },
+            {
+              "lance": "Kh6",
+              "texto": "Kh6 sai do quadrado. O peão promove sem ninguém para pará-lo."
+            }
+          ],
+          "feedback": {
+            "acerto": "Isso! Dentro do quadrado, o rei segura o peão.",
+            "erro": "O rei precisa seguir na direção do peão: Kf4, Kf5 ou Kf6."
+          }
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap7",
+          "tema": "quadrado",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c7-a4",
+      "titulo": "Mate com rei e torre",
+      "resumo": "O rei ajuda a torre a encurralar o rei adversário.",
+      "duracaoMin": 4,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Rei e torre contra rei é vitória certa. A ideia é simples: a torre corta o rei adversário em uma fileira, e o teu rei ajuda a empurrar ele até a borda.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/8/4K3/8/8/8/R7 w - - 0 1",
+          "setas": [
+            {
+              "de": "e5",
+              "para": "e6",
+              "cor": "verde"
+            },
+            {
+              "de": "a1",
+              "para": "g1",
+              "cor": "azul"
+            }
+          ],
+          "texto": "O rei preto está na última fileira. O teu rei vai para e6, tomando a oposição. Depois a torre corta, e o mate vem na borda.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Ke6",
+            "Kf8",
+            "Rg1",
+            "Ke8",
+            "Rg8#"
+          ],
+          "texto": "O rei branco fecha a sétima fileira, a torre corta pela coluna g, e o último lance é o xeque na borda. Mate.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Três ferramentas: o rei em oposição, a torre cortando longe do rei adversário (para ele não capturar), e o xeque final na borda.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/8/4K3/8/8/8/R7 w - - 0 1",
+          "texto": "O rei preto está encurralado na borda. Qual é o primeiro lance para o mate?",
+          "corretos": [
+            "Ke6"
+          ],
+          "dica": "Primeiro, o teu rei precisa chegar na oposição, na sexta fileira.",
+          "erroComum": "Dar xeque com a torre agora. O rei preto simplesmente se afasta e tu perde tempo.",
+          "feedback": {
+            "acerto": "Isso. Rei em oposição primeiro, torre depois.",
+            "erro": "Ke6 faz o teu rei cobrir d7, e7 e f7, e o rei preto fica preso na última fileira."
+          },
+          "conceito": true
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/4K3/8/8/8/8/R7 w - - 0 1",
+          "texto": "Agora o último passo. Onde tu moveria?",
+          "corretos": [
+            "Ra8#"
+          ],
+          "dica": "O rei preto está na borda e o teu rei cobre as casas de cima.",
+          "erroComum": "Mover o rei de novo. O mate já está servido: é só dar o xeque.",
+          "feedback": {
+            "acerto": "Mate! Rei e torre se entendem como pedreiro e servente.",
+            "erro": "Ra8: xeque na última fileira. O teu rei cobre d7, e7 e f7."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Cuidado com o afogamento: se o rei adversário não está em xeque e não tem lance legal, é empate. Sempre deixa uma casa de fuga até o último lance.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap7",
+          "tema": "mate-torre-final",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c7-a5",
+      "titulo": "Mate com rei e dama",
+      "resumo": "A dama é mais forte: o mate sai ainda mais rápido.",
+      "duracaoMin": 4,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Rei e dama contra rei também é vitória certa, e a dama é mais forte que a torre. O método é o mesmo: o rei ajuda e a dama encurrala.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/8/4K3/8/8/8/3Q4 w - - 0 1",
+          "setas": [
+            {
+              "de": "d1",
+              "para": "d8",
+              "cor": "verde"
+            },
+            {
+              "de": "e5",
+              "para": "f6",
+              "cor": "azul"
+            }
+          ],
+          "casas": [
+            {
+              "casa": "d8",
+              "cor": "amarelo"
+            }
+          ],
+          "texto": "A dama já corta a coluna d. O rei branco vai para f6, deixando o rei preto só com f8. Depois, o mate em d8.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Kf6",
+            "Kf8",
+            "Qd8#"
+          ],
+          "texto": "O rei preto só tinha f8 para ir, e na casa seguinte já não tinha nada. Mate em dois lances.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/8/4K3/8/8/8/3Q4 w - - 0 1",
+          "texto": "O rei preto está preso na última fileira. Qual lance leva ao mate rápido?",
+          "corretos": [
+            "Kf6",
+            "Ke6"
+          ],
+          "dica": "Aproxima o rei para cobrir as casas de fuga, sem afogar.",
+          "erroComum": "Dar xeque com a dama. O rei preto escapa e tu perde tempo.",
+          "feedback": {
+            "acerto": "Boa! Rei se aproxima, dama espera.",
+            "erro": "Kf6 ou Ke6 aproximam o rei. Dá xeque sem pressa: primeiro prende."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Perigo do afogamento: com a dama, é muito fácil tirar todas as casas do rei adversário sem dar xeque. Isso é empate. Repara sempre que o rei adversário tem pelo menos um lance.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "7k/5Q2/6K1/8/8/8/8/8 b - - 0 1",
+          "casas": [
+            {
+              "casa": "g8",
+              "cor": "vermelho"
+            },
+            {
+              "casa": "g7",
+              "cor": "vermelho"
+            },
+            {
+              "casa": "h7",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "Aqui as pretas não têm lance e não estão em xeque. Afogado: empate. Um erro de quem esqueceu de contar as casas livres.",
+          "expressao": "triste"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "5k2/7Q/5K2/8/8/8/8/8 w - - 0 1",
+          "texto": "Mate em 1 lance, sem afogar. Onde tu moveria?",
+          "corretos": [
+            "Qh8#",
+            "Qf7#"
+          ],
+          "dica": "O rei preto está na borda. Dá xeque com a dama protegida pelo rei.",
+          "erroComum": "Jogar Qg7+, que deixa a casa e8 livre. Não é mate.",
+          "feedback": {
+            "acerto": "Mate! Casa fechada, teto no lugar.",
+            "erro": "Qh8 dá xeque na última fileira, e o teu rei em f6 fecha e7, f7 e g7."
+          }
+        },
+        {
+          "tipo": "fala",
+          "texto": "Concluímos o caminho. Fundação, paredes e telhado. A partir daqui, pratica no treino livre, revisa o que errar e joga contra o Stockfish.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap7",
+          "tema": "mate-dama-final",
+          "quantidade": 5
+        }
+      ]
+    }
+  ]
+}

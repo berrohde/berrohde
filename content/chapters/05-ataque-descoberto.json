@@ -1,0 +1,519 @@
+{
+  "id": "cap5",
+  "ordem": 5,
+  "titulo": "Ataque descoberto",
+  "subtitulo": "Abrir a cortina e pescar de arrasto",
+  "professor": "fischer",
+  "icone": "🎣",
+  "conjuntoProblemas": "cap5",
+  "aulas": [
+    {
+      "id": "c5-a1",
+      "titulo": "Ataque descoberto simples",
+      "resumo": "Mover uma peça para a peça de trás atacar.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Descoberto! Tu move uma peça que estava na frente de outra, e a de trás passa a atacar. Duas ameaças com um lance só. Isso é pesca de arrasto.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "6k1/r7/8/4q3/8/4B3/8/4RK2 w - - 0 1",
+          "setas": [
+            {
+              "de": "e1",
+              "para": "e5",
+              "cor": "azul"
+            },
+            {
+              "de": "e3",
+              "para": "a7",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "A torre em e1 está atrás do bispo em e3. Mas o bispo ataca a torre preta em a7. Se o bispo capturar, a torre de trás passa a atacar a dama.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Bxa7",
+            "Qa5",
+            "Bd4"
+          ],
+          "texto": "O bispo pegou a torre. A dama preta tem que fugir, porque a torre de e1 a ataca. Depois, o bispo vai para um lugar seguro. Tu levou uma torre de graça.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Como achar: procura duas peças tuas alinhadas, uma atrás da outra. Se a da frente puder mover fazendo uma ameaça, a de trás ataca também.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "6k1/r7/8/4q3/8/4B3/8/4RK2 w - - 0 1",
+          "texto": "Tem um lance que ataca duas coisas ao mesmo tempo. Onde tu moveria?",
+          "corretos": [
+            "Bxa7"
+          ],
+          "dica": "O bispo está tapando a torre. Se ele sair capturando, a torre ataca a dama.",
+          "erroComum": "Mover o bispo sem capturar nada. Tu desperdiçou a ameaça.",
+          "feedback": {
+            "acerto": "ISSO! Descoberto! Eu até me emocionei.",
+            "erro": "O bispo captura a torre em a7 e abre a coluna e para a torre atacar a dama."
+          },
+          "setas": [
+            {
+              "de": "e3",
+              "para": "a7",
+              "cor": "verde"
+            }
+          ]
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "6k1/8/8/3q4/5b2/3N4/8/3RK3 w - - 0 1",
+          "texto": "O cavalo está na frente da torre, que olha para a dama. Onde tu moveria?",
+          "corretos": [
+            "Nxf4"
+          ],
+          "dica": "O cavalo captura uma peça e, ao sair, a torre passa a atacar a dama.",
+          "erroComum": "Capturar a dama diretamente com a torre: está tapada pelo cavalo. Tu precisa tirar o cavalo primeiro.",
+          "feedback": {
+            "acerto": "Bispo no bolso e dama atacada. Pescaria completa!",
+            "erro": "Nxf4 captura o bispo e abre a coluna d: a torre ataca a dama e o cavalo também."
+          },
+          "setas": [
+            {
+              "de": "d3",
+              "para": "f4",
+              "cor": "verde"
+            }
+          ]
+        },
+        {
+          "tipo": "fala",
+          "texto": "Cuidado: se a peça que sai não faz ameaça nenhuma, o adversário usa o tempo para escapar. A graça é que o lance da frente também faça mal.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap5",
+          "tema": "descoberto",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c5-a2",
+      "titulo": "Xeque descoberto",
+      "resumo": "Quando a peça de trás dá xeque e a da frente faz o que quiser.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Xeque descoberto é o descoberto com veneno: a peça de trás dá xeque ao rei. E aí a da frente faz o que quiser, até capturar a dama!",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/7q/8/8/4B3/8/8/4R1K1 w - - 0 1",
+          "setas": [
+            {
+              "de": "e1",
+              "para": "e8",
+              "cor": "azul"
+            },
+            {
+              "de": "e4",
+              "para": "h7",
+              "cor": "verde"
+            }
+          ],
+          "texto": "A torre em e1 está atrás do bispo e olha para o rei preto. Se o bispo sair, é xeque. E o bispo pode ir direto à dama.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Bxh7+",
+            "Kf8"
+          ],
+          "texto": "O rei preto tem que resolver o xeque. Ninguém pode salvar a dama. Ela já era.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "O adversário tem um problema só: o xeque. Qualquer coisa que tu faça com a peça da frente, ele não tem tempo de responder.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "5k2/8/8/4q3/8/4B3/8/4RK2 w - - 0 1",
+          "texto": "O bispo pode sair dando xeque. Onde tu moveria?",
+          "corretos": [
+            "Bh6+"
+          ],
+          "dica": "O bispo precisa dar xeque e, ao sair, a torre ataca a dama.",
+          "erroComum": "Mover o bispo sem dar xeque. A dama preta pode capturar a torre.",
+          "feedback": {
+            "acerto": "Descoberto com xeque. Dama no bolso!",
+            "erro": "Bh6 dá xeque ao rei em f8, e a torre em e1 ataca a dama em e5."
+          },
+          "setas": [
+            {
+              "de": "e3",
+              "para": "h6",
+              "cor": "verde"
+            }
+          ]
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/1r6/8/8/4B3/8/8/4R1K1 w - - 0 1",
+          "texto": "Mais um xeque descoberto. Onde tu moveria?",
+          "corretos": [
+            "Bxb7+"
+          ],
+          "dica": "O bispo captura uma peça ao sair, e a torre dá xeque.",
+          "erroComum": "Dar um xeque comum com a torre. O bispo está na frente dela, não pode.",
+          "feedback": {
+            "acerto": "Isso! Torre de graça e xeque de bônus.",
+            "erro": "Bxb7+ captura a torre e abre a coluna e: xeque do torre ao rei em e8."
+          },
+          "setas": [
+            {
+              "de": "e4",
+              "para": "b7",
+              "cor": "verde"
+            }
+          ],
+          "conceito": true
+        },
+        {
+          "tipo": "fala",
+          "texto": "O mesmo vale contra ti. Se o teu rei está atrás de uma peça tua, em linha com uma torre ou bispo adversário, atenção.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap5",
+          "tema": "xeque-descoberto",
+          "quantidade": 5
+        }
+      ]
+    },
+    {
+      "id": "c5-a3",
+      "titulo": "Xeque duplo",
+      "resumo": "Dois xeques de uma vez: só o rei pode responder.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Xeque duplo: dois xeques ao mesmo tempo. Não dá para bloquear nem capturar os dois. Só o rei pode se mover. É o golpe mais forte do xadrez, quase um arpão.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/1q6/8/8/4N3/8/8/4R1K1 w - - 0 1",
+          "setas": [
+            {
+              "de": "e1",
+              "para": "e8",
+              "cor": "azul"
+            },
+            {
+              "de": "e4",
+              "para": "d6",
+              "cor": "verde"
+            },
+            {
+              "de": "d6",
+              "para": "e8",
+              "cor": "vermelho"
+            },
+            {
+              "de": "d6",
+              "para": "b7",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "O cavalo vai para d6. Ele dá xeque ao rei em e8. E ao sair da coluna e, a torre também dá xeque. Duas fontes, um rei.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Nd6+",
+            "Kd8",
+            "Nxb7+"
+          ],
+          "texto": "O rei foge. E o cavalo, de quebra, pega a dama com xeque. Dois lances e a partida virou.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "fala",
+          "texto": "No xeque duplo, bloquear não adianta e capturar uma das peças também não, porque a outra continua dando xeque. O rei é obrigado a se mexer.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/1q6/8/8/4N3/8/8/4R1K1 w - - 0 1",
+          "texto": "O cavalo pode dar um xeque duplo. Onde tu moveria?",
+          "corretos": [
+            "Nd6+"
+          ],
+          "dica": "Procura uma casa de cavalo que dê xeque e abra a coluna da torre.",
+          "erroComum": "Escolher Nf6+, que também é duplo, mas não ataca a dama.",
+          "errosEspecificos": [
+            {
+              "lance": "Nf6+",
+              "texto": "Nf6+ também é xeque duplo, mas não alcança a dama. Tinha um lance melhor: Nd6+."
+            }
+          ],
+          "feedback": {
+            "acerto": "ISSO! Duplo e com garfo de brinde. Tô sem palavras. Mentira.",
+            "erro": "Nd6+ é xeque do cavalo e da torre, e o cavalo ainda ataca a dama em b7."
+          },
+          "setas": [
+            {
+              "de": "e4",
+              "para": "d6",
+              "cor": "verde"
+            }
+          ]
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "4k3/8/8/8/4B3/8/8/4R1K1 w - - 0 1",
+          "texto": "Agora com bispo. Procura o xeque duplo.",
+          "corretos": [
+            "Bg6+"
+          ],
+          "dica": "O bispo precisa dar xeque ao sair da coluna e.",
+          "erroComum": "Mexer o bispo para uma casa que dá só um xeque. O duplo só funciona se o bispo também ataca o rei.",
+          "feedback": {
+            "acerto": "Duplo! O rei só pode fugir.",
+            "erro": "Bg6 ataca e8 e, ao sair, a torre também ataca e8."
+          },
+          "setas": [
+            {
+              "de": "e4",
+              "para": "g6",
+              "cor": "verde"
+            }
+          ],
+          "conceito": true
+        },
+        {
+          "tipo": "fala",
+          "texto": "Dica de peixe velho: sempre que tu tem uma torre atrás de um cavalo ou bispo, e o rei adversário na mesma linha, procura o xeque duplo.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap5",
+          "tema": "xeque-duplo",
+          "quantidade": 4
+        }
+      ]
+    },
+    {
+      "id": "c5-a4",
+      "titulo": "A segunda ameaça",
+      "resumo": "O descoberto só vale se o lance da frente também machuca.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "O segredo do descoberto é a segunda ameaça. Se a peça que sai também ataca algo valioso, o adversário só tem um lance e sempre perde alguma coisa.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "6k1/8/8/3q4/5b2/3N4/8/3RK3 w - - 0 1",
+          "setas": [
+            {
+              "de": "d1",
+              "para": "d5",
+              "cor": "azul"
+            },
+            {
+              "de": "d3",
+              "para": "f4",
+              "cor": "verde"
+            },
+            {
+              "de": "f4",
+              "para": "d5",
+              "cor": "vermelho"
+            }
+          ],
+          "texto": "O cavalo captura o bispo. Ao sair, a torre ataca a dama e o próprio cavalo também a ataca em d5. Duas peças atacando a dama.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "animar",
+          "lances": [
+            "Nxf4",
+            "Qa5+",
+            "Kf1"
+          ],
+          "texto": "A dama escapa com xeque, mas tu já levou o bispo. Um bispo de graça, só porque o cavalo estava na frente.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "3q2k1/8/8/4p3/3P4/8/8/3RK3 w - - 0 1",
+          "texto": "O peão está na frente da torre. Qual captura abre a coluna?",
+          "corretos": [
+            "dxe5"
+          ],
+          "dica": "Um peão que captura sai da coluna, e a torre passa a olhar para a dama.",
+          "erroComum": "Mover o peão d4 para d5. Ele continua tapando a coluna.",
+          "feedback": {
+            "acerto": "Peão pega, torre ataca. Pesca de arrasto!",
+            "erro": "dxe5 captura um peão e deixa a coluna d livre: a torre ataca a dama."
+          },
+          "setas": [
+            {
+              "de": "d4",
+              "para": "e5",
+              "cor": "verde"
+            }
+          ],
+          "conceito": true
+        },
+        {
+          "tipo": "fala",
+          "texto": "Regra: quanto mais valiosa a peça de trás atacada e a captura da frente, maior o ganho. Procura sempre dama, torre e rei.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "5k2/8/8/4q3/8/4B3/8/4RK2 w - - 0 1",
+          "setas": [
+            {
+              "de": "e3",
+              "para": "h6",
+              "cor": "verde"
+            },
+            {
+              "de": "h6",
+              "para": "f8",
+              "cor": "vermelho"
+            },
+            {
+              "de": "e1",
+              "para": "e5",
+              "cor": "azul"
+            }
+          ],
+          "texto": "Aqui a segunda ameaça é o xeque. O bispo sai com xeque, e a dama fica exposta. Quanto maior a ameaça do lance da frente, menos o adversário consegue fazer.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Fecha o caderno e vai pros problemas. Procura peças alinhadas e uma segunda ameaça.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap5",
+          "tema": "descoberto",
+          "quantidade": 4,
+          "inicio": 5
+        }
+      ]
+    },
+    {
+      "id": "c5-a5",
+      "titulo": "Caçar e evitar descobertos",
+      "resumo": "Revisão de tudo, com os dois lados da rede.",
+      "duracaoMin": 3,
+      "passos": [
+        {
+          "tipo": "fala",
+          "texto": "Última aula do capítulo. Hoje tu caça descobertos e aprende a não ser pescado por eles.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Lista do caçador: tenho duas peças alinhadas, uma atrás da outra? A da frente pode mover com ameaça? Qual é a maior ameaça?",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/1r6/8/8/4B3/8/8/4R1K1 w - - 0 1",
+          "setas": [
+            {
+              "de": "e1",
+              "para": "e8",
+              "cor": "azul"
+            },
+            {
+              "de": "e4",
+              "para": "b7",
+              "cor": "verde"
+            }
+          ],
+          "texto": "Olha o padrão: torre atrás do bispo, rei adversário na mesma coluna. O bispo pode sair capturando uma torre. Isso é a tua lista funcionando.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "pergunta",
+          "fen": "3q2k1/8/8/4p3/3P4/8/8/3RK3 w - - 0 1",
+          "texto": "Aplica a lista. Onde tu moveria?",
+          "corretos": [
+            "dxe5"
+          ],
+          "dica": "O peão captura e a torre ataca a dama.",
+          "erroComum": "Capturar a dama diretamente. A coluna está tapada pelo teu peão.",
+          "feedback": {
+            "acerto": "Boa. Lista seguida, peixe fisgado.",
+            "erro": "dxe5 é o único lance que abre a coluna capturando algo."
+          },
+          "conceito": true
+        },
+        {
+          "tipo": "fala",
+          "texto": "Agora o outro lado: tu pode ser pescado. Quando o teu rei está na mesma linha de uma torre adversária, com uma peça tua no meio, atenção.",
+          "expressao": "pensativo"
+        },
+        {
+          "tipo": "posicao",
+          "fen": "4k3/8/8/8/4B3/8/8/4R1K1 b - - 0 1",
+          "setas": [
+            {
+              "de": "e1",
+              "para": "e8",
+              "cor": "vermelho"
+            }
+          ],
+          "casas": [
+            {
+              "casa": "e8",
+              "cor": "amarelo"
+            }
+          ],
+          "texto": "Aqui o rei preto está na coluna da torre, atrás do bispo. Qualquer lance do bispo vira xeque descoberto. Um lance de rei para fora da coluna resolve isso.",
+          "expressao": "neutro"
+        },
+        {
+          "tipo": "fala",
+          "texto": "Boa. Fim do capítulo de ataque. Agora o {{torre}} te espera de volta, com a base do jogo.",
+          "expressao": "feliz"
+        },
+        {
+          "tipo": "problemas",
+          "conjunto": "cap5",
+          "tema": "descoberto-mix",
+          "quantidade": 5
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,587 @@
+{
+ "id": "cap4",
+ "capitulo": 4,
+ "problemas": [
+  {
+   "id": "c4-cravada-absoluta-02",
+   "fen": "3k4/3q4/1p3b2/2p5/1PB3Q1/P3PN1p/4KP1P/6R1 w - - 0 1",
+   "lances": [
+    "g1d1"
+   ],
+   "aceitos": [
+    "g4f4"
+   ],
+   "temas": [
+    "cravada-absoluta"
+   ],
+   "rating": 680,
+   "dica": "Procura uma peça inimiga que esteja na mesma linha do rei dele. Se tu atacar por essa linha, ela fica presa.",
+   "explicacao": "A torre vai para d1 e crava a dama em d7: ela não pode sair da frente do rei, senão o rei ficaria em xeque. Isso é uma cravada absoluta!"
+  },
+  {
+   "id": "c4-cravada-absoluta-03",
+   "fen": "3k4/3n4/R7/3p1p2/P7/pP4rP/4r1p1/K1R5 b - - 0 1",
+   "lances": [
+    "g2g1q"
+   ],
+   "temas": [
+    "cravada-absoluta"
+   ],
+   "rating": 680,
+   "dica": "Procura uma peça inimiga que esteja na mesma linha do rei dele. Se tu atacar por essa linha, ela fica presa.",
+   "explicacao": "O peão vai para g1 e crava a torre em c1: ela não pode sair da frente do rei, senão o rei ficaria em xeque. Isso é uma cravada absoluta!"
+  },
+  {
+   "id": "c4-cravada-absoluta-09",
+   "fen": "6r1/1pn1k2p/5p2/2b2b2/2P2N2/8/5P1K/B7 b - - 0 1",
+   "lances": [
+    "c5d6"
+   ],
+   "temas": [
+    "cravada-absoluta"
+   ],
+   "rating": 680,
+   "dica": "Procura uma peça inimiga que esteja na mesma linha do rei dele. Se tu atacar por essa linha, ela fica presa.",
+   "explicacao": "O bispo vai para d6 e crava o cavalo em f4: ele não pode sair da frente do rei, senão o rei ficaria em xeque. Isso é uma cravada absoluta!"
+  },
+  {
+   "id": "c4-cravada-absoluta-11",
+   "fen": "6rk/p1R3pp/8/P1Q5/Nn1b4/8/5P1P/4K3 w - - 0 1",
+   "lances": [
+    "c5d4"
+   ],
+   "temas": [
+    "cravada-absoluta"
+   ],
+   "rating": 680,
+   "dica": "Procura uma peça inimiga que esteja na mesma linha do rei dele. Se tu atacar por essa linha, ela fica presa.",
+   "explicacao": "A dama vai para d4 e crava o peão em g7: ele não pode sair da frente do rei, senão o rei ficaria em xeque. Isso é uma cravada absoluta!"
+  },
+  {
+   "id": "c4-cravada-absoluta-06",
+   "fen": "4r1k1/5p2/1p1R3Q/pB3p2/4p1pP/P4n2/1P3P2/3R1K2 w - - 0 1",
+   "lances": [
+    "d6d8"
+   ],
+   "aceitos": [
+    "d6g6"
+   ],
+   "temas": [
+    "cravada-absoluta"
+   ],
+   "rating": 690,
+   "dica": "Procura uma peça inimiga que esteja na mesma linha do rei dele. Se tu atacar por essa linha, ela fica presa.",
+   "explicacao": "A torre vai para d8 e crava a torre em e8: ela não pode sair da frente do rei, senão o rei ficaria em xeque. Isso é uma cravada absoluta!"
+  },
+  {
+   "id": "c4-cravada-absoluta-10",
+   "fen": "4k3/1p2qp2/p7/P1b5/2PB3p/2Q3p1/6B1/4rRK1 w - - 0 1",
+   "lances": [
+    "c3e1"
+   ],
+   "temas": [
+    "cravada-absoluta"
+   ],
+   "rating": 700,
+   "dica": "Procura uma peça inimiga que esteja na mesma linha do rei dele. Se tu atacar por essa linha, ela fica presa.",
+   "explicacao": "A dama vai para e1 e crava a dama em e7: ela não pode sair da frente do rei, senão o rei ficaria em xeque. Isso é uma cravada absoluta!"
+  },
+  {
+   "id": "c4-cravada-absoluta-01",
+   "fen": "q1r1r1k1/2p2ppp/1p1p4/8/1pn3K1/1R4P1/5PQP/7R b - - 0 1",
+   "lances": [
+    "a8g2"
+   ],
+   "temas": [
+    "cravada-absoluta"
+   ],
+   "rating": 710,
+   "dica": "Procura uma peça inimiga que esteja na mesma linha do rei dele. Se tu atacar por essa linha, ela fica presa.",
+   "explicacao": "A dama vai para g2 e crava o peão em g3: ele não pode sair da frente do rei, senão o rei ficaria em xeque. Isso é uma cravada absoluta!"
+  },
+  {
+   "id": "c4-cravada-absoluta-04",
+   "fen": "7r/pQ2bnk1/6p1/7p/1P3BB1/P2p2P1/5P1P/4R1K1 w - - 0 1",
+   "lances": [
+    "e1e7"
+   ],
+   "temas": [
+    "cravada-absoluta"
+   ],
+   "rating": 710,
+   "dica": "Procura uma peça inimiga que esteja na mesma linha do rei dele. Se tu atacar por essa linha, ela fica presa.",
+   "explicacao": "A torre vai para e7 e crava o cavalo em f7: ele não pode sair da frente do rei, senão o rei ficaria em xeque. Isso é uma cravada absoluta!"
+  },
+  {
+   "id": "c4-cravada-absoluta-08",
+   "fen": "3r4/5p1k/6p1/3nN1p1/3PR3/1QP5/P1P2PPP/2KR4 w - - 0 1",
+   "lances": [
+    "b3b7"
+   ],
+   "temas": [
+    "cravada-absoluta"
+   ],
+   "rating": 710,
+   "dica": "Procura uma peça inimiga que esteja na mesma linha do rei dele. Se tu atacar por essa linha, ela fica presa.",
+   "explicacao": "A dama vai para b7 e crava o peão em f7: ele não pode sair da frente do rei, senão o rei ficaria em xeque. Isso é uma cravada absoluta!"
+  },
+  {
+   "id": "c4-cravada-absoluta-05",
+   "fen": "r3k2r/1p1n2p1/p1n2p1p/4p3/q4P2/2R1P3/1B3KPP/1R6 b kq - 0 1",
+   "lances": [
+    "a4a2"
+   ],
+   "temas": [
+    "cravada-absoluta"
+   ],
+   "rating": 720,
+   "dica": "Procura uma peça inimiga que esteja na mesma linha do rei dele. Se tu atacar por essa linha, ela fica presa.",
+   "explicacao": "A dama vai para a2 e crava o bispo em b2: ele não pode sair da frente do rei, senão o rei ficaria em xeque. Isso é uma cravada absoluta!"
+  },
+  {
+   "id": "c4-cravada-absoluta-07",
+   "fen": "r1b4r/p1pk1ppp/2pb1Pq1/8/7P/N7/PPP1QPP1/R3K2R b KQ - 0 1",
+   "lances": [
+    "h8e8"
+   ],
+   "temas": [
+    "cravada-absoluta"
+   ],
+   "rating": 740,
+   "dica": "Procura uma peça inimiga que esteja na mesma linha do rei dele. Se tu atacar por essa linha, ela fica presa.",
+   "explicacao": "A torre vai para e8 e crava a dama em e2: ela não pode sair da frente do rei, senão o rei ficaria em xeque. Isso é uma cravada absoluta!"
+  },
+  {
+   "id": "c4-cravada-absoluta-12",
+   "fen": "3q1rk1/rB2nppp/p2p1b2/2p1p3/p3P3/2PP1QNP/1P3PP1/R1B2RK1 w - - 0 1",
+   "lances": [
+    "b7d5"
+   ],
+   "temas": [
+    "cravada-absoluta"
+   ],
+   "rating": 770,
+   "dica": "Procura uma peça inimiga que esteja na mesma linha do rei dele. Se tu atacar por essa linha, ela fica presa.",
+   "explicacao": "O bispo vai para d5 e crava o peão em f7: ele não pode sair da frente do rei, senão o rei ficaria em xeque. Isso é uma cravada absoluta!"
+  },
+  {
+   "id": "c4-cravada-escapar-08",
+   "fen": "r1b5/1p2k3/5p2/3QP2r/1p4P1/P6R/4B3/1R2K3 w - - 0 1",
+   "lances": [
+    "d5d6"
+   ],
+   "aceitos": [
+    "h3h5"
+   ],
+   "temas": [
+    "cravada-escapar"
+   ],
+   "rating": 770,
+   "dica": "Uma peça tua está cravada. Pensa em como desfazer a cravada: capturar quem crava, bloquear ou mexer o que está atrás.",
+   "explicacao": "Teu peão em e5 estava cravado pela torre em h5. Com Qd6+ tu desfaz a cravada e a peça volta a ficar livre."
+  },
+  {
+   "id": "c4-cravada-escapar-04",
+   "fen": "b4k2/5p2/1p6/3pB1P1/p1pP1Nr1/8/1Pr2PB1/1R3K2 w - - 0 1",
+   "lances": [
+    "g2f3"
+   ],
+   "aceitos": [
+    "g2h3",
+    "g5g6"
+   ],
+   "temas": [
+    "cravada-escapar"
+   ],
+   "rating": 790,
+   "dica": "Uma peça tua está cravada. Pensa em como desfazer a cravada: capturar quem crava, bloquear ou mexer o que está atrás.",
+   "explicacao": "Teu peão em f2 estava cravado pela torre em c2. Com Bf3 tu desfaz a cravada e a peça volta a ficar livre."
+  },
+  {
+   "id": "c4-cravada-escapar-09",
+   "fen": "r7/pp5r/2pkp2P/4nnR1/5B2/P7/1P2K1P1/7R b - - 0 1",
+   "lances": [
+    "d6d5"
+   ],
+   "temas": [
+    "cravada-escapar"
+   ],
+   "rating": 800,
+   "dica": "Uma peça tua está cravada. Pensa em como desfazer a cravada: capturar quem crava, bloquear ou mexer o que está atrás.",
+   "explicacao": "Teu cavalo em e5 estava cravado pelo bispo em f4. Com Kd5 tu desfaz a cravada e a peça volta a ficar livre."
+  },
+  {
+   "id": "c4-cravada-escapar-03",
+   "fen": "r2k1b1r/ppp1nppp/4b3/4N1B1/4PP2/2P5/P5PP/R3K2R b KQ - 0 1",
+   "lances": [
+    "d8e8"
+   ],
+   "aceitos": [
+    "f7f6"
+   ],
+   "temas": [
+    "cravada-escapar"
+   ],
+   "rating": 820,
+   "dica": "Uma peça tua está cravada. Pensa em como desfazer a cravada: capturar quem crava, bloquear ou mexer o que está atrás.",
+   "explicacao": "Teu cavalo em e7 estava cravado pelo bispo em g5. Com Ke8 tu desfaz a cravada e a peça volta a ficar livre."
+  },
+  {
+   "id": "c4-cravada-escapar-05",
+   "fen": "6k1/3Q1pp1/1p5p/4p3/4p3/P3PbP1/P1r2PBP/1R2K2R w - - 0 1",
+   "lances": [
+    "g2f3"
+   ],
+   "temas": [
+    "cravada-escapar"
+   ],
+   "rating": 820,
+   "dica": "Uma peça tua está cravada. Pensa em como desfazer a cravada: capturar quem crava, bloquear ou mexer o que está atrás.",
+   "explicacao": "Teu peão em f2 estava cravado pela torre em c2. Com Bxf3 tu desfaz a cravada e a peça volta a ficar livre."
+  },
+  {
+   "id": "c4-cravada-escapar-07",
+   "fen": "rn2k2r/pp2p2p/2p1Pq1b/3p3P/PR6/3B4/2P1Q1P1/1N2K1N1 b kq - 0 1",
+   "lances": [
+    "b8a6"
+   ],
+   "aceitos": [
+    "e8g8",
+    "c6c5"
+   ],
+   "temas": [
+    "cravada-escapar"
+   ],
+   "rating": 820,
+   "dica": "Uma peça tua está cravada. Pensa em como desfazer a cravada: capturar quem crava, bloquear ou mexer o que está atrás.",
+   "explicacao": "Teu peão em b7 estava cravado pela torre em b4. Com Na6 tu desfaz a cravada e a peça volta a ficar livre."
+  },
+  {
+   "id": "c4-cravada-escapar-01",
+   "fen": "r1bqk2r/p1ppNppp/2p5/8/3Q1B2/8/PnP2PPP/R3K2R b KQkq - 0 1",
+   "lances": [
+    "d8e7"
+   ],
+   "temas": [
+    "cravada-escapar"
+   ],
+   "rating": 840,
+   "dica": "Uma peça tua está cravada. Pensa em como desfazer a cravada: capturar quem crava, bloquear ou mexer o que está atrás.",
+   "explicacao": "Teu peão em d7 estava cravado pela dama em d4. Com Qxe7+ tu desfaz a cravada e a peça volta a ficar livre."
+  },
+  {
+   "id": "c4-cravada-escapar-02",
+   "fen": "r1b1rbk1/1p3pp1/p1pp3p/2n2qN1/2PN1P2/5Q2/PP4PP/R1BK3R w - - 0 1",
+   "lances": [
+    "d4f5"
+   ],
+   "temas": [
+    "cravada-escapar"
+   ],
+   "rating": 860,
+   "dica": "Uma peça tua está cravada. Pensa em como desfazer a cravada: capturar quem crava, bloquear ou mexer o que está atrás.",
+   "explicacao": "Teu peão em f4 estava cravado pela dama em f5. Com Nxf5 tu desfaz a cravada e a peça volta a ficar livre."
+  },
+  {
+   "id": "c4-cravada-escapar-06",
+   "fen": "r2qkb1r/pbpppp1p/1p3np1/8/1nPPP3/3B1N2/PP3PPP/RNBQK2R w KQkq - 0 1",
+   "lances": [
+    "d4d5"
+   ],
+   "aceitos": [
+    "b1c3",
+    "e4e5"
+   ],
+   "temas": [
+    "cravada-escapar"
+   ],
+   "rating": 870,
+   "dica": "Uma peça tua está cravada. Pensa em como desfazer a cravada: capturar quem crava, bloquear ou mexer o que está atrás.",
+   "explicacao": "Teu peão em e4 estava cravado pelo bispo em b7. Com d5 tu desfaz a cravada e a peça volta a ficar livre."
+  },
+  {
+   "id": "c4-cravada-escapar-10",
+   "fen": "r2qk2r/pbp2ppp/1pnppn2/8/1bPPPB2/P4Q2/1P1N1PPP/RN2KB1R w KQkq - 0 1",
+   "lances": [
+    "a3b4"
+   ],
+   "temas": [
+    "cravada-escapar"
+   ],
+   "rating": 890,
+   "dica": "Uma peça tua está cravada. Pensa em como desfazer a cravada: capturar quem crava, bloquear ou mexer o que está atrás.",
+   "explicacao": "Teu cavalo em d2 estava cravado pelo bispo em b4. Com axb4 tu desfaz a cravada e a peça volta a ficar livre."
+  },
+  {
+   "id": "c4-cravada-explorar-01",
+   "fen": "2r1k3/2r3p1/4b1P1/4p1Rn/1P2P3/2N4P/2K5/2R5 b - - 0 1",
+   "lances": [
+    "c7c3"
+   ],
+   "aceitos": [
+    "h5f4"
+   ],
+   "temas": [
+    "cravada-explorar"
+   ],
+   "rating": 770,
+   "dica": "Uma peça do adversário está cravada e não pode se mexer direito. Ataca ela!",
+   "explicacao": "O cavalo em c3 está cravado pela torre em c7. Captura-a com Rxc3+ e ela não consegue fugir sem causar prejuízo."
+  },
+  {
+   "id": "c4-cravada-explorar-07",
+   "fen": "8/6k1/2P4p/5p2/2n5/3p2P1/3P3P/rR4K1 b - - 0 1",
+   "lances": [
+    "a1b1"
+   ],
+   "temas": [
+    "cravada-explorar"
+   ],
+   "rating": 770,
+   "dica": "Uma peça do adversário está cravada e não pode se mexer direito. Ataca ela!",
+   "explicacao": "A torre em b1 está cravada pela torre em a1. Captura-a com Rxb1+ e ela não consegue fugir sem causar prejuízo."
+  },
+  {
+   "id": "c4-cravada-explorar-02",
+   "fen": "2k5/3n1pb1/1PpP4/K1Pr4/p6r/P7/8/8 b - - 0 1",
+   "lances": [
+    "d5c5"
+   ],
+   "temas": [
+    "cravada-explorar"
+   ],
+   "rating": 780,
+   "dica": "Uma peça do adversário está cravada e não pode se mexer direito. Ataca ela!",
+   "explicacao": "O peão em c5 está cravado pela torre em d5. Captura-a com Rxc5+ e ela não consegue fugir sem causar prejuízo."
+  },
+  {
+   "id": "c4-cravada-explorar-06",
+   "fen": "r5kq/5p2/2p3p1/1p5B/1P1p4/3P2PK/8/8 b - - 0 1",
+   "lances": [
+    "h8h5"
+   ],
+   "temas": [
+    "cravada-explorar"
+   ],
+   "rating": 780,
+   "dica": "Uma peça do adversário está cravada e não pode se mexer direito. Ataca ela!",
+   "explicacao": "O bispo em h5 está cravado pela dama em h8. Captura-a com Qxh5+ e ela não consegue fugir sem causar prejuízo."
+  },
+  {
+   "id": "c4-cravada-explorar-09",
+   "fen": "6k1/1p2rpp1/p6p/8/P3n1P1/3p1Q1P/1P6/1BK2R2 w - - 0 1",
+   "lances": [
+    "f3d3"
+   ],
+   "aceitos": [
+    "c1d1"
+   ],
+   "temas": [
+    "cravada-explorar"
+   ],
+   "rating": 780,
+   "dica": "Uma peça do adversário está cravada e não pode se mexer direito. Ataca ela!",
+   "explicacao": "O peão em d3 está cravado pelo bispo em b1. Captura-a com Qxd3 e ela não consegue fugir sem causar prejuízo."
+  },
+  {
+   "id": "c4-cravada-explorar-03",
+   "fen": "r1bq3r/1pp2PkB/8/p2p4/1n1PP3/1P3N2/3Q1PP1/4K2R b K - 0 1",
+   "lances": [
+    "h8h7"
+   ],
+   "aceitos": [
+    "a8a6"
+   ],
+   "temas": [
+    "cravada-explorar"
+   ],
+   "rating": 810,
+   "dica": "Uma peça do adversário está cravada e não pode se mexer direito. Ataca ela!",
+   "explicacao": "O bispo em h7 está cravado pela torre em h8. Captura-a com Rxh7 e ela não consegue fugir sem causar prejuízo."
+  },
+  {
+   "id": "c4-cravada-explorar-04",
+   "fen": "1R1rk2r/p4pp1/2p3qp/2Q1P3/2P1b3/5N2/P4P2/4RK2 w k - 0 1",
+   "lances": [
+    "b8d8"
+   ],
+   "temas": [
+    "cravada-explorar"
+   ],
+   "rating": 810,
+   "dica": "Uma peça do adversário está cravada e não pode se mexer direito. Ataca ela!",
+   "explicacao": "A torre em d8 está cravada pela torre em b8. Captura-a com Rxd8+ e ela não consegue fugir sem causar prejuízo."
+  },
+  {
+   "id": "c4-cravada-explorar-05",
+   "fen": "8/2p1nkp1/3r1p2/Q4b1P/PP2p1p1/3p4/2r2P1K/R7 b - - 0 1",
+   "lances": [
+    "e4e3"
+   ],
+   "temas": [
+    "cravada-explorar"
+   ],
+   "rating": 810,
+   "dica": "Uma peça do adversário está cravada e não pode se mexer direito. Ataca ela!",
+   "explicacao": "O peão em f2 está cravado pela torre em c2. Ataca-a com e3 e ela não consegue fugir sem causar prejuízo."
+  },
+  {
+   "id": "c4-cravada-explorar-10",
+   "fen": "r1r3k1/1QP2p2/3B3p/p3P3/2P5/2P2p2/3R3P/4KB1n w - - 0 1",
+   "lances": [
+    "b7f3"
+   ],
+   "temas": [
+    "cravada-explorar"
+   ],
+   "rating": 810,
+   "dica": "Uma peça do adversário está cravada e não pode se mexer direito. Ataca ela!",
+   "explicacao": "O peão em f3 está cravado pela dama em b7. Captura-a com Qxf3 e ela não consegue fugir sem causar prejuízo."
+  },
+  {
+   "id": "c4-cravada-explorar-08",
+   "fen": "1n3rk1/3b1pbp/6pB/1r2p2P/p1p1P3/N1P5/PPB2PP1/R3K2R w KQ - 0 1",
+   "lances": [
+    "h6g7"
+   ],
+   "aceitos": [
+    "a3b5"
+   ],
+   "temas": [
+    "cravada-explorar"
+   ],
+   "rating": 830,
+   "dica": "Uma peça do adversário está cravada e não pode se mexer direito. Ataca ela!",
+   "explicacao": "O bispo em g7 está cravado pelo bispo em h6. Captura-a com Bxg7 e ela não consegue fugir sem causar prejuízo."
+  },
+  {
+   "id": "c4-cravada-relativa-11",
+   "fen": "8/8/1R4pk/5p2/8/PPr4P/7K/1r6 b - - 0 1",
+   "lances": [
+    "b1b2"
+   ],
+   "temas": [
+    "cravada-relativa"
+   ],
+   "rating": 740,
+   "dica": "Procura uma peça inimiga que esteja na frente de outra mais valiosa, na mesma linha.",
+   "explicacao": "A torre vai para b2 e crava o peão em b3 contra a torre em b6. Se ela sair, tu captura a peça de trás. É uma cravada relativa!"
+  },
+  {
+   "id": "c4-cravada-relativa-08",
+   "fen": "7r/2p5/3k4/p1N1pPBp/2R1Q3/P1N2P2/2P2R1q/7K w - - 0 1",
+   "lances": [
+    "f2h2"
+   ],
+   "aceitos": [
+    "h1h2"
+   ],
+   "temas": [
+    "cravada-relativa"
+   ],
+   "rating": 770,
+   "dica": "Procura uma peça inimiga que esteja na frente de outra mais valiosa, na mesma linha.",
+   "explicacao": "A torre vai para h2 e crava o peão em h5 contra a torre em h8. Se ela sair, tu captura a peça de trás. É uma cravada relativa!"
+  },
+  {
+   "id": "c4-cravada-relativa-09",
+   "fen": "2k5/r3R1p1/pp3p2/8/8/6BP/bPP3P1/2KR4 w - - 0 1",
+   "lances": [
+    "e7a7"
+   ],
+   "temas": [
+    "cravada-relativa"
+   ],
+   "rating": 770,
+   "dica": "Procura uma peça inimiga que esteja na frente de outra mais valiosa, na mesma linha.",
+   "explicacao": "A torre vai para a7 e crava o peão em a6 contra o bispo em a2. Se ela sair, tu captura a peça de trás. É uma cravada relativa!"
+  },
+  {
+   "id": "c4-cravada-relativa-10",
+   "fen": "r3b3/1p4bk/4P1pp/p7/1qP5/3Q2pP/P3R1P1/1R5K b - - 0 1",
+   "lances": [
+    "b4e7"
+   ],
+   "aceitos": [
+    "a8d8"
+   ],
+   "temas": [
+    "cravada-relativa"
+   ],
+   "rating": 770,
+   "dica": "Procura uma peça inimiga que esteja na frente de outra mais valiosa, na mesma linha.",
+   "explicacao": "A dama vai para e7 e crava o peão em e6 contra a torre em e2. Se ela sair, tu captura a peça de trás. É uma cravada relativa!"
+  },
+  {
+   "id": "c4-cravada-relativa-03",
+   "fen": "6k1/p1p1rpb1/2Qp2p1/1rp3q1/7p/P3P3/3B1PP1/4RRK1 w - - 0 1",
+   "lances": [
+    "c6b5"
+   ],
+   "aceitos": [
+    "f2f4"
+   ],
+   "temas": [
+    "cravada-relativa"
+   ],
+   "rating": 790,
+   "dica": "Procura uma peça inimiga que esteja na frente de outra mais valiosa, na mesma linha.",
+   "explicacao": "A dama vai para b5 e crava o peão em c5 contra a dama em g5. Se ela sair, tu captura a peça de trás. É uma cravada relativa!"
+  },
+  {
+   "id": "c4-cravada-relativa-04",
+   "fen": "2rq1r2/1p3p2/2bp2Bk/p3pQ1p/2P4P/3nP3/PP3P1N/R3K1R1 w - - 0 1",
+   "lances": [
+    "f5d3"
+   ],
+   "aceitos": [
+    "e1e2"
+   ],
+   "temas": [
+    "cravada-relativa"
+   ],
+   "rating": 800,
+   "dica": "Procura uma peça inimiga que esteja na frente de outra mais valiosa, na mesma linha.",
+   "explicacao": "A dama vai para d3 e crava o peão em d6 contra a dama em d8. Se ela sair, tu captura a peça de trás. É uma cravada relativa!"
+  },
+  {
+   "id": "c4-cravada-relativa-02",
+   "fen": "r1b3nr/pp1kbppp/4p3/8/3P4/5N2/PP3PPP/RNBQK2R w KQ - 0 1",
+   "lances": [
+    "d1a4"
+   ],
+   "temas": [
+    "cravada-relativa"
+   ],
+   "rating": 830,
+   "dica": "Procura uma peça inimiga que esteja na frente de outra mais valiosa, na mesma linha.",
+   "explicacao": "A dama vai para a4 e crava o peão em a7 contra a torre em a8. Se ela sair, tu captura a peça de trás. É uma cravada relativa!"
+  },
+  {
+   "id": "c4-cravada-relativa-06",
+   "fen": "r2qk2r/pb3ppp/3Bp3/1p6/2Nn3P/P1N5/1P3PP1/R2QKB1R w KQkq - 0 1",
+   "lances": [
+    "d1d4"
+   ],
+   "temas": [
+    "cravada-relativa"
+   ],
+   "rating": 830,
+   "dica": "Procura uma peça inimiga que esteja na frente de outra mais valiosa, na mesma linha.",
+   "explicacao": "A dama vai para d4 e crava o peão em g7 contra a torre em h8. Se ela sair, tu captura a peça de trás. É uma cravada relativa!"
+  },
+  {
+   "id": "c4-cravada-relativa-07",
+   "fen": "2r1kbr1/1b1qp2p/pp2p1p1/PN1p2N1/2PnRQ2/2B5/1P3PPP/R5K1 w - - 0 1",
+   "lances": [
+    "f4f7"
+   ],
+   "temas": [
+    "cravada-relativa"
+   ],
+   "rating": 840,
+   "dica": "Procura uma peça inimiga que esteja na frente de outra mais valiosa, na mesma linha.",
+   "explicacao": "A dama vai para f7 e crava o peão em e7 contra a dama em d7. Se ela sair, tu captura a peça de trás. É uma cravada relativa!"
+  }
+ ]
+}

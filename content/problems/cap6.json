@@ -1,0 +1,748 @@
+{
+ "id": "cap6",
+ "capitulo": 6,
+ "problemas": [
+  {
+   "id": "c6-armadilha-01",
+   "fen": "rn2kb1r/pp2pp1p/1qp2n2/P2p2p1/3P3N/2P2P2/1P2P1PP/RbBQKB1R b KQkq - 0 1",
+   "lances": [
+    "b6c7"
+   ],
+   "aceitos": [
+    "b6d8"
+   ],
+   "temas": [
+    "armadilha"
+   ],
+   "rating": 790,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Qxd4 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Qc7.",
+   "erros": [
+    {
+     "lance": "b6d4",
+     "texto": "Caiu na isca! Depois de Qxd4, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c6-armadilha-03",
+   "fen": "rnbq1rk1/pp2bppp/5n2/2Pp4/8/P1N1PN2/1P2BPPP/R1BQ1RK1 w - - 0 1",
+   "lances": [
+    "b2b4"
+   ],
+   "temas": [
+    "armadilha"
+   ],
+   "rating": 790,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Qxd5 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era b4.",
+   "erros": [
+    {
+     "lance": "d1d5",
+     "texto": "Caiu na isca! Depois de Qxd5, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c6-armadilha-06",
+   "fen": "rnbqkbnr/pp3ppp/2p5/3NN3/3pP3/8/PPPP1PPP/R1BQKB1R b KQkq - 0 1",
+   "lances": [
+    "f8d6"
+   ],
+   "aceitos": [
+    "c6d5"
+   ],
+   "temas": [
+    "armadilha"
+   ],
+   "rating": 790,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Qxd5 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Bd6.",
+   "erros": [
+    {
+     "lance": "d8d5",
+     "texto": "Caiu na isca! Depois de Qxd5, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c6-armadilha-07",
+   "fen": "rnbqkb1r/pp4pp/4p3/5p2/2Ppp3/P3P1P1/1PQ1NP1P/R1B1KB1R b KQkq - 0 1",
+   "lances": [
+    "d4d3"
+   ],
+   "temas": [
+    "armadilha"
+   ],
+   "rating": 790,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Bxa3 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era d3.",
+   "erros": [
+    {
+     "lance": "f8a3",
+     "texto": "Caiu na isca! Depois de Bxa3, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c6-armadilha-08",
+   "fen": "r3kb1r/pb1p1ppp/p3p3/q1P1Pn2/8/2NQ1N2/PPP2PPP/R1B1K2R w KQkq - 0 1",
+   "lances": [
+    "b2b4"
+   ],
+   "temas": [
+    "armadilha"
+   ],
+   "rating": 790,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Qxf5 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era b4.",
+   "erros": [
+    {
+     "lance": "d3f5",
+     "texto": "Caiu na isca! Depois de Qxf5, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c6-armadilha-02",
+   "fen": "r2qkb1r/pp3p2/3pb1pp/n1pNp3/2B1n3/3P1N1P/1PP2PP1/R1BQK2R w KQkq - 0 1",
+   "lances": [
+    "c4b5"
+   ],
+   "temas": [
+    "armadilha"
+   ],
+   "rating": 800,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Nxe5 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Bb5+.",
+   "erros": [
+    {
+     "lance": "f3e5",
+     "texto": "Caiu na isca! Depois de Nxe5, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c6-armadilha-04",
+   "fen": "rnbqkb1r/ppp2p2/4pn1p/3p2p1/3P3B/2P2N2/PP2PPPP/RN1QKB1R w KQkq - 0 1",
+   "lances": [
+    "h4g3"
+   ],
+   "temas": [
+    "armadilha"
+   ],
+   "rating": 810,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Bxg5 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Bg3.",
+   "erros": [
+    {
+     "lance": "h4g5",
+     "texto": "Caiu na isca! Depois de Bxg5, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c6-armadilha-05",
+   "fen": "r1bq1rk1/ppp2ppp/2n2n2/3p4/1bP1p3/2NBP1N1/PPQP1PPP/R1B1K2R w KQ - 0 1",
+   "lances": [
+    "d3e2"
+   ],
+   "temas": [
+    "armadilha"
+   ],
+   "rating": 810,
+   "dica": "Antes de capturar, pergunta: \"se eu pegar, o que acontece no lance seguinte?\"",
+   "explicacao": "Capturar com Ncxe4 parecia ganhar material, mas a peça seria capturada logo depois: era uma isca! O melhor lance era Be2.",
+   "erros": [
+    {
+     "lance": "c3e4",
+     "texto": "Caiu na isca! Depois de Ncxe4, a peça que capturou é apanhada de volta e tu sai perdendo."
+    }
+   ]
+  },
+  {
+   "id": "c6-centro-02",
+   "fen": "rnbqkbnr/pp2pppp/2p5/3p4/8/2N2N2/PPPPPPPP/R1BQKB1R w KQkq - 0 1",
+   "lances": [
+    "d2d4"
+   ],
+   "aceitos": [
+    "e2e4"
+   ],
+   "temas": [
+    "centro"
+   ],
+   "rating": 570,
+   "dica": "Ocupa o centro com um peão: e4, d4, e5 ou d5.",
+   "explicacao": "d4 põe um peão no centro. Peões no centro dão espaço e abrem caminho para o bispo e a dama.",
+   "enunciado": "Ocupa o centro com um peão (e4, d4, e5 ou d5)."
+  },
+  {
+   "id": "c6-centro-03",
+   "fen": "rnbqkbnr/p2ppppp/2p5/1p6/4P3/2N5/PPPP1PPP/R1BQKBNR w KQkq - 0 1",
+   "lances": [
+    "d2d4"
+   ],
+   "aceitos": [
+    "e4e5"
+   ],
+   "temas": [
+    "centro"
+   ],
+   "rating": 570,
+   "dica": "Ocupa o centro com um peão: e4, d4, e5 ou d5.",
+   "explicacao": "d4 põe um peão no centro. Peões no centro dão espaço e abrem caminho para o bispo e a dama.",
+   "enunciado": "Ocupa o centro com um peão (e4, d4, e5 ou d5)."
+  },
+  {
+   "id": "c6-centro-05",
+   "fen": "rnbqkbnr/pp1ppppp/8/2p5/4P3/8/PPPPNPPP/RNBQKB1R b KQkq - 0 1",
+   "lances": [
+    "d7d5"
+   ],
+   "aceitos": [
+    "e7e5"
+   ],
+   "temas": [
+    "centro"
+   ],
+   "rating": 570,
+   "dica": "Ocupa o centro com um peão: e4, d4, e5 ou d5.",
+   "explicacao": "d5 põe um peão no centro. Peões no centro dão espaço e abrem caminho para o bispo e a dama.",
+   "enunciado": "Ocupa o centro com um peão (e4, d4, e5 ou d5)."
+  },
+  {
+   "id": "c6-centro-07",
+   "fen": "rnbqkbnr/ppp2ppp/4p3/3p4/4P3/2P5/PP1P1PPP/RNBQKBNR w KQkq - 0 1",
+   "lances": [
+    "e4e5"
+   ],
+   "aceitos": [
+    "d2d4"
+   ],
+   "temas": [
+    "centro"
+   ],
+   "rating": 570,
+   "dica": "Ocupa o centro com um peão: e4, d4, e5 ou d5.",
+   "explicacao": "e5 põe um peão no centro. Peões no centro dão espaço e abrem caminho para o bispo e a dama.",
+   "enunciado": "Ocupa o centro com um peão (e4, d4, e5 ou d5)."
+  },
+  {
+   "id": "c6-centro-01",
+   "fen": "rnbqkbnr/pppppp1p/6p1/8/4P2P/8/PPPP1PP1/RNBQKBNR b KQkq - 0 1",
+   "lances": [
+    "d7d5"
+   ],
+   "temas": [
+    "centro"
+   ],
+   "rating": 590,
+   "dica": "Ocupa o centro com um peão: e4, d4, e5 ou d5.",
+   "explicacao": "d5 põe um peão no centro. Peões no centro dão espaço e abrem caminho para o bispo e a dama.",
+   "enunciado": "Ocupa o centro com um peão (e4, d4, e5 ou d5)."
+  },
+  {
+   "id": "c6-centro-04",
+   "fen": "rnbqkbnr/ppp2ppp/3p4/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 0 1",
+   "lances": [
+    "d2d4"
+   ],
+   "temas": [
+    "centro"
+   ],
+   "rating": 590,
+   "dica": "Ocupa o centro com um peão: e4, d4, e5 ou d5.",
+   "explicacao": "d4 põe um peão no centro. Peões no centro dão espaço e abrem caminho para o bispo e a dama.",
+   "enunciado": "Ocupa o centro com um peão (e4, d4, e5 ou d5)."
+  },
+  {
+   "id": "c6-centro-06",
+   "fen": "rnbqkbnr/1pp1pppp/p7/3pP3/8/8/PPPP1PPP/RNBQKBNR w KQkq - 0 1",
+   "lances": [
+    "d2d4"
+   ],
+   "temas": [
+    "centro"
+   ],
+   "rating": 590,
+   "dica": "Ocupa o centro com um peão: e4, d4, e5 ou d5.",
+   "explicacao": "d4 põe um peão no centro. Peões no centro dão espaço e abrem caminho para o bispo e a dama.",
+   "enunciado": "Ocupa o centro com um peão (e4, d4, e5 ou d5)."
+  },
+  {
+   "id": "c6-centro-08",
+   "fen": "rnbqkbnr/pp2pppp/2p5/3p4/3P4/2N5/PPP1PPPP/R1BQKBNR w KQkq - 0 1",
+   "lances": [
+    "e2e4"
+   ],
+   "temas": [
+    "centro"
+   ],
+   "rating": 590,
+   "dica": "Ocupa o centro com um peão: e4, d4, e5 ou d5.",
+   "explicacao": "e4 põe um peão no centro. Peões no centro dão espaço e abrem caminho para o bispo e a dama.",
+   "enunciado": "Ocupa o centro com um peão (e4, d4, e5 ou d5)."
+  },
+  {
+   "id": "c6-dama-cedo-01",
+   "fen": "2kr1b1r/ppp1pppp/2n4n/3q4/5P2/3P4/PPP1N1PP/RNBQ1RK1 w - - 0 1",
+   "lances": [
+    "e2c3"
+   ],
+   "aceitos": [
+    "b1c3"
+   ],
+   "temas": [
+    "dama-cedo"
+   ],
+   "rating": 710,
+   "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
+   "explicacao": "Nec3 ataca a dama do adversário e ainda desenvolve o cavalo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
+  },
+  {
+   "id": "c6-dama-cedo-05",
+   "fen": "rnbqkbnr/pp2pppp/3p4/8/3QP3/5N2/PPP2PPP/RNB1KB1R b KQkq - 0 1",
+   "lances": [
+    "b8c6"
+   ],
+   "aceitos": [
+    "e7e5"
+   ],
+   "temas": [
+    "dama-cedo"
+   ],
+   "rating": 720,
+   "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
+   "explicacao": "Nc6 ataca a dama do adversário e ainda desenvolve o cavalo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
+  },
+  {
+   "id": "c6-dama-cedo-02",
+   "fen": "rnb1kbnr/1p3ppp/p3p3/q7/P2N4/2N5/1PPQ1PPP/R1B1KB1R w KQkq - 0 1",
+   "lances": [
+    "d4b3"
+   ],
+   "temas": [
+    "dama-cedo"
+   ],
+   "rating": 730,
+   "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
+   "explicacao": "Nb3 ataca a dama do adversário e ainda desenvolve o cavalo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
+  },
+  {
+   "id": "c6-dama-cedo-06",
+   "fen": "rnbqkb1r/ppp2ppp/3p1n2/8/3QP3/2N2N2/PPP2PPP/R1B1KB1R b KQkq - 0 1",
+   "lances": [
+    "b8c6"
+   ],
+   "temas": [
+    "dama-cedo"
+   ],
+   "rating": 740,
+   "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
+   "explicacao": "Nc6 ataca a dama do adversário e ainda desenvolve o cavalo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
+  },
+  {
+   "id": "c6-dama-cedo-03",
+   "fen": "r3kbnr/1pp1pppp/p1nq4/3p4/3P2b1/1PP2N2/PB2PPPP/RN1QKB1R w KQkq - 0 1",
+   "lances": [
+    "b2a3"
+   ],
+   "temas": [
+    "dama-cedo"
+   ],
+   "rating": 750,
+   "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
+   "explicacao": "Ba3 ataca a dama do adversário e ainda desenvolve o bispo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
+  },
+  {
+   "id": "c6-dama-cedo-04",
+   "fen": "rnb1kb1r/pppp1pp1/5n1p/8/3PPp1q/2N5/PPPK2PP/R1BQ1BNR w kq - 0 1",
+   "lances": [
+    "g1f3"
+   ],
+   "temas": [
+    "dama-cedo"
+   ],
+   "rating": 750,
+   "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
+   "explicacao": "Nf3 ataca a dama do adversário e ainda desenvolve o cavalo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
+  },
+  {
+   "id": "c6-dama-cedo-07",
+   "fen": "r1b1kb1r/ppq1pp1p/1np2np1/3p4/3P4/1PNQPN2/PBP1BPPP/R3K2R b KQkq - 0 1",
+   "lances": [
+    "c8f5"
+   ],
+   "temas": [
+    "dama-cedo"
+   ],
+   "rating": 750,
+   "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
+   "explicacao": "Bf5 ataca a dama do adversário e ainda desenvolve o bispo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
+  },
+  {
+   "id": "c6-dama-cedo-08",
+   "fen": "rnbqkr2/1p2bppp/p2p1n2/2p1p1N1/P1B1PP2/2NP4/1PP3PP/R1BQK2R b KQq - 0 1",
+   "lances": [
+    "c8g4"
+   ],
+   "temas": [
+    "dama-cedo"
+   ],
+   "rating": 750,
+   "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
+   "explicacao": "Bg4 ataca a dama do adversário e ainda desenvolve o bispo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
+  },
+  {
+   "id": "c6-desenvolver-02",
+   "fen": "rnb1kbnr/ppq1ppp1/2p4p/8/3PN3/8/PPPN1PPP/R1BQKB1R b KQkq - 0 1",
+   "lances": [
+    "b8d7"
+   ],
+   "aceitos": [
+    "g8f6",
+    "c8f5",
+    "c8e6"
+   ],
+   "temas": [
+    "desenvolver"
+   ],
+   "rating": 580,
+   "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
+   "explicacao": "Nd7 desenvolve o cavalo para d7, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
+  },
+  {
+   "id": "c6-desenvolver-01",
+   "fen": "r1bqkb1r/1pp2ppp/p1n1pn2/2Pp4/3P4/4PN2/PPQ2PPP/RNB1KB1R b KQkq - 0 1",
+   "lances": [
+    "c8d7"
+   ],
+   "aceitos": [
+    "f8e7"
+   ],
+   "temas": [
+    "desenvolver"
+   ],
+   "rating": 590,
+   "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
+   "explicacao": "Bd7 desenvolve o bispo para d7, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
+  },
+  {
+   "id": "c6-desenvolver-04",
+   "fen": "rnbqk2r/ppp3bp/3p1np1/3Ppp2/2P5/5NP1/PP2PPBP/RNBQK2R w KQkq - 0 1",
+   "lances": [
+    "b1c3"
+   ],
+   "aceitos": [
+    "c1e3",
+    "c1d2",
+    "c1g5"
+   ],
+   "temas": [
+    "desenvolver"
+   ],
+   "rating": 590,
+   "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
+   "explicacao": "Nc3 desenvolve o cavalo para c3, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
+  },
+  {
+   "id": "c6-desenvolver-06",
+   "fen": "r1bqkb1r/pp2pppp/n2p1n2/2pP4/2P5/P4N2/1P2PPPP/RNBQKB1R b KQkq - 0 1",
+   "lances": [
+    "c8d7"
+   ],
+   "aceitos": [
+    "c8g4",
+    "c8f5"
+   ],
+   "temas": [
+    "desenvolver"
+   ],
+   "rating": 590,
+   "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
+   "explicacao": "Bd7 desenvolve o bispo para d7, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
+  },
+  {
+   "id": "c6-desenvolver-08",
+   "fen": "r1bqkbnr/1p2pppp/p2p4/2p2P2/3nP3/2N2N2/PPPPB1PP/R1BQK2R b KQkq - 0 1",
+   "lances": [
+    "c8d7"
+   ],
+   "aceitos": [
+    "g8f6"
+   ],
+   "temas": [
+    "desenvolver"
+   ],
+   "rating": 590,
+   "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
+   "explicacao": "Bd7 desenvolve o bispo para d7, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
+  },
+  {
+   "id": "c6-desenvolver-09",
+   "fen": "rn1qkb1r/pp3pp1/2p1pn1p/3p1b2/2PP1B2/P3PN2/1P3PPP/RN1QKB1R w KQkq - 0 1",
+   "lances": [
+    "b1c3"
+   ],
+   "aceitos": [
+    "b1d2",
+    "f1d3",
+    "f1e2"
+   ],
+   "temas": [
+    "desenvolver"
+   ],
+   "rating": 590,
+   "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
+   "explicacao": "Nc3 desenvolve o cavalo para c3, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
+  },
+  {
+   "id": "c6-desenvolver-10",
+   "fen": "rnbqkb1r/pp3p1p/2pp1np1/3Pp3/2P1P3/2N4P/PP3PP1/R1BQKBNR b KQkq - 0 1",
+   "lances": [
+    "b8d7"
+   ],
+   "aceitos": [
+    "f8g7",
+    "b8a6",
+    "c8d7",
+    "f8e7"
+   ],
+   "temas": [
+    "desenvolver"
+   ],
+   "rating": 590,
+   "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
+   "explicacao": "Nbd7 desenvolve o cavalo para d7, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
+  },
+  {
+   "id": "c6-desenvolver-12",
+   "fen": "rnbqk1nr/pp2bppp/2p1p3/3p4/3PP2P/5N2/PPP2PP1/RNBQKB1R w KQkq - 0 1",
+   "lances": [
+    "b1c3"
+   ],
+   "aceitos": [
+    "b1d2"
+   ],
+   "temas": [
+    "desenvolver"
+   ],
+   "rating": 590,
+   "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
+   "explicacao": "Nc3 desenvolve o cavalo para c3, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
+  },
+  {
+   "id": "c6-desenvolver-03",
+   "fen": "rnb1k1nr/1pppqppp/p7/4N3/1b1PP1Q1/2N5/PPP2PPP/R1B1KB1R b KQkq - 0 1",
+   "lances": [
+    "g8f6"
+   ],
+   "temas": [
+    "desenvolver"
+   ],
+   "rating": 610,
+   "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
+   "explicacao": "Nf6 desenvolve o cavalo para f6, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
+  },
+  {
+   "id": "c6-desenvolver-05",
+   "fen": "rnbqkb1r/pp1p1ppp/4pn2/2p5/4P3/2N2N1P/PPPP1PP1/R1BQKB1R b KQkq - 0 1",
+   "lances": [
+    "b8c6"
+   ],
+   "temas": [
+    "desenvolver"
+   ],
+   "rating": 610,
+   "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
+   "explicacao": "Nc6 desenvolve o cavalo para c6, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
+  },
+  {
+   "id": "c6-desenvolver-07",
+   "fen": "r1bqk1nr/1ppp1ppp/p1nb4/3Np3/1P2P3/P7/1BPP1PPP/R2QKBNR b KQkq - 0 1",
+   "lances": [
+    "g8f6"
+   ],
+   "temas": [
+    "desenvolver"
+   ],
+   "rating": 610,
+   "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
+   "explicacao": "Nf6 desenvolve o cavalo para f6, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
+  },
+  {
+   "id": "c6-desenvolver-11",
+   "fen": "rnbqk1nr/pp1p1pbp/6p1/2p1p3/2P5/4PN2/PP1PBPPP/RNBQK2R w KQkq - 0 1",
+   "lances": [
+    "b1c3"
+   ],
+   "temas": [
+    "desenvolver"
+   ],
+   "rating": 610,
+   "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
+   "explicacao": "Nc3 desenvolve o cavalo para c3, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
+  },
+  {
+   "id": "c6-roque-03",
+   "fen": "rnbqk2r/pp3ppp/3bpn2/3p4/2PP4/1PN2N2/P4PPP/R1BQKB1R b KQkq - 0 1",
+   "lances": [
+    "e8g8"
+   ],
+   "temas": [
+    "roque"
+   ],
+   "rating": 620,
+   "dica": "O rei ainda está no meio. Existe um lance que põe ele em segurança e já ativa a torre.",
+   "explicacao": "O-O é o roque: o rei vai para um canto protegido pelos peões e a torre entra no jogo, tudo em um só lance.",
+   "enunciado": "Põe o rei em segurança."
+  },
+  {
+   "id": "c6-roque-04",
+   "fen": "rn1qk2r/pp2ppbp/2p2np1/P2p4/3P4/3QPN2/1PPN1PPP/R1B1K2R b KQkq - 0 1",
+   "lances": [
+    "e8g8"
+   ],
+   "temas": [
+    "roque"
+   ],
+   "rating": 620,
+   "dica": "O rei ainda está no meio. Existe um lance que põe ele em segurança e já ativa a torre.",
+   "explicacao": "O-O é o roque: o rei vai para um canto protegido pelos peões e a torre entra no jogo, tudo em um só lance.",
+   "enunciado": "Põe o rei em segurança."
+  },
+  {
+   "id": "c6-roque-06",
+   "fen": "rnbqk2r/1p1pbppn/p3p2p/8/Q3PB2/5N2/PPP1BPPP/RN1R2K1 b kq - 0 1",
+   "lances": [
+    "e8g8"
+   ],
+   "temas": [
+    "roque"
+   ],
+   "rating": 620,
+   "dica": "O rei ainda está no meio. Existe um lance que põe ele em segurança e já ativa a torre.",
+   "explicacao": "O-O é o roque: o rei vai para um canto protegido pelos peões e a torre entra no jogo, tudo em um só lance.",
+   "enunciado": "Põe o rei em segurança."
+  },
+  {
+   "id": "c6-roque-01",
+   "fen": "r2qk2r/pb1pbppp/1pn1pn2/2p5/4P3/N1PP1N2/PP2BPPP/1RBQ1RK1 b kq - 0 1",
+   "lances": [
+    "e8g8"
+   ],
+   "temas": [
+    "roque"
+   ],
+   "rating": 630,
+   "dica": "O rei ainda está no meio. Existe um lance que põe ele em segurança e já ativa a torre.",
+   "explicacao": "O-O é o roque: o rei vai para um canto protegido pelos peões e a torre entra no jogo, tudo em um só lance.",
+   "enunciado": "Põe o rei em segurança."
+  },
+  {
+   "id": "c6-roque-02",
+   "fen": "r1bqkb1r/pp1n1p1p/2pp1np1/4p3/2PP4/2NBPN2/PP1B1PPP/R2QK2R w KQkq - 0 1",
+   "lances": [
+    "e1g1"
+   ],
+   "temas": [
+    "roque"
+   ],
+   "rating": 630,
+   "dica": "O rei ainda está no meio. Existe um lance que põe ele em segurança e já ativa a torre.",
+   "explicacao": "O-O é o roque: o rei vai para um canto protegido pelos peões e a torre entra no jogo, tudo em um só lance.",
+   "enunciado": "Põe o rei em segurança."
+  },
+  {
+   "id": "c6-roque-05",
+   "fen": "r2qkb1r/p2n1ppp/bp2pn2/1Npp4/3P4/4P1PN/PPP1QPBP/R1B1K2R w KQkq - 0 1",
+   "lances": [
+    "e1g1"
+   ],
+   "temas": [
+    "roque"
+   ],
+   "rating": 630,
+   "dica": "O rei ainda está no meio. Existe um lance que põe ele em segurança e já ativa a torre.",
+   "explicacao": "O-O é o roque: o rei vai para um canto protegido pelos peões e a torre entra no jogo, tudo em um só lance.",
+   "enunciado": "Põe o rei em segurança."
+  },
+  {
+   "id": "c6-roque-07",
+   "fen": "r1bqkb1r/pppn1ppp/3p1n2/4p3/2BPP3/5N2/PPP2PPP/RNBQK2R w KQkq - 0 1",
+   "lances": [
+    "e1g1"
+   ],
+   "temas": [
+    "roque"
+   ],
+   "rating": 630,
+   "dica": "O rei ainda está no meio. Existe um lance que põe ele em segurança e já ativa a torre.",
+   "explicacao": "O-O é o roque: o rei vai para um canto protegido pelos peões e a torre entra no jogo, tudo em um só lance.",
+   "enunciado": "Põe o rei em segurança."
+  },
+  {
+   "id": "c6-roque-08",
+   "fen": "r1bqk1nr/p1pp1ppp/1pnb4/4p3/4P3/2N2N2/PPPPBPPP/R1BQK2R w KQkq - 0 1",
+   "lances": [
+    "e1g1"
+   ],
+   "temas": [
+    "roque"
+   ],
+   "rating": 630,
+   "dica": "O rei ainda está no meio. Existe um lance que põe ele em segurança e já ativa a torre.",
+   "explicacao": "O-O é o roque: o rei vai para um canto protegido pelos peões e a torre entra no jogo, tudo em um só lance.",
+   "enunciado": "Põe o rei em segurança."
+  },
+  {
+   "id": "c6-roque-09",
+   "fen": "rnbqk2r/1pp1bppp/p3pn2/3p4/3P4/2NBP3/PPP1NPPP/R1BQK2R w KQkq - 0 1",
+   "lances": [
+    "e1g1"
+   ],
+   "temas": [
+    "roque"
+   ],
+   "rating": 630,
+   "dica": "O rei ainda está no meio. Existe um lance que põe ele em segurança e já ativa a torre.",
+   "explicacao": "O-O é o roque: o rei vai para um canto protegido pelos peões e a torre entra no jogo, tudo em um só lance.",
+   "enunciado": "Põe o rei em segurança."
+  },
+  {
+   "id": "c6-roque-10",
+   "fen": "rnbqkb1r/1p3ppp/p2p1n2/2p1p3/2B1P3/2N5/PPPPNPPP/R1BQK2R w KQkq - 0 1",
+   "lances": [
+    "e1g1"
+   ],
+   "temas": [
+    "roque"
+   ],
+   "rating": 630,
+   "dica": "O rei ainda está no meio. Existe um lance que põe ele em segurança e já ativa a torre.",
+   "explicacao": "O-O é o roque: o rei vai para um canto protegido pelos peões e a torre entra no jogo, tudo em um só lance.",
+   "enunciado": "Põe o rei em segurança."
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+android
+*.local
+tools/tmp
+tools/cache
+coverage
+public/stockfish
