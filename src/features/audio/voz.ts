@@ -1,3 +1,5 @@
+import { Capacitor } from '@capacitor/core'
+import { TextToSpeech } from '@capacitor-community/text-to-speech'
 import { PERSONAGENS, aplicarNomes, type ProfessorId } from '../characters/characters'
 
 /** Voz com a Web Speech API (pt-BR). Tom e velocidade vêm de characters.ts. */
@@ -7,14 +9,17 @@ export const definirVozAtiva = (v: boolean) => {
   if (!v) parar()
 }
 
-export const vozDisponivel = () => typeof window !== 'undefined' && 'speechSynthesis' in window
+/** No app Android (Capacitor) o WebView não tem speechSynthesis: usamos o motor de voz nativo. */
+const nativo = () => Capacitor.isNativePlatform()
+export const vozDisponivel = () => nativo() || (typeof window !== 'undefined' && 'speechSynthesis' in window)
+const webDisponivel = () => typeof window !== 'undefined' && 'speechSynthesis' in window
 
 let vozes: SpeechSynthesisVoice[] = []
 function carregarVozes() {
-  if (!vozDisponivel()) return
+  if (!webDisponivel()) return
   vozes = window.speechSynthesis.getVoices()
 }
-if (vozDisponivel()) {
+if (webDisponivel()) {
   carregarVozes()
   window.speechSynthesis.addEventListener?.('voiceschanged', carregarVozes)
 }
@@ -33,7 +38,8 @@ function limpar(texto: string): string {
 }
 
 export function parar() {
-  if (vozDisponivel()) window.speechSynthesis.cancel()
+  if (nativo()) void TextToSpeech.stop().catch(() => undefined)
+  else if (webDisponivel()) window.speechSynthesis.cancel()
 }
 
 export function falar(texto: string, professor: ProfessorId) {
@@ -41,6 +47,11 @@ export function falar(texto: string, professor: ProfessorId) {
   const t = limpar(aplicarNomes(texto, professor))
   if (!t) return
   parar()
+  if (nativo()) {
+    const c = PERSONAGENS[professor]
+    void TextToSpeech.speak({ text: t, lang: 'pt-BR', rate: c.voz.rate, pitch: c.voz.pitch, volume: 1, category: 'ambient', queueStrategy: 0 }).catch(() => undefined)
+    return
+  }
   const u = new SpeechSynthesisUtterance(t)
   const p = PERSONAGENS[professor]
   u.lang = 'pt-BR'
