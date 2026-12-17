@@ -25,7 +25,7 @@ export const PERSONAGENS: Record<ProfessorId, Personagem> = {
     apelido: 'Fischer',
     descricao: 'Peixe enxadrista rabugento, mas de bom coração. Ensina ataque e tática.',
     temas: ['Ataque', 'Tática'],
-    voz: { pitch: 0.75, rate: 1.05 },
+    voz: { pitch: 1.1, rate: 1.05 },
     cor: '#2f7fd1',
   },
   torre: {
@@ -34,7 +34,7 @@ export const PERSONAGENS: Record<ProfessorId, Personagem> = {
     apelido: 'Torre',
     descricao: 'Torre de pedra com cara de sábio. Calmo, paciente. Ensina base e segurança.',
     temas: ['Base', 'Segurança'],
-    voz: { pitch: 0.5, rate: 0.85 },
+    voz: { pitch: 0.92, rate: 1.0 },
     cor: '#8a7a62',
   },
 }

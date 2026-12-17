@@ -10,14 +10,11 @@ import { CharactersPage } from '../features/characters/CharactersPage'
 import { VsEnginePage } from '../features/vsengine/VsEnginePage'
 import { useStore } from '../features/progress/store'
 import { useAgora } from '../features/progress/useAgora'
-import { coracoesAgora } from '../features/progress/store'
-import { msAteProximo, MAX_CORACOES } from '../features/progress/hearts'
 import { diaLocal, statusSequencia, sequenciaVisivel } from '../features/progress/streak'
 import { devidas } from '../features/progress/srs'
 import { infoNivel } from '../features/progress/xp'
 import { definirSomAtivo } from '../features/audio/sons'
 import { definirVozAtiva } from '../features/audio/voz'
-import { formatarTempo } from './ui/Coracoes'
 import { Link } from 'react-router-dom'
 
 function useTema() {
@@ -48,12 +45,9 @@ function useConfigAudio() {
 
 function Topo() {
   const s = useStore()
-  const agora = useAgora(1000)
-  const c = coracoesAgora(s, agora)
   const hoje = diaLocal(new Date())
   const dias = sequenciaVisivel(s.sequencia, hoje)
   const risco = statusSequencia(s.sequencia, hoje) === 'em-risco'
-  const prox = msAteProximo(s.coracoes, agora)
   const nivel = infoNivel(s.xp)
   return (
     <header className="topbar">
@@ -62,10 +56,6 @@ function Topo() {
       </Link>
       <span className={`stat${risco ? ' warn' : ''}`} role="img" aria-label={`Sequência de ${dias} dias${risco ? ', em risco' : ''}`}>
         🔥 {dias}
-      </span>
-      <span className="stat" role="img" aria-label={`${c.coracoes} de ${MAX_CORACOES} corações`}>
-        ❤️ {c.coracoes}
-        {c.coracoes < MAX_CORACOES && <small>{formatarTempo(prox)}</small>}
       </span>
     </header>
   )

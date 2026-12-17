@@ -122,8 +122,8 @@ export const useStore = create<Store>()(
       },
 
       errarNaAula() {
-        const s = get()
-        set({ coracoes: perderCoracao(s.coracoes, Date.now()) })
+        // Sistema de vidas desligado (uso pessoal): errar não tira coração.
+        void perderCoracao
       },
 
       concluirTeste(ate) {

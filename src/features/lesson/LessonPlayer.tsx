@@ -6,10 +6,7 @@ import { PERSONAGENS, type ProfessorId } from '../characters/characters'
 import { Fala } from '../characters/Fala'
 import { Board } from '../board/Board'
 import { Modal } from '../../app/ui/Modal'
-import { Coracoes, formatarTempo } from '../../app/ui/Coracoes'
-import { coracoesAgora, useStore } from '../progress/store'
-import { msAteProximo } from '../progress/hearts'
-import { useAgora } from '../progress/useAgora'
+import { useStore } from '../progress/store'
 import { aulaLiberada } from '../trail/trilha'
 import { sons } from '../audio/sons'
 import { parar } from '../audio/voz'
@@ -24,11 +21,10 @@ export function LessonPlayer() {
   const ref = getAula(id)
   const nav = useNavigate()
   const dados = useStore()
-  const agora = useAgora(1000)
 
   if (!ref) return <NaoEncontrada />
   if (!aulaLiberada(dados, id)) return <Bloqueada />
-  return <Aula key={id} idAula={id} nav={nav} agora={agora} />
+  return <Aula key={id} idAula={id} nav={nav} />
 }
 
 function NaoEncontrada() {
@@ -49,7 +45,7 @@ function Bloqueada() {
   )
 }
 
-function Aula({ idAula, nav, agora }: { idAula: string; nav: ReturnType<typeof useNavigate>; agora: number }) {
+function Aula({ idAula, nav }: { idAula: string; nav: ReturnType<typeof useNavigate> }) {
   const ref = getAula(idAula)!
   const { cap, aula, indice, anterior } = ref
   const prof = cap.professor
@@ -58,8 +54,6 @@ function Aula({ idAula, nav, agora }: { idAula: string; nav: ReturnType<typeof u
   const sequencia = useStore((s) => s.sequencia)
   const voz = useStore((s) => s.config.voz)
   const definirConfig = useStore((s) => s.definirConfig)
-  const estado = useStore()
-  const coracoes = coracoesAgora(estado, agora)
 
   const passos: Interno[] = useMemo(() => {
     const lista: Interno[] = []
@@ -89,7 +83,7 @@ function Aula({ idAula, nav, agora }: { idAula: string; nav: ReturnType<typeof u
   const [fim, setFim] = useState<{ xp: number; primeira: boolean } | null>(null)
   const [sair, setSair] = useState(false)
 
-  const semCoracoes = coracoes.coracoes <= 0 && !fim
+  const semCoracoes = false
   const errou = () => {
     setErros((e) => e + 1)
     errarNaAula()
@@ -120,7 +114,6 @@ function Aula({ idAula, nav, agora }: { idAula: string; nav: ReturnType<typeof u
             <div className="card"><div className="big">+{fim.xp}</div><div className="muted">XP{fim.primeira ? '' : ' (repetição)'}</div></div>
             <div className="card"><div className="big">{erros}</div><div className="muted">{erros === 1 ? 'erro' : 'erros'}</div></div>
             <div className="card"><div className="big">🔥 {dias}</div><div className="muted">{dias === 1 ? 'dia seguido' : 'dias seguidos'}</div></div>
-            <div className="card"><div className="big">{coracoes.coracoes}</div><div className="muted">corações</div></div>
           </div>
           <p>{erros === 0 ? 'Aula perfeita! Nenhum erro.' : 'Boa! Os erros viram revisão automática para tu fixar depois.'}</p>
         </main>
@@ -146,7 +139,6 @@ function Aula({ idAula, nav, agora }: { idAula: string; nav: ReturnType<typeof u
         <button className="iconbtn" aria-pressed={voz} aria-label={voz ? 'Desligar a voz dos professores' : 'Ligar a voz dos professores'} onClick={() => definirConfig({ voz: !voz })}>
           {voz ? '🔊' : '🔇'}
         </button>
-        <Coracoes n={coracoes.coracoes} tamanho="0.95rem" />
       </header>
 
       {atual.tipo === 'bastao' && (
@@ -225,14 +217,6 @@ function Aula({ idAula, nav, agora }: { idAula: string; nav: ReturnType<typeof u
         </Modal>
       )}
 
-      {semCoracoes && (
-        <Modal titulo="Acabaram os corações 💔">
-          <p>Sem corações não dá para continuar a aula. Tu ganha 1 coração a cada 30 minutos — ou a cada 5 acertos em revisão e treino livre.</p>
-          <p className="muted">Próximo coração em {formatarTempo(msAteProximo(useStore.getState().coracoes, agora))}.</p>
-          <Link className="btn block" to="/revisar" onClick={() => parar()}>Praticar para ganhar corações</Link>
-          <button className="btn ghost block" onClick={sairDaAula}>Voltar à trilha</button>
-        </Modal>
-      )}
     </div>
   )
 }
@@ -252,7 +236,7 @@ function ProblemasDaAula(props: {
   if (intro) {
     return (
       <div className="stage">
-        <Fala professor={props.professor} texto={'Hora de praticar! Resolve os problemas sozinho. Errar faz parte — só custa um coração.'} expressao="feliz" />
+        <Fala professor={props.professor} texto={'Hora de praticar! Resolve os problemas sozinho. Errar faz parte.'} expressao="feliz" />
         <div style={{ flex: 1 }} />
         <div className="footer" style={{ position: 'static', background: 'none' }}>
           <button className="btn block" onClick={() => setIntro(false)}>Bora!</button>

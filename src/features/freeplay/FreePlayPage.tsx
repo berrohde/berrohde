@@ -32,7 +32,7 @@ function Lista() {
   return (
     <main className="page stack">
       <h1>Treino livre</h1>
-      <p className="muted">Escolhe um tema e treina sem gastar coração. Acertos aqui até recuperam corações!</p>
+      <p className="muted">Escolhe um tema e treina à vontade.</p>
       <Link className="list-btn" to="/treino/tudo">
         <span style={{ fontSize: '1.6rem' }}>🎲</span>
         <span><span className="t">Mistura de tudo</span><br /><span className="muted">10 problemas de vários temas</span></span>
