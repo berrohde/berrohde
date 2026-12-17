@@ -37,16 +37,70 @@ function limpar(texto: string): string {
     .trim()
 }
 
+/** Hash estável (FNV-1a) do que é falado; o gerador de áudio usa a mesma conta. */
+export function chaveFala(professor: string, texto: string): string {
+  let h = 0x811c9dc5
+  const t = professor + '|' + texto
+  for (let i = 0; i < t.length; i++) {
+    h ^= t.charCodeAt(i)
+    h = Math.imul(h, 0x01000193)
+  }
+  return (h >>> 0).toString(16).padStart(8, '0')
+}
+
+/** Áudios neurais pré-gerados (public/audio). Se não houver o áudio, usa a voz do aparelho. */
+let indice: Set<string> | null = null
+let indicePromessa: Promise<void> | null = null
+function carregarIndice(): Promise<void> {
+  indicePromessa ??= fetch(import.meta.env.BASE_URL + 'audio/index.json')
+    .then((r) => (r.ok ? r.json() : []))
+    .then((l: string[]) => {
+      indice = new Set(l)
+    })
+    .catch(() => {
+      indice = new Set()
+    })
+  return indicePromessa
+}
+void carregarIndice()
+let tocando: HTMLAudioElement | null = null
+let pedido = 0
+
 export function parar() {
+  pedido++
+  if (tocando) {
+    tocando.pause()
+    tocando = null
+  }
   if (nativo()) void TextToSpeech.stop().catch(() => undefined)
   else if (webDisponivel()) window.speechSynthesis.cancel()
 }
 
 export function falar(texto: string, professor: ProfessorId) {
-  if (!ativa || !vozDisponivel()) return
   const t = limpar(aplicarNomes(texto, professor))
   if (!t) return
+  const w = window as unknown as { __falas?: { p: string; t: string }[] }
+  w.__falas?.push({ p: professor, t }) // usado só pelo gerador de áudio (tools/audio)
+  if (!ativa || !vozDisponivel()) return
   parar()
+  const meu = pedido
+  const chave = chaveFala(professor, t)
+  void carregarIndice().then(() => {
+    if (meu !== pedido || !ativa) return
+    if (indice?.has(chave)) {
+      const a = new Audio(`${import.meta.env.BASE_URL}audio/${professor}/${chave}.ogg`)
+      tocando = a
+      a.onerror = () => {
+        if (meu === pedido) falarDoAparelho(t, professor)
+      }
+      void a.play().catch(() => {
+        if (meu === pedido) falarDoAparelho(t, professor)
+      })
+    } else falarDoAparelho(t, professor)
+  })
+}
+
+function falarDoAparelho(t: string, professor: ProfessorId) {
   if (nativo()) {
     const c = PERSONAGENS[professor]
     void TextToSpeech.speak({ text: t, lang: 'pt-BR', rate: c.voz.rate, pitch: c.voz.pitch, volume: 1, category: 'ambient', queueStrategy: 0 }).catch(() => undefined)
