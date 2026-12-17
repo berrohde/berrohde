@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { Chess } from 'chess.js'
 import { Board } from '../board/Board'
 import { Fala } from '../characters/Fala'
+import { FALA } from '../audio/falas'
 import { motor, notaCp } from '../engine/stockfish'
 import { classificarErro } from './classify'
 import { getCapitulo } from '../content/loader'
@@ -232,7 +233,7 @@ export function VsEnginePage() {
     return (
       <main className="page stack">
         <h1>Jogar contra o Stockfish</h1>
-        <Fala professor="fischer" texto="Quer encarar o motor? Escolhe um nível bem baixo, que eu não aguento ver passar vergonha. Depois eu analiso os teus piores lances!" expressao="neutro" />
+        <Fala professor="fischer" texto={FALA.vsEngine} expressao="neutro" />
         <div className="card stack">
           <h2>Nível</h2>
           <div className="stack" role="radiogroup" aria-label="Nível do Stockfish">

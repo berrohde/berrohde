@@ -226,7 +226,7 @@
    ],
    "rating": 510,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "A torre em d4 estava pendurada: ninguém a protegia. Qxd4 é captura de graça, sem risco nenhum!"
+   "explicacao": "A torre em d4 estava sem proteção: nenhuma peça do adversário podia recapturar. Qxd4 ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-04",
@@ -239,7 +239,7 @@
    ],
    "rating": 520,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "A torre em f6 estava pendurada: ninguém a protegia. Qxf6 é captura de graça, sem risco nenhum!"
+   "explicacao": "A torre em f6 estava sem proteção: nenhuma peça do adversário podia recapturar. Qxf6 ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-07",
@@ -252,7 +252,7 @@
    ],
    "rating": 520,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "O bispo em b2 estava pendurado: ninguém a protegia. Qxb2+ é captura de graça, sem risco nenhum!"
+   "explicacao": "O bispo em b2 estava sem proteção: nenhuma peça do adversário podia recapturar. Qxb2+ ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-12",
@@ -265,7 +265,7 @@
    ],
    "rating": 520,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "A torre em d7 estava pendurada: ninguém a protegia. Rxd7 é captura de graça, sem risco nenhum!"
+   "explicacao": "A torre em d7 estava sem proteção: nenhuma peça do adversário podia recapturar. Rxd7 ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-14",
@@ -278,7 +278,7 @@
    ],
    "rating": 520,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "O bispo em f2 estava pendurado: ninguém a protegia. Qxf2 é captura de graça, sem risco nenhum!"
+   "explicacao": "O bispo em f2 estava sem proteção: nenhuma peça do adversário podia recapturar. Qxf2 ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-09",
@@ -291,7 +291,7 @@
    ],
    "rating": 530,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "A dama em g2 estava pendurada: ninguém a protegia. Qxg2 é captura de graça, sem risco nenhum!"
+   "explicacao": "A dama em g2 estava sem proteção: nenhuma peça do adversário podia recapturar. Qxg2 ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-10",
@@ -304,7 +304,7 @@
    ],
    "rating": 530,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "A dama em b2 estava pendurada: ninguém a protegia. Qxb2 é captura de graça, sem risco nenhum!"
+   "explicacao": "A dama em b2 estava sem proteção: nenhuma peça do adversário podia recapturar. Qxb2 ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-06",
@@ -317,7 +317,7 @@
    ],
    "rating": 540,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "A dama em c7 estava pendurada: ninguém a protegia. Nxc7 é captura de graça, sem risco nenhum!"
+   "explicacao": "A dama em c7 estava sem proteção: nenhuma peça do adversário podia recapturar. Nxc7 ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-01",
@@ -330,7 +330,7 @@
    ],
    "rating": 560,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "O cavalo em e7 estava pendurado: ninguém a protegia. Qxe7+ é captura de graça, sem risco nenhum!"
+   "explicacao": "O cavalo em e7 estava sem proteção: nenhuma peça do adversário podia recapturar. Qxe7+ ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-05",
@@ -343,7 +343,7 @@
    ],
    "rating": 560,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "A torre em c1 estava pendurada: ninguém a protegia. Bxc1 é captura de graça, sem risco nenhum!"
+   "explicacao": "A torre em c1 estava sem proteção: nenhuma peça do adversário podia recapturar. Bxc1 ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-02",
@@ -359,7 +359,7 @@
    ],
    "rating": 570,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "O bispo em c4 estava pendurado: ninguém a protegia. Nxc4 é captura de graça, sem risco nenhum!"
+   "explicacao": "O bispo em c4 estava sem proteção: nenhuma peça do adversário podia recapturar. Nxc4 ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-08",
@@ -372,7 +372,7 @@
    ],
    "rating": 580,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "O cavalo em e3 estava pendurado: ninguém a protegia. fxe3 é captura de graça, sem risco nenhum!"
+   "explicacao": "O cavalo em e3 estava sem proteção: nenhuma peça do adversário podia recapturar. fxe3 ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-13",
@@ -386,7 +386,7 @@
    ],
    "rating": 590,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "O cavalo em e4 estava pendurado: ninguém a protegia. Qxe4+ é captura de graça, sem risco nenhum!"
+   "explicacao": "O cavalo em e4 estava sem proteção: nenhuma peça do adversário podia recapturar. Qxe4+ ganha a peça de graça!"
   },
   {
    "id": "c1-pendurada-03",
@@ -400,7 +400,7 @@
    ],
    "rating": 600,
    "dica": "Tem uma peça do adversário sem nenhuma defesa. Qual?",
-   "explicacao": "O cavalo em e5 estava pendurado: ninguém a protegia. Nxe5 é captura de graça, sem risco nenhum!"
+   "explicacao": "O cavalo em e5 estava sem proteção: nenhuma peça do adversário podia recapturar. Nxe5 ganha a peça de graça!"
   },
   {
    "id": "c1-proteger-12",
@@ -417,7 +417,7 @@
    ],
    "rating": 580,
    "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
-   "explicacao": "Tua torre em d8 estava em perigo. Rde8 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+   "explicacao": "A torre em d8 estava em perigo: o adversário podia capturá-la. Rde8 tira a peça do ataque, sem criar outro problema."
   },
   {
    "id": "c1-proteger-02",
@@ -433,7 +433,7 @@
    ],
    "rating": 600,
    "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
-   "explicacao": "Teu bispo em b5 estava em perigo. Nxd6 resolve: tu captura quem ameaçava, sem criar outro problema."
+   "explicacao": "O bispo em b5 estava em perigo: o adversário podia capturá-la. Nxd6 protege a peça, sem criar outro problema."
   },
   {
    "id": "c1-proteger-09",
@@ -449,7 +449,7 @@
    ],
    "rating": 600,
    "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
-   "explicacao": "Teu cavalo em f5 estava em perigo. N5h4 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+   "explicacao": "O cavalo em f5 estava em perigo: o adversário podia capturá-la. N5h4 tira a peça do ataque, sem criar outro problema."
   },
   {
    "id": "c1-proteger-07",
@@ -462,7 +462,7 @@
    ],
    "rating": 610,
    "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
-   "explicacao": "Tua dama em g1 estava em perigo. Qg2 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+   "explicacao": "A dama em g1 estava em perigo: o adversário podia capturá-la. Qg2 tira a peça do ataque, sem criar outro problema."
   },
   {
    "id": "c1-proteger-11",
@@ -479,7 +479,7 @@
    ],
    "rating": 610,
    "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
-   "explicacao": "Teu bispo em g6 estava em perigo. Be4 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+   "explicacao": "O bispo em g6 estava em perigo: o adversário podia capturá-la. Be4 tira a peça do ataque, sem criar outro problema."
   },
   {
    "id": "c1-proteger-03",
@@ -495,7 +495,7 @@
    ],
    "rating": 620,
    "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
-   "explicacao": "Tua dama em c1 estava em perigo. Qc2 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+   "explicacao": "A dama em c1 estava em perigo: o adversário podia capturá-la. Qc2 tira a peça do ataque, sem criar outro problema."
   },
   {
    "id": "c1-proteger-01",
@@ -511,7 +511,7 @@
    ],
    "rating": 640,
    "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
-   "explicacao": "Teu bispo em d3 estava em perigo. bxc4 resolve: tu captura quem ameaçava, sem criar outro problema."
+   "explicacao": "O bispo em d3 estava em perigo: o adversário podia capturá-la. bxc4 captura quem a ameaçava, sem criar outro problema."
   },
   {
    "id": "c1-proteger-06",
@@ -524,7 +524,7 @@
    ],
    "rating": 640,
    "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
-   "explicacao": "Tua torre em c2 estava em perigo. Nxd4 resolve: tu captura quem ameaçava, sem criar outro problema."
+   "explicacao": "A torre em c2 estava em perigo: o adversário podia capturá-la. Nxd4 captura quem a ameaçava, sem criar outro problema."
   },
   {
    "id": "c1-proteger-04",
@@ -540,7 +540,7 @@
    ],
    "rating": 660,
    "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
-   "explicacao": "Teu bispo em f4 estava em perigo. Be3 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+   "explicacao": "O bispo em f4 estava em perigo: o adversário podia capturá-la. Be3 tira a peça do ataque, sem criar outro problema."
   },
   {
    "id": "c1-proteger-05",
@@ -558,7 +558,7 @@
    ],
    "rating": 660,
    "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
-   "explicacao": "Teu bispo em e5 estava em perigo. Bg3 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+   "explicacao": "O bispo em e5 estava em perigo: o adversário podia capturá-la. Bg3 tira a peça do ataque, sem criar outro problema."
   },
   {
    "id": "c1-proteger-10",
@@ -576,7 +576,7 @@
    ],
    "rating": 660,
    "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
-   "explicacao": "Teu cavalo em f3 estava em perigo. Nd4 resolve: tu a protege ou a tira do ataque, sem criar outro problema."
+   "explicacao": "O cavalo em f3 estava em perigo: o adversário podia capturá-la. Nd4 tira a peça do ataque, sem criar outro problema."
   },
   {
    "id": "c1-proteger-08",
@@ -590,7 +590,7 @@
    ],
    "rating": 690,
    "dica": "Alguma peça tua está atacada sem proteção. Salva ela antes de qualquer outra coisa.",
-   "explicacao": "Teu cavalo em d7 estava em perigo. fxe6 resolve: tu captura quem ameaçava, sem criar outro problema."
+   "explicacao": "O cavalo em d7 estava em perigo: o adversário podia capturá-la. fxe6 captura quem a ameaçava, sem criar outro problema."
   },
   {
    "id": "c1-troca-boa-02",
@@ -606,7 +606,7 @@
    ],
    "rating": 640,
    "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
-   "explicacao": "A torre (vale 5) captura a dama (vale 9). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+   "explicacao": "A torre (vale 5) captura a dama (vale 9). Mesmo que o adversário recapture, tu sai ganhando material nessa troca."
   },
   {
    "id": "c1-troca-boa-11",
@@ -619,7 +619,7 @@
    ],
    "rating": 700,
    "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
-   "explicacao": "O peão (vale 1) captura a dama (vale 9). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+   "explicacao": "O peão (vale 1) captura a dama (vale 9). Mesmo que o adversário recapture, tu sai ganhando material nessa troca."
   },
   {
    "id": "c1-troca-boa-07",
@@ -635,7 +635,7 @@
    ],
    "rating": 710,
    "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
-   "explicacao": "O peão (vale 1) captura o cavalo (vale 3). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+   "explicacao": "O peão (vale 1) captura o cavalo (vale 3). Mesmo que o adversário recapture, tu sai ganhando material nessa troca."
   },
   {
    "id": "c1-troca-boa-09",
@@ -648,7 +648,7 @@
    ],
    "rating": 710,
    "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
-   "explicacao": "O peão (vale 1) captura o bispo (vale 3). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+   "explicacao": "O peão (vale 1) captura o bispo (vale 3). Mesmo que o adversário recapture, tu sai ganhando material nessa troca."
   },
   {
    "id": "c1-troca-boa-05",
@@ -661,7 +661,7 @@
    ],
    "rating": 720,
    "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
-   "explicacao": "O cavalo (vale 3) captura a dama (vale 9). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+   "explicacao": "O cavalo (vale 3) captura a dama (vale 9). Mesmo que o adversário recapture, tu sai ganhando material nessa troca."
   },
   {
    "id": "c1-troca-boa-06",
@@ -677,7 +677,7 @@
    ],
    "rating": 720,
    "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
-   "explicacao": "O peão (vale 1) captura o bispo (vale 3). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+   "explicacao": "O peão (vale 1) captura o bispo (vale 3). Mesmo que o adversário recapture, tu sai ganhando material nessa troca."
   },
   {
    "id": "c1-troca-boa-08",
@@ -690,7 +690,7 @@
    ],
    "rating": 720,
    "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
-   "explicacao": "O bispo (vale 3) captura a dama (vale 9). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+   "explicacao": "O bispo (vale 3) captura a dama (vale 9). Mesmo que o adversário recapture, tu sai ganhando material nessa troca."
   },
   {
    "id": "c1-troca-boa-01",
@@ -703,7 +703,7 @@
    ],
    "rating": 730,
    "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
-   "explicacao": "O peão (vale 1) captura o cavalo (vale 3). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+   "explicacao": "O peão (vale 1) captura o cavalo (vale 3). Mesmo que o adversário recapture, tu sai ganhando material nessa troca."
   },
   {
    "id": "c1-troca-boa-03",
@@ -716,7 +716,7 @@
    ],
    "rating": 730,
    "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
-   "explicacao": "O peão (vale 1) captura o bispo (vale 3). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+   "explicacao": "O peão (vale 1) captura o bispo (vale 3). Mesmo que o adversário recapture, tu sai ganhando material nessa troca."
   },
   {
    "id": "c1-troca-boa-04",
@@ -729,7 +729,7 @@
    ],
    "rating": 730,
    "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
-   "explicacao": "O peão (vale 1) captura a dama (vale 9). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+   "explicacao": "O peão (vale 1) captura a dama (vale 9). Mesmo que o adversário recapture, tu sai ganhando material nessa troca."
   },
   {
    "id": "c1-troca-boa-10",
@@ -743,7 +743,7 @@
    ],
    "rating": 750,
    "dica": "Compara o valor das peças: dá para capturar algo mais valioso com uma peça mais barata?",
-   "explicacao": "O peão (vale 1) captura o bispo (vale 3). Mesmo se recapturarem, tu sai ganhando material nessa troca."
+   "explicacao": "O peão (vale 1) captura o bispo (vale 3). Mesmo que o adversário recapture, tu sai ganhando material nessa troca."
   }
  ]
 }

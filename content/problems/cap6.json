@@ -298,7 +298,7 @@
    ],
    "rating": 710,
    "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
-   "explicacao": "Nec3 ataca a dama do adversário e ainda desenvolve o cavalo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "explicacao": "Nec3 ataca a dama do adversário. Ele perde tempo para salvá-la, e tu segue jogando bem.",
    "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
   },
   {
@@ -315,7 +315,7 @@
    ],
    "rating": 720,
    "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
-   "explicacao": "Nc6 ataca a dama do adversário e ainda desenvolve o cavalo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "explicacao": "Nc6 ataca a dama do adversário e ainda desenvolve o cavalo. Ele perde tempo para salvá-la, e tu segue jogando bem.",
    "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
   },
   {
@@ -329,7 +329,7 @@
    ],
    "rating": 730,
    "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
-   "explicacao": "Nb3 ataca a dama do adversário e ainda desenvolve o cavalo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "explicacao": "Nb3 ataca a dama do adversário. Ele perde tempo para salvá-la, e tu segue jogando bem.",
    "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
   },
   {
@@ -343,7 +343,7 @@
    ],
    "rating": 740,
    "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
-   "explicacao": "Nc6 ataca a dama do adversário e ainda desenvolve o cavalo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "explicacao": "Nc6 ataca a dama do adversário e ainda desenvolve o cavalo. Ele perde tempo para salvá-la, e tu segue jogando bem.",
    "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
   },
   {
@@ -357,7 +357,7 @@
    ],
    "rating": 750,
    "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
-   "explicacao": "Ba3 ataca a dama do adversário e ainda desenvolve o bispo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "explicacao": "Ba3 ataca a dama do adversário. Ele perde tempo para salvá-la, e tu segue jogando bem.",
    "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
   },
   {
@@ -371,7 +371,7 @@
    ],
    "rating": 750,
    "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
-   "explicacao": "Nf3 ataca a dama do adversário e ainda desenvolve o cavalo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "explicacao": "Nf3 ataca a dama do adversário e ainda desenvolve o cavalo. Ele perde tempo para salvá-la, e tu segue jogando bem.",
    "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
   },
   {
@@ -385,7 +385,7 @@
    ],
    "rating": 750,
    "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
-   "explicacao": "Bf5 ataca a dama do adversário e ainda desenvolve o bispo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "explicacao": "Bf5 ataca a dama do adversário e ainda desenvolve o bispo. Ele perde tempo para salvá-la, e tu segue jogando bem.",
    "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
   },
   {
@@ -399,7 +399,7 @@
    ],
    "rating": 750,
    "dica": "A dama adversária saiu cedo demais. Que peça pequena consegue atacá-la enquanto tu desenvolve?",
-   "explicacao": "Bg4 ataca a dama do adversário e ainda desenvolve o bispo. Ele vai perder tempo fugindo, e tu continua desenvolvendo.",
+   "explicacao": "Bg4 ataca a dama do adversário e ainda desenvolve o bispo. Ele perde tempo para salvá-la, e tu segue jogando bem.",
    "enunciado": "Ataca a dama adversária e desenvolve ao mesmo tempo."
   },
   {
@@ -418,7 +418,7 @@
    ],
    "rating": 580,
    "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
-   "explicacao": "Nd7 desenvolve o cavalo para d7, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "explicacao": "Nd7 desenvolve o cavalo: tira da fileira de trás e coloca em d7, onde participa do jogo. Quem desenvolve primeiro ataca primeiro!",
    "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
   },
   {
@@ -435,7 +435,7 @@
    ],
    "rating": 590,
    "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
-   "explicacao": "Bd7 desenvolve o bispo para d7, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "explicacao": "Bd7 desenvolve o bispo: tira da fileira de trás e coloca em d7, onde participa do jogo. Quem desenvolve primeiro ataca primeiro!",
    "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
   },
   {
@@ -454,7 +454,7 @@
    ],
    "rating": 590,
    "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
-   "explicacao": "Nc3 desenvolve o cavalo para c3, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "explicacao": "Nc3 desenvolve o cavalo: tira da fileira de trás e coloca em c3, onde participa do jogo. Quem desenvolve primeiro ataca primeiro!",
    "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
   },
   {
@@ -472,7 +472,7 @@
    ],
    "rating": 590,
    "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
-   "explicacao": "Bd7 desenvolve o bispo para d7, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "explicacao": "Bd7 desenvolve o bispo: tira da fileira de trás e coloca em d7, onde participa do jogo. Quem desenvolve primeiro ataca primeiro!",
    "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
   },
   {
@@ -489,7 +489,7 @@
    ],
    "rating": 590,
    "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
-   "explicacao": "Bd7 desenvolve o bispo para d7, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "explicacao": "Bd7 desenvolve o bispo: tira da fileira de trás e coloca em d7, onde participa do jogo. Quem desenvolve primeiro ataca primeiro!",
    "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
   },
   {
@@ -508,7 +508,7 @@
    ],
    "rating": 590,
    "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
-   "explicacao": "Nc3 desenvolve o cavalo para c3, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "explicacao": "Nc3 desenvolve o cavalo: tira da fileira de trás e coloca em c3, onde participa do jogo. Quem desenvolve primeiro ataca primeiro!",
    "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
   },
   {
@@ -528,7 +528,7 @@
    ],
    "rating": 590,
    "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
-   "explicacao": "Nbd7 desenvolve o cavalo para d7, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "explicacao": "Nbd7 desenvolve o cavalo: tira da fileira de trás e coloca em d7, onde participa do jogo. Quem desenvolve primeiro ataca primeiro!",
    "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
   },
   {
@@ -545,7 +545,7 @@
    ],
    "rating": 590,
    "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
-   "explicacao": "Nc3 desenvolve o cavalo para c3, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "explicacao": "Nc3 desenvolve o cavalo: tira da fileira de trás e coloca em c3, onde participa do jogo. Quem desenvolve primeiro ataca primeiro!",
    "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
   },
   {
@@ -559,7 +559,7 @@
    ],
    "rating": 610,
    "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
-   "explicacao": "Nf6 desenvolve o cavalo para f6, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "explicacao": "Nf6 desenvolve o cavalo: tira da fileira de trás e coloca em f6, onde participa do jogo. Quem desenvolve primeiro ataca primeiro!",
    "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
   },
   {
@@ -573,7 +573,7 @@
    ],
    "rating": 610,
    "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
-   "explicacao": "Nc6 desenvolve o cavalo para c6, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "explicacao": "Nc6 desenvolve o cavalo: tira da fileira de trás e coloca em c6, onde participa do jogo. Quem desenvolve primeiro ataca primeiro!",
    "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
   },
   {
@@ -587,7 +587,7 @@
    ],
    "rating": 610,
    "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
-   "explicacao": "Nf6 desenvolve o cavalo para f6, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "explicacao": "Nf6 desenvolve o cavalo: tira da fileira de trás e coloca em f6, onde participa do jogo. Quem desenvolve primeiro ataca primeiro!",
    "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
   },
   {
@@ -601,7 +601,7 @@
    ],
    "rating": 610,
    "dica": "Tira uma peça menor (cavalo ou bispo) da fileira de trás e põe ela para jogar.",
-   "explicacao": "Nc3 desenvolve o cavalo para c3, onde ele olha para o centro. Quem desenvolve primeiro ataca primeiro!",
+   "explicacao": "Nc3 desenvolve o cavalo: tira da fileira de trás e coloca em c3, onde participa do jogo. Quem desenvolve primeiro ataca primeiro!",
    "enunciado": "Desenvolve uma peça: tira um cavalo ou um bispo da fileira de trás."
   },
   {

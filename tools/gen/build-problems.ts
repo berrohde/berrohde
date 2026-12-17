@@ -3,6 +3,7 @@
 import { Chess } from 'chess.js'
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import type { Problema } from './types.ts'
+import { revisarProblema } from './revisar.ts'
 
 type P = Problema & { enunciado?: string }
 
@@ -24,6 +25,18 @@ for (const [id, p] of porId) if (p.temas.includes('garfo-peao') && p.lances[0]!.
 
 // Reprovados na reconferência mais funda com o Stockfish (npm run validate:engine): ficam de fora.
 for (const id of ['c4-cravada-relativa-05']) porId.delete(id)
+
+// Texto escrito a partir dos fatos da posição; quem não mostra o que o tema promete fica de fora.
+for (const [id, p] of porId) {
+  const r = revisarProblema(p)
+  if (r.erro) {
+    console.log(`  fora: ${id} (${r.erro})`)
+    porId.delete(id)
+    continue
+  }
+  if (r.explicacao) p.explicacao = r.explicacao
+  if (r.dica) p.dica = r.dica
+}
 
 const capDe = (p: P) => Number(/^c(\d)-/.exec(p.id)?.[1])
 

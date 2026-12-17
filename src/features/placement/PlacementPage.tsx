@@ -6,6 +6,7 @@ import { useStore } from '../progress/store'
 import { ProblemSession } from '../problems/ProblemSession'
 import { TeacherAvatar } from '../characters/TeacherAvatar'
 import { Fala } from '../characters/Fala'
+import { falaTeste } from '../audio/falas'
 
 const POR_CAPITULO = 2
 const CAPITULOS_TESTADOS = 5
@@ -63,7 +64,7 @@ export function PlacementPage() {
     return (
       <main className="page stack">
         <h1>Teste de nível</h1>
-        <Fala professor="torre" texto={`São ${lista.length} problemas rápidos, dois de cada capítulo. Sem pressa. Onde tu errar, a gente começa a ensinar.`} expressao="neutro" />
+        <Fala professor="torre" texto={falaTeste(lista.length)} expressao="neutro" />
         <div className="card row"><div style={{ width: 70 }}><TeacherAvatar professor="fischer" expressao="pensativo" /></div><p>Não vale dica… ou vale, mas aí não conta como acerto!</p></div>
         <button className="btn block" onClick={() => setComecou(true)}>Começar o teste</button>
         <Link className="btn ghost block" to="/">Prefiro começar do zero</Link>

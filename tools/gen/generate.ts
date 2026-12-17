@@ -5,6 +5,7 @@ import { readFileSync, writeFileSync, mkdirSync } from 'node:fs'
 import { NodeEngine, type PvInfo } from '../engine.ts'
 import { analyzeMove, legalUci, piecesOf, type Features } from './features.ts'
 import { textoPara } from './text.ts'
+import { revisarProblema } from './revisar.ts'
 import { mulberry32 } from './rng.ts'
 import type { Problema } from './types.ts'
 
@@ -44,7 +45,9 @@ const chArg = (process.argv.find((a) => a.startsWith('--ch=')) ?? '--ch=1,2,3,4,
 const bump = Object.fromEntries(((process.argv.find((a) => a.startsWith('--bump=')) ?? '--bump=').slice(7).split(',').filter(Boolean)).map((x) => [x.split(':')[0]!, Number(x.split(':')[1])]))
 const isBump = Object.keys(bump).length > 0
 const Q = ALL_Q.filter((q) => chArg.includes(q.chapter) && (!isBump || q.tema in bump)).map((q) => (q.tema in bump ? { ...q, alvo: bump[q.tema]! } : q))
-const seed = 20260101
+const seed = Number((process.argv.find((a) => a.startsWith('--seed=')) ?? '--seed=20260101').slice(7))
+// --idbase=N: os ids novos começam em N+1 (para somar aos problemas que já existem sem sobrescrever)
+const idBase = Number((process.argv.find((a) => a.startsWith('--idbase=')) ?? '--idbase=0').slice(9))
 const rnd = mulberry32(seed)
 const pool: Entry[] = JSON.parse(readFileSync('tools/cache/pool.json', 'utf8'))
 for (let i = pool.length - 1; i > 0; i--) {
@@ -143,12 +146,18 @@ async function main() {
   await engine.init({ Hash: 64 })
   const out = new Map<string, Problema[]>() // tema -> problemas
   const seen = new Set<string>()
+  const salvar = () => {
+    const porTema: Record<string, Problema[]> = {}
+    for (const [t, ps] of out) porTema[t] = ps
+    writeFileSync(`tools/cache/tatico-${chArg.join('')}${isBump ? '-bump' : ''}${idBase ? `-${idBase}` : ''}.json`, JSON.stringify(porTema, null, 1))
+  }
   const pending = new Set(Q.map((q) => q.tema))
   const count = (tema: string) => out.get(tema)?.length ?? 0
   let scanned = 0
   for (const entry of pool) {
     if (!pending.size) break
     scanned++
+    if (scanned % 500 === 0) salvar()
     if (scanned % 1500 === 0) console.log(`varridas ${scanned}; faltam:`, [...pending].map((t) => `${t}:${Q.find((q) => q.tema === t)!.alvo - count(t)}`).join(' '))
     const chess = new Chess(entry.fen)
     if (chess.isGameOver()) continue
@@ -203,7 +212,7 @@ async function main() {
         const next = pv[accepted.length]
         if (next && next.cp > best.cp - 150) continue
         const tx = textoPara('isca', bf, 1, { isca: { uci: bad.uci, san: bad.san, piece: bad.piece } })
-        push(q, entry.fen, accepted, tx, bf, out, seen)
+        if (!push(q, entry.fen, accepted, tx, bf, out, seen)) continue
         if (count(q.tema) >= q.alvo) pending.delete(q.tema)
         continue
       }
@@ -213,7 +222,7 @@ async function main() {
         const v = verify(q, cand, feats, await getPv())
         if (!v) continue
         const tx = textoPara(q.tema, cand, scanned)
-        push(q, entry.fen, v.accepted, tx, cand, out, seen)
+        if (!push(q, entry.fen, v.accepted, tx, cand, out, seen)) continue
         done = true
         break
       }
@@ -225,15 +234,15 @@ async function main() {
   mkdirSync('tools/cache', { recursive: true })
   const porTema: Record<string, Problema[]> = {}
   for (const [t, ps] of out) porTema[t] = ps
-  writeFileSync(`tools/cache/tatico-${chArg.join('')}${isBump ? '-bump' : ''}.json`, JSON.stringify(porTema, null, 1))
+  writeFileSync(`tools/cache/tatico-${chArg.join('')}${isBump ? '-bump' : ''}${idBase ? `-${idBase}` : ''}.json`, JSON.stringify(porTema, null, 1))
   for (const q of Q) console.log(q.chapter, q.tema.padEnd(18), count(q.tema), '/', q.alvo)
 }
 const VALm = (c: string | undefined) => c === 'n' || c === 'b' || c === 'r'
 
-function push(q: Quota, fen: string, accepted: string[], tx: ReturnType<typeof textoPara>, cand: Features, out: Map<string, Problema[]>, seen: Set<string>) {
+function push(q: Quota, fen: string, accepted: string[], tx: ReturnType<typeof textoPara>, cand: Features, out: Map<string, Problema[]>, seen: Set<string>): boolean {
   const arr = out.get(q.tema) ?? []
   const p: Problema = {
-    id: `c${q.chapter}-${q.tema}-${String(arr.length + 1).padStart(2, '0')}`,
+    id: `c${q.chapter}-${q.tema}-${String(arr.length + 1 + idBase).padStart(2, '0')}`,
     fen,
     lances: [accepted[0]!],
     ...(accepted.length > 1 ? { aceitos: accepted.slice(1) } : {}),
@@ -250,9 +259,15 @@ function push(q: Quota, fen: string, accepted: string[], tx: ReturnType<typeof t
     if (rest.length) p.aceitos = rest
     else delete p.aceitos
   }
+  // só entra se a posição mostra de fato o que o tema promete (e usa o texto escrito a partir dos fatos)
+  const rev = revisarProblema({ ...p })
+  if (rev.erro) return false
+  if (rev.explicacao) p.explicacao = rev.explicacao
+  if (rev.dica) p.dica = rev.dica
   arr.push(p)
   out.set(q.tema, arr)
   seen.add(fen + q.chapter)
+  return true
 }
 
 main()

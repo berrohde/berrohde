@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/copy-stockfish.mjs && vite",
-    "build": "node scripts/copy-stockfish.mjs && npm run validate:content && tsc --noEmit && vite build",
+    "build": "node scripts/copy-stockfish.mjs && npm run validate:content && npm run revisar:problemas && npm run audio:checar && tsc --noEmit && vite build",
     "preview": "vite preview --host",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
@@ -15,10 +15,12 @@
     "cap:sync": "npm run build && cap sync android",
     "cap:open": "cap open android",
     "validate:engine": "tsx tools/verify-engine.ts",
-    "build:problems": "tsx tools/gen/build-problems.ts"
+    "build:problems": "tsx tools/gen/build-problems.ts",
+    "revisar:problemas": "tsx tools/revisar-problemas.ts",
+    "audio:checar": "tsx tools/audio/enumerar-falas.ts",
+    "audio:gerar": "tsx tools/audio/enumerar-falas.ts --listar tools/cache/falas.json && python3 -W ignore tools/audio/gerar-audio.py tools/cache/falas.json tools/cache/piper"
   },
   "dependencies": {
-    "@capacitor-community/text-to-speech": "^9.0.0",
     "chess.js": "^1.4.0",
     "react": "^19.3.1",
     "react-chessboard": "^5.12.4",

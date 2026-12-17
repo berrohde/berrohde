@@ -6,6 +6,7 @@ import { sons } from '../audio/sons'
 import { temaInfo } from '../content/temas'
 import type { Problema, Expressao } from '../content/schema'
 import type { ProfessorId } from '../characters/characters'
+import { FALA, falaProblemaAcerto, falaProblemaErro, falaProblemaInicial } from '../audio/falas'
 
 export interface ResultadoSolver {
   acertou: boolean
@@ -38,7 +39,7 @@ export function ProblemSolver({ problema, professor, aoErrar, aoFinalizar, rotul
   const [tremer, setTremer] = useState(false)
   const [ultimo, setUltimo] = useState<{ de: string; para: string } | null>(null)
   const [fala, setFala] = useState<{ texto: string; expressao: Expressao; tom: 'normal' | 'certo' | 'errado' }>({
-    texto: problema.enunciado ?? `Tua vez: tu joga com as ${vez}. Acha o melhor lance!`,
+    texto: falaProblemaInicial(problema.enunciado, vez),
     expressao: 'neutro',
     tom: 'normal',
   })
@@ -67,11 +68,12 @@ export function ProblemSolver({ problema, professor, aoErrar, aoFinalizar, rotul
     }
   }
 
-  const finalizarOk = (mate: boolean) => {
+  const finalizarOk = (mate: boolean, uciJogado?: string) => {
     setResolvido(true)
     sons.acerto()
-    const texto = `${mate ? 'Xeque-mate! ' : 'Isso! '}${problema.explicacao}`
-    dizer(texto, 'feliz', 'certo')
+    // acertou com outro lance aceito (ou outro mate): o texto da explicação fala do lance principal
+    const alt = uciJogado !== undefined && ply === 0 && uciJogado !== problema.lances[0] ? aplicar(problema.fen, problema.lances[0]!)?.san : undefined
+    dizer(falaProblemaAcerto(problema.explicacao, mate, alt), 'feliz', 'certo')
   }
 
   const aoJogar = (uci: string): boolean => {
@@ -87,11 +89,9 @@ export function ProblemSolver({ problema, professor, aoErrar, aoFinalizar, rotul
       setTremer(true)
       timers.current.push(setTimeout(() => setTremer(false), 450))
       const esp = problema.erros?.find((e) => e.lance === uci || e.lance === r.san || e.lance === r.san.replace(/[+#]/g, ''))
-      let texto = esp ? esp.texto : 'Esse lance não resolve. Olha de novo: o que está ameaçado, e o que tu consegue ameaçar?'
-      if (n >= MAX_ERROS_ANTES_DA_RESPOSTA) {
-        setMostrouResposta(true)
-        texto += ' Te mostrei a resposta na seta verde.'
-      }
+      const comSeta = n >= MAX_ERROS_ANTES_DA_RESPOSTA
+      if (comSeta) setMostrouResposta(true)
+      const texto = falaProblemaErro(esp?.texto, comSeta)
       dizer(texto, 'triste', 'errado')
       return false
     }
@@ -101,11 +101,11 @@ export function ProblemSolver({ problema, professor, aoErrar, aoFinalizar, rotul
     setMostrouResposta(false)
     const proximo = problema.lances[ply + 1]
     if (r.mate || !proximo) {
-      finalizarOk(r.mate)
+      finalizarOk(r.mate, uci)
       return true
     }
     // resposta do adversário e continua
-    dizer('Boa! Agora o adversário responde… continua!', 'neutro', 'normal')
+    dizer(FALA.problemaAdversario, 'neutro', 'normal')
     timers.current.push(
       setTimeout(() => {
         const o = aplicar(r.fen, proximo)
@@ -115,7 +115,7 @@ export function ProblemSolver({ problema, professor, aoErrar, aoFinalizar, rotul
         setUltimo({ de: proximo.slice(0, 2), para: proximo.slice(2, 4) })
         setPly(ply + 2)
         if (ply + 2 >= problema.lances.length && !problema.mateFinal) finalizarOk(false)
-        else dizer('Tua vez de novo. Qual é o próximo lance?', 'pensativo', 'normal')
+        else dizer(FALA.problemaDeNovo, 'pensativo', 'normal')
       }, 700),
     )
     setPly(ply + 1)

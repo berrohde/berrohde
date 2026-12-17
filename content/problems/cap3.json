@@ -16,7 +16,7 @@
    ],
    "rating": 630,
    "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para f3 e ataca a torre em h4 e a torre em g1 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
+   "explicacao": "O cavalo pula para f3 e ataca a torre em h4 e a torre em g1 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo!"
   },
   {
    "id": "c3-garfo-cavalo-05",
@@ -32,20 +32,20 @@
    ],
    "rating": 630,
    "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para d6 e ataca a torre em c8 e o rei em e8 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
+   "explicacao": "O cavalo pula para d6, dá xeque ao rei e ataca a torre em c8 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a torre: é um garfo!"
   },
   {
-   "id": "c3-garfo-cavalo-06",
-   "fen": "1k6/8/Pp3r2/2n1N3/2Q3P1/P3R3/7P/3R2K1 w - - 0 1",
+   "id": "c3-garfo-cavalo-41",
+   "fen": "8/7p/6p1/2k5/4P3/5R1P/PrBP2P1/2NK4 w - - 0 1",
    "lances": [
-    "e5d7"
+    "c1d3"
    ],
    "temas": [
     "garfo-cavalo"
    ],
    "rating": 640,
    "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para d7 e ataca o rei em b8, a torre em f6 e o cavalo em c5 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
+   "explicacao": "O cavalo pula para d3, dá xeque ao rei e ataca a torre em b2 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a torre: é um garfo!"
   },
   {
    "id": "c3-garfo-cavalo-13",
@@ -58,7 +58,23 @@
    ],
    "rating": 650,
    "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para g5 e ataca o rei em f7 e a torre em h3 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
+   "explicacao": "O cavalo pula para g5, dá xeque ao rei e ataca a torre em h3 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a torre: é um garfo!"
+  },
+  {
+   "id": "c3-garfo-cavalo-42",
+   "fen": "7r/3k1p2/1r6/p1p3pp/P1B1R3/2b1N3/1P2KPP1/R1B5 w - - 0 1",
+   "lances": [
+    "e3d5"
+   ],
+   "aceitos": [
+    "b2c3"
+   ],
+   "temas": [
+    "garfo-cavalo"
+   ],
+   "rating": 650,
+   "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
+   "explicacao": "O cavalo pula para d5 e ataca a torre em b6 e o bispo em c3 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo!"
   },
   {
    "id": "c3-garfo-cavalo-02",
@@ -71,7 +87,20 @@
    ],
    "rating": 660,
    "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para d6 e ataca a torre em c8 e o rei em e8 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
+   "explicacao": "O cavalo pula para d6, dá xeque ao rei e ataca a torre em c8 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a torre: é um garfo!"
+  },
+  {
+   "id": "c3-garfo-cavalo-21",
+   "fen": "3r1r2/1b3p1p/pP6/4pk2/7P/3n1PP1/4n3/5R1K b - - 0 1",
+   "lances": [
+    "e2g3"
+   ],
+   "temas": [
+    "garfo-cavalo"
+   ],
+   "rating": 660,
+   "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
+   "explicacao": "O cavalo pula para g3, dá xeque ao rei e ataca a torre em f1 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a torre: é um garfo!"
   },
   {
    "id": "c3-garfo-cavalo-08",
@@ -84,7 +113,7 @@
    ],
    "rating": 670,
    "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para f3 e ataca a dama em d4 e o rei em g1 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
+   "explicacao": "O cavalo pula para f3, dá xeque ao rei e ataca a dama em d4 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a dama: é um garfo!"
   },
   {
    "id": "c3-garfo-cavalo-10",
@@ -97,7 +126,20 @@
    ],
    "rating": 670,
    "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para e6 e ataca a dama em d8 e o rei em f8 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
+   "explicacao": "O cavalo pula para e6, dá xeque ao rei e ataca a dama em d8 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a dama: é um garfo!"
+  },
+  {
+   "id": "c3-garfo-cavalo-22",
+   "fen": "r7/3k1ppp/N3p1b1/3NP3/5B2/b6P/P4PP1/2R2RK1 w - - 0 1",
+   "lances": [
+    "d5b6"
+   ],
+   "temas": [
+    "garfo-cavalo"
+   ],
+   "rating": 670,
+   "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
+   "explicacao": "O cavalo pula para b6, dá xeque ao rei e ataca a torre em a8 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a torre: é um garfo!"
   },
   {
    "id": "c3-garfo-cavalo-15",
@@ -110,62 +152,7 @@
    ],
    "rating": 690,
    "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para b3 e ataca a torre em a1 e o rei em c1 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
-  },
-  {
-   "id": "c3-garfo-cavalo-04",
-   "fen": "rq4nr/p2bk1pp/1pp5/2p1pP2/4N1BN/8/PP4PP/3RK2R b - - 0 1",
-   "lances": [
-    "g8f6"
-   ],
-   "temas": [
-    "garfo-cavalo"
-   ],
-   "rating": 700,
-   "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para f6 e ataca o cavalo em e4 e o bispo em g4 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
-  },
-  {
-   "id": "c3-garfo-cavalo-09",
-   "fen": "6k1/4b1p1/1p2pp1p/rP1bB2n/3N4/2P1P3/2QN1PPP/R4RK1 w - - 0 1",
-   "lances": [
-    "d4c6"
-   ],
-   "temas": [
-    "garfo-cavalo"
-   ],
-   "rating": 700,
-   "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para c6 e ataca o bispo em e7 e a torre em a5 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
-  },
-  {
-   "id": "c3-garfo-cavalo-11",
-   "fen": "r4rk1/4Qpbp/n1p3p1/1p1bP3/4NB2/p4N1P/P4PP1/n3R1K1 w - - 0 1",
-   "lances": [
-    "e4f6"
-   ],
-   "temas": [
-    "garfo-cavalo"
-   ],
-   "rating": 700,
-   "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para f6 e ataca o rei em g8 e o bispo em d5 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
-  },
-  {
-   "id": "c3-garfo-cavalo-12",
-   "fen": "1bb1k2r/1p2nNp1/2qrp3/p1p4p/N1Pp1B1P/1P1P1QP1/P3RP2/3R2K1 w - - 0 1",
-   "lances": [
-    "f7d6"
-   ],
-   "aceitos": [
-    "f3c6"
-   ],
-   "temas": [
-    "garfo-cavalo"
-   ],
-   "rating": 710,
-   "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para d6 e ataca o bispo em c8 e o rei em e8 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
+   "explicacao": "O cavalo pula para b3, dá xeque ao rei e ataca a torre em a1 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a torre: é um garfo!"
   },
   {
    "id": "c3-garfo-cavalo-07",
@@ -178,7 +165,7 @@
    ],
    "rating": 720,
    "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para f7 e ataca a torre em d8 e a torre em h8 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
+   "explicacao": "O cavalo pula para f7 e ataca a torre em d8 e a torre em h8 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo!"
   },
   {
    "id": "c3-garfo-cavalo-01",
@@ -192,13 +179,13 @@
    ],
    "rating": 730,
    "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para f7 e ataca a dama em d8 e o rei em h8 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
+   "explicacao": "O cavalo pula para f7, dá xeque ao rei e ataca a dama em d8 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a dama: é um garfo!"
   },
   {
-   "id": "c3-garfo-cavalo-14",
-   "fen": "rnbqkb1r/1p2nppp/p3p3/2p1P3/3PN3/5N2/PP1B1PPP/R2QKB1R w KQkq - 0 1",
+   "id": "c3-garfo-cavalo-43",
+   "fen": "rn2kbnr/1b1qpppp/p7/1ppN4/4PB2/5N2/PPP2PPP/R2QKB1R w KQkq - 0 1",
    "lances": [
-    "e4d6"
+    "d5c7"
    ],
    "temas": [
     "garfo-cavalo",
@@ -206,7 +193,7 @@
    ],
    "rating": 740,
    "dica": "Procura uma casa onde o cavalo ataque duas peças valiosas ao mesmo tempo.",
-   "explicacao": "O cavalo pula para d6 e ataca o bispo em c8 e o rei em e8 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo de cavalo!"
+   "explicacao": "O cavalo pula para c7, dá xeque ao rei e ataca a torre em a8 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a torre: é um garfo!"
   },
   {
    "id": "c3-garfo-dama-07",
@@ -222,20 +209,20 @@
    ],
    "rating": 680,
    "dica": "A dama chega em uma casa segura e ataca duas peças ao mesmo tempo.",
-   "explicacao": "A dama vai para g3, uma casa segura, e ataca a torre em f4, a torre em e1 e o rei em g1. Uma delas vai cair: garfo de dama!"
+   "explicacao": "A dama vai para g3, dá xeque ao rei e ataca a torre em f4 e a torre em e1 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura uma das outras peças: é um garfo!"
   },
   {
-   "id": "c3-garfo-dama-02",
-   "fen": "r1r3k1/1QP2p2/3B3p/p3P3/2P5/2P2p2/3R3P/4KB1n w - - 0 1",
+   "id": "c3-garfo-dama-41",
+   "fen": "2r2k2/p1q1bp1p/4p3/q3P3/4PP2/6PK/1N5P/5B2 b - - 0 1",
    "lances": [
-    "b7f3"
+    "c7c1"
    ],
    "temas": [
     "garfo-dama"
    ],
-   "rating": 750,
+   "rating": 740,
    "dica": "A dama chega em uma casa segura e ataca duas peças ao mesmo tempo.",
-   "explicacao": "A dama vai para f3, uma casa segura, e ataca a torre em a8 e o cavalo em h1. Uma delas vai cair: garfo de dama!"
+   "explicacao": "A dama vai para c1 e ataca o cavalo em b2 e o bispo em f1 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo!"
   },
   {
    "id": "c3-garfo-dama-03",
@@ -248,23 +235,20 @@
    ],
    "rating": 750,
    "dica": "A dama chega em uma casa segura e ataca duas peças ao mesmo tempo.",
-   "explicacao": "A dama vai para e3, uma casa segura, e ataca o bispo em d3, o cavalo em d2 e o rei em g1. Uma delas vai cair: garfo de dama!"
+   "explicacao": "A dama vai para e3, dá xeque ao rei e ataca o bispo em d3 e o cavalo em d2 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura uma das outras peças: é um garfo!"
   },
   {
-   "id": "c3-garfo-dama-10",
-   "fen": "2rQ1rk1/1p1b2p1/3np2p/4Pp2/7P/P2p4/2P1NPP1/1R1K3R w - - 0 1",
+   "id": "c3-garfo-dama-22",
+   "fen": "3k1r2/1p2qp2/1n2R3/2r1PpQ1/1N3P2/P6P/1p4PK/8 w - - 0 1",
    "lances": [
-    "d8d7"
-   ],
-   "aceitos": [
-    "d8f8"
+    "g5e7"
    ],
    "temas": [
     "garfo-dama"
    ],
    "rating": 750,
    "dica": "A dama chega em uma casa segura e ataca duas peças ao mesmo tempo.",
-   "explicacao": "A dama vai para d7, uma casa segura, e ataca a torre em c8 e o cavalo em d6. Uma delas vai cair: garfo de dama!"
+   "explicacao": "A dama vai para e7, dá xeque ao rei e ataca a torre em f8 e a torre em c5 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura uma das outras peças: é um garfo!"
   },
   {
    "id": "c3-garfo-dama-06",
@@ -277,46 +261,20 @@
    ],
    "rating": 770,
    "dica": "A dama chega em uma casa segura e ataca duas peças ao mesmo tempo.",
-   "explicacao": "A dama vai para d6, uma casa segura, e ataca o bispo em e6 e o cavalo em a3. Uma delas vai cair: garfo de dama!"
+   "explicacao": "A dama vai para d6 e ataca o bispo em e6 e o cavalo em a3 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo!"
   },
   {
-   "id": "c3-garfo-dama-09",
-   "fen": "r6B/1p2kpQp/4b3/3pb3/B5n1/2PP1P2/PqN1N1PP/R4K1R w - - 0 1",
+   "id": "c3-garfo-dama-21",
+   "fen": "3r1k1r/4R3/1pn3p1/p1p2N1p/b1P2P1Q/2P2B1P/5RP1/6K1 w - - 0 1",
    "lances": [
-    "g7g5"
+    "h4f6"
    ],
    "temas": [
     "garfo-dama"
    ],
-   "rating": 780,
+   "rating": 770,
    "dica": "A dama chega em uma casa segura e ataca duas peças ao mesmo tempo.",
-   "explicacao": "A dama vai para g5, uma casa segura, e ataca o rei em e7, o bispo em e5 e o cavalo em g4. Uma delas vai cair: garfo de dama!"
-  },
-  {
-   "id": "c3-garfo-dama-04",
-   "fen": "rn2kb1N/5ppp/p4n2/1ppbp3/1q6/2P2PB1/PP2B1PP/R2QK2R b KQq - 0 1",
-   "lances": [
-    "b4b2"
-   ],
-   "temas": [
-    "garfo-dama"
-   ],
-   "rating": 800,
-   "dica": "A dama chega em uma casa segura e ataca duas peças ao mesmo tempo.",
-   "explicacao": "A dama vai para b2, uma casa segura, e ataca o bispo em e2 e a torre em a1. Uma delas vai cair: garfo de dama!"
-  },
-  {
-   "id": "c3-garfo-dama-08",
-   "fen": "rnb1k2r/pp1p1ppp/8/3Pp3/N3n2q/P1N5/1P1B1QPP/R3KB1R b KQkq - 0 1",
-   "lances": [
-    "h4f2"
-   ],
-   "temas": [
-    "garfo-dama"
-   ],
-   "rating": 800,
-   "dica": "A dama chega em uma casa segura e ataca duas peças ao mesmo tempo.",
-   "explicacao": "A dama vai para f2, uma casa segura, e ataca o bispo em d2, o rei em e1 e o bispo em f1. Uma delas vai cair: garfo de dama!"
+   "explicacao": "A dama vai para f6, dá xeque ao rei e ataca a torre em h8 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a torre: é um garfo!"
   },
   {
    "id": "c3-garfo-dama-01",
@@ -325,25 +283,12 @@
     "e2e5"
    ],
    "temas": [
-    "garfo-dama"
-   ],
-   "rating": 810,
-   "dica": "A dama chega em uma casa segura e ataca duas peças ao mesmo tempo.",
-   "explicacao": "A dama vai para e5, uma casa segura, e ataca o rei em e8, o cavalo em f6 e o bispo em c5. Uma delas vai cair: garfo de dama!"
-  },
-  {
-   "id": "c3-garfo-dama-05",
-   "fen": "r1b1kbnr/1p4pp/p1nqpp2/3P2B1/3pN3/5N2/PPP1BPPP/R2QK2R b KQkq - 0 1",
-   "lances": [
-    "d6d5"
-   ],
-   "temas": [
     "garfo-dama",
     "garfo"
    ],
-   "rating": 820,
+   "rating": 810,
    "dica": "A dama chega em uma casa segura e ataca duas peças ao mesmo tempo.",
-   "explicacao": "A dama vai para d5, uma casa segura, e ataca o bispo em g5 e o cavalo em e4. Uma delas vai cair: garfo de dama!"
+   "explicacao": "A dama vai para e5, dá xeque ao rei e ataca o bispo em c5 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura o bispo: é um garfo!"
   },
   {
    "id": "c3-garfo-peao-07",
@@ -356,7 +301,7 @@
    ],
    "rating": 700,
    "dica": "Um peão também sabe fazer garfo: ele ataca as duas casas da frente na diagonal. Avança com ele!",
-   "explicacao": "O peão avança para c6 e ataca o rei em b7 e a dama em d7 de uma vez. Peão vale pouco, então não adianta capturá-lo com peça grande: garfo de peão!"
+   "explicacao": "O peão avança para c6, dá xeque ao rei e ataca a dama em d7 ao mesmo tempo. O rei precisa sair do xeque, e depois tu captura a dama: é um garfo!"
   },
   {
    "id": "c3-garfo-peao-01",
@@ -372,7 +317,7 @@
    ],
    "rating": 720,
    "dica": "Um peão também sabe fazer garfo: ele ataca as duas casas da frente na diagonal. Avança com ele!",
-   "explicacao": "O peão avança para f6 e ataca o cavalo em e5 e o bispo em g5 de uma vez. Peão vale pouco, então não adianta capturá-lo com peça grande: garfo de peão!"
+   "explicacao": "O peão avança para f6 e ataca o cavalo em e5 e o bispo em g5 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo!"
   },
   {
    "id": "c3-garfo-peao-04",
@@ -385,7 +330,7 @@
    ],
    "rating": 740,
    "dica": "Um peão também sabe fazer garfo: ele ataca as duas casas da frente na diagonal. Avança com ele!",
-   "explicacao": "O peão avança para g7 e ataca a torre em f8 e a torre em h8 de uma vez. Peão vale pouco, então não adianta capturá-lo com peça grande: garfo de peão!"
+   "explicacao": "O peão avança para g7 e ataca a torre em f8 e a torre em h8 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo!"
   },
   {
    "id": "c3-garfo-peao-03",
@@ -398,7 +343,23 @@
    ],
    "rating": 750,
    "dica": "Um peão também sabe fazer garfo: ele ataca as duas casas da frente na diagonal. Avança com ele!",
-   "explicacao": "O peão avança para e4 e ataca o bispo em d3 e a dama em f3 de uma vez. Peão vale pouco, então não adianta capturá-lo com peça grande: garfo de peão!"
+   "explicacao": "O peão avança para e4 e ataca o bispo em d3 e a dama em f3 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo!"
+  },
+  {
+   "id": "c3-garfo-peao-21",
+   "fen": "r2qk1nr/1pn1bp2/2p4p/p2pPbp1/3P3P/P1N1BNPB/1P3P1K/R2QR3 b k - 0 1",
+   "lances": [
+    "g5g4"
+   ],
+   "aceitos": [
+    "f5h3"
+   ],
+   "temas": [
+    "garfo-peao"
+   ],
+   "rating": 760,
+   "dica": "Um peão também sabe fazer garfo: ele ataca as duas casas da frente na diagonal. Avança com ele!",
+   "explicacao": "O peão avança para g4 e ataca o cavalo em f3 e o bispo em h3 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo!"
   },
   {
    "id": "c3-garfo-peao-02",
@@ -407,28 +368,67 @@
     "d4d3"
    ],
    "temas": [
+    "garfo-peao"
+   ],
+   "rating": 770,
+   "dica": "Um peão também sabe fazer garfo: ele ataca as duas casas da frente na diagonal. Avança com ele!",
+   "explicacao": "O peão avança para d3 e ataca a dama em c2 e o cavalo em e2 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo!"
+  },
+  {
+   "id": "c3-garfo-peao-42",
+   "fen": "r4rk1/1p1n2pp/p1n3b1/2b2pq1/2P1p3/1QP2P2/PP1NBBPP/3RRNK1 b - - 0 1",
+   "lances": [
+    "e4e3"
+   ],
+   "temas": [
     "garfo-peao",
     "garfo"
    ],
    "rating": 770,
    "dica": "Um peão também sabe fazer garfo: ele ataca as duas casas da frente na diagonal. Avança com ele!",
-   "explicacao": "O peão avança para d3 e ataca a dama em c2 e o cavalo em e2 de uma vez. Peão vale pouco, então não adianta capturá-lo com peça grande: garfo de peão!"
+   "explicacao": "O peão avança para e3 e ataca o cavalo em d2 e o bispo em f2 ao mesmo tempo. O adversário só consegue salvar uma delas: é um garfo!"
   },
   {
-   "id": "c3-garfo-xeque-01",
-   "fen": "7Q/4k3/p7/4P2p/P5bp/2P4P/4N1BK/RNB5 w - - 0 1",
+   "id": "c3-garfo-xeque-21",
+   "fen": "7k/pp6/2n4p/4b2K/3Pp2P/1P2Pr2/5Nr1/8 b - - 0 1",
    "lances": [
-    "h8g7"
-   ],
-   "aceitos": [
-    "h8h7"
+    "f3f5"
    ],
    "temas": [
     "garfo-xeque"
    ],
-   "rating": 760,
+   "rating": 770,
    "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
-   "explicacao": "A dama vai para g7: dá xeque ao rei e ainda ataca o bispo em g4. O rei tem de resolver o xeque, e tu leva a outra peça. É um garfo com o rei!"
+   "explicacao": "A torre vai para f5: dá xeque ao rei e ao mesmo tempo ataca o cavalo em f2. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
+  },
+  {
+   "id": "c3-garfo-xeque-24",
+   "fen": "r3kr2/5p2/p6p/2pqP2P/b7/1n6/B3K3/6R1 b q - 0 1",
+   "lances": [
+    "d5d2"
+   ],
+   "temas": [
+    "garfo-xeque"
+   ],
+   "rating": 770,
+   "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
+   "explicacao": "A dama vai para d2: dá xeque ao rei e ao mesmo tempo ataca o bispo em a2. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
+  },
+  {
+   "id": "c3-garfo-xeque-25",
+   "fen": "1q4R1/1kb5/ppb5/P1Q1Np2/3N4/2P2B2/1P3K2/R6r w - - 0 1",
+   "lances": [
+    "f3c6"
+   ],
+   "aceitos": [
+    "c5c6"
+   ],
+   "temas": [
+    "garfo-xeque"
+   ],
+   "rating": 770,
+   "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
+   "explicacao": "O bispo vai para c6: dá xeque ao rei e ao mesmo tempo ataca a torre em h1. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
   },
   {
    "id": "c3-garfo-xeque-02",
@@ -441,7 +441,7 @@
    ],
    "rating": 780,
    "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
-   "explicacao": "A dama vai para b2: dá xeque ao rei e ainda ataca a torre em c1. O rei tem de resolver o xeque, e tu leva a outra peça. É um garfo com o rei!"
+   "explicacao": "A dama vai para b2: dá xeque ao rei e ao mesmo tempo ataca a torre em c1. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
   },
   {
    "id": "c3-garfo-xeque-04",
@@ -454,7 +454,7 @@
    ],
    "rating": 780,
    "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
-   "explicacao": "A dama vai para d2: dá xeque ao rei e ainda ataca o cavalo em c3. O rei tem de resolver o xeque, e tu leva a outra peça. É um garfo com o rei!"
+   "explicacao": "A dama vai para d2: dá xeque ao rei e ao mesmo tempo ataca o peão em d6 e o peão em c2. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
   },
   {
    "id": "c3-garfo-xeque-07",
@@ -467,7 +467,7 @@
    ],
    "rating": 780,
    "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
-   "explicacao": "A dama vai para g3: dá xeque ao rei e ainda ataca o bispo em g6. O rei tem de resolver o xeque, e tu leva a outra peça. É um garfo com o rei!"
+   "explicacao": "A dama vai para g3: dá xeque ao rei e ao mesmo tempo ataca o bispo em g6 e o peão em h4. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
   },
   {
    "id": "c3-garfo-xeque-10",
@@ -480,7 +480,20 @@
    ],
    "rating": 780,
    "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
-   "explicacao": "O peão vai para g4: dá xeque ao rei e ainda ataca o bispo em f3. O rei tem de resolver o xeque, e tu leva a outra peça. É um garfo com o rei!"
+   "explicacao": "O peão vai para g4: dá xeque ao rei e ao mesmo tempo ataca o bispo em f3. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
+  },
+  {
+   "id": "c3-garfo-xeque-22",
+   "fen": "5r2/p7/2Qr1kpp/8/2PNp1p1/P3P3/5P1P/1R2K3 w - - 0 1",
+   "lances": [
+    "c6d6"
+   ],
+   "temas": [
+    "garfo-xeque"
+   ],
+   "rating": 780,
+   "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
+   "explicacao": "A dama vai para d6: dá xeque ao rei e ao mesmo tempo ataca a torre em f8. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
   },
   {
    "id": "c3-garfo-xeque-05",
@@ -493,7 +506,20 @@
    ],
    "rating": 790,
    "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
-   "explicacao": "A dama vai para a1: dá xeque ao rei e ainda ataca o bispo em a3. O rei tem de resolver o xeque, e tu leva a outra peça. É um garfo com o rei!"
+   "explicacao": "A dama vai para a1: dá xeque ao rei e ao mesmo tempo ataca o bispo em a3. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
+  },
+  {
+   "id": "c3-garfo-xeque-23",
+   "fen": "1q4kr/p1r3p1/4pp2/7Q/1B1RNP1P/P7/1P4P1/1K1R4 w - - 0 1",
+   "lances": [
+    "d4d8"
+   ],
+   "temas": [
+    "garfo-xeque"
+   ],
+   "rating": 790,
+   "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
+   "explicacao": "A torre vai para d8: dá xeque ao rei e ao mesmo tempo ataca a dama em b8. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
   },
   {
    "id": "c3-garfo-xeque-08",
@@ -506,20 +532,7 @@
    ],
    "rating": 810,
    "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
-   "explicacao": "A dama vai para g5: dá xeque ao rei e ainda ataca a torre em f6. O rei tem de resolver o xeque, e tu leva a outra peça. É um garfo com o rei!"
-  },
-  {
-   "id": "c3-garfo-xeque-09",
-   "fen": "1k3r2/pppQ2pp/2n4n/2q5/2P2p2/3B1N1P/PP4P1/3RR2K w - - 0 1",
-   "lances": [
-    "e1e8"
-   ],
-   "temas": [
-    "garfo-xeque"
-   ],
-   "rating": 810,
-   "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
-   "explicacao": "A torre vai para e8: dá xeque ao rei e ainda ataca a torre em f8. O rei tem de resolver o xeque, e tu leva a outra peça. É um garfo com o rei!"
+   "explicacao": "A dama vai para g5: dá xeque ao rei e ao mesmo tempo ataca o peão em h4. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
   },
   {
    "id": "c3-garfo-xeque-06",
@@ -533,7 +546,7 @@
    ],
    "rating": 840,
    "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
-   "explicacao": "A dama vai para c3: dá xeque ao rei e ainda ataca o cavalo em e3 e o bispo em c2. O rei tem de resolver o xeque, e tu leva a outra peça. É um garfo com o rei!"
+   "explicacao": "A dama vai para c3: dá xeque ao rei e ao mesmo tempo ataca o peão em d4 e o peão em a3. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
   },
   {
    "id": "c3-garfo-xeque-03",
@@ -547,7 +560,7 @@
    ],
    "rating": 850,
    "dica": "Procura um lance que dê xeque e, ao mesmo tempo, ataque outra peça.",
-   "explicacao": "A dama vai para e4: dá xeque ao rei e ainda ataca a torre em h1. O rei tem de resolver o xeque, e tu leva a outra peça. É um garfo com o rei!"
+   "explicacao": "A dama vai para e4: dá xeque ao rei e ao mesmo tempo ataca o peão em e5 e a torre em h1. O rei precisa sair do xeque, e depois tu captura a outra peça: é um garfo com xeque!"
   }
  ]
 }

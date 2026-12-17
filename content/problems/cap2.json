@@ -12,8 +12,8 @@
     "mate-corredor"
    ],
    "rating": 520,
-   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
-   "explicacao": "A torre vai para f1 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "dica": "O rei está preso na última fileira. Procura um xeque ao longo dessa fileira, de uma casa onde ninguém consiga bloqueá-lo.",
+   "explicacao": "A torre vai para f1 e dá xeque ao longo da última fileira. O rei em d1 não tem para onde ir: todas as casas ao redor estão atacadas pela torre e pela dama. Nada bloqueia o xeque nem captura quem o dá: é o mate de corredor!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -30,8 +30,8 @@
     "mate-corredor"
    ],
    "rating": 530,
-   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
-   "explicacao": "A dama vai para f8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "dica": "O rei está preso na última fileira. Procura um xeque ao longo dessa fileira, de uma casa onde ninguém consiga bloqueá-lo.",
+   "explicacao": "Um dos mates possíveis: a dama vai para f8 e dá xeque ao longo da última fileira. O rei em g8 não tem para onde ir: f7, g7, h7 e h8 estão atacadas pela dama e pelo bispo; o rei não pode capturar a dama porque ela está protegida pelo bispo em c5. Nada bloqueia o xeque nem captura quem o dá: é o mate de corredor!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -47,8 +47,8 @@
     "mate-corredor"
    ],
    "rating": 530,
-   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
-   "explicacao": "A torre vai para b8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "dica": "O rei está preso na última fileira. Procura um xeque ao longo dessa fileira, de uma casa onde ninguém consiga bloqueá-lo.",
+   "explicacao": "Um dos mates possíveis: a torre vai para b8 e dá xeque ao longo da última fileira. O rei em g8 não tem para onde ir: g7 está ocupada por um peão dele; f8, h7 e h8 estão atacadas pela torre, pela dama e pelo cavalo. Nada bloqueia o xeque nem captura quem o dá: é o mate de corredor!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -65,8 +65,8 @@
     "mate-corredor"
    ],
    "rating": 530,
-   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
-   "explicacao": "A torre vai para b8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "dica": "O rei está preso na última fileira. Procura um xeque ao longo dessa fileira, de uma casa onde ninguém consiga bloqueá-lo.",
+   "explicacao": "Um dos mates possíveis: a torre vai para b8 e dá xeque ao longo da última fileira. O rei em d8 não tem para onde ir: todas as casas ao redor estão atacadas pela dama e pela torre. Nada bloqueia o xeque nem captura quem o dá: é o mate de corredor!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -79,8 +79,8 @@
     "mate-corredor"
    ],
    "rating": 540,
-   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
-   "explicacao": "A torre vai para d8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "dica": "O rei está preso na última fileira. Procura um xeque ao longo dessa fileira, de uma casa onde ninguém consiga bloqueá-lo.",
+   "explicacao": "A torre vai para d8 e dá xeque ao longo da última fileira. O rei em f8 não tem para onde ir: todas as casas ao redor estão atacadas pela dama, pela torre e pelo bispo. Nada bloqueia o xeque nem captura quem o dá: é o mate de corredor!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -93,8 +93,8 @@
     "mate-corredor"
    ],
    "rating": 550,
-   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
-   "explicacao": "A torre vai para d8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "dica": "O rei está preso na última fileira. Procura um xeque ao longo dessa fileira, de uma casa onde ninguém consiga bloqueá-lo.",
+   "explicacao": "A torre vai para d8 e dá xeque ao longo da última fileira. O rei em f8 não tem para onde ir: todas as casas ao redor estão atacadas pela dama, pela torre e pelo bispo. Nada bloqueia o xeque nem captura quem o dá: é o mate de corredor!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -107,8 +107,8 @@
     "mate-corredor"
    ],
    "rating": 570,
-   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
-   "explicacao": "A torre vai para d8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "dica": "O rei está preso na última fileira. Procura um xeque ao longo dessa fileira, de uma casa onde ninguém consiga bloqueá-lo.",
+   "explicacao": "A torre vai para d8 e dá xeque ao longo da última fileira. O rei em c8 não tem para onde ir: b7, b8, c7 e d7 estão atacadas pela torre; o rei não pode capturar a torre porque ela está protegida pelo cavalo em f7. Nada bloqueia o xeque nem captura quem o dá: é o mate de corredor!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -121,8 +121,8 @@
     "mate-corredor"
    ],
    "rating": 580,
-   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
-   "explicacao": "A torre vai para e1 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "dica": "O rei está preso na última fileira. Procura um xeque ao longo dessa fileira, de uma casa onde ninguém consiga bloqueá-lo.",
+   "explicacao": "A torre vai para e1 e dá xeque ao longo da última fileira. O rei em g1 não tem para onde ir: f2 está ocupada por um peão dele; f1, g2, h1 e h2 estão atacadas pela torre e pelo bispo. Nada bloqueia o xeque nem captura quem o dá: é o mate de corredor!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -135,8 +135,8 @@
     "mate-corredor"
    ],
    "rating": 580,
-   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
-   "explicacao": "A dama vai para e8 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "dica": "O rei está preso na última fileira. Procura um xeque ao longo dessa fileira, de uma casa onde ninguém consiga bloqueá-lo.",
+   "explicacao": "A dama vai para e8 e dá xeque ao longo da última fileira. O rei em c8 não tem para onde ir: b7 e c7 estão ocupadas por peões dele; b8, d7 e d8 estão atacadas pela dama. Nada bloqueia o xeque nem captura quem o dá: é o mate de corredor!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -149,8 +149,8 @@
     "mate-corredor"
    ],
    "rating": 580,
-   "dica": "O rei está preso na última fileira pelos próprios peões. Procura um xeque ao longo dessa fileira.",
-   "explicacao": "A dama vai para a1 e dá xeque na última fileira. Os peões do próprio rei fecham a saída, e nada bloqueia nem captura: é o mate de corredor!",
+   "dica": "O rei está preso na última fileira. Procura um xeque ao longo dessa fileira, de uma casa onde ninguém consiga bloqueá-lo.",
+   "explicacao": "A dama vai para a1 e dá xeque ao longo da última fileira. O rei em f1 não tem para onde ir: f2 está ocupada por um peão dele; e1, e2, g1 e g2 estão atacadas pela dama e pela torre. Nada bloqueia o xeque nem captura quem o dá: é o mate de corredor!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -167,7 +167,7 @@
    ],
    "rating": 560,
    "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
-   "explicacao": "A dama vai para g2. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "explicacao": "Um dos mates possíveis: a dama vai para g2 e dá xeque. O rei em h2 não tem para onde ir: g3 e h3 estão ocupadas por peões dele; g1 e h1 estão atacadas pela dama; o rei não pode capturar a dama porque ela está protegida pela torre em e2. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -184,7 +184,7 @@
    ],
    "rating": 570,
    "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
-   "explicacao": "A dama vai para g5. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "explicacao": "Um dos mates possíveis: a dama vai para g5 e dá xeque. O rei em h6 não tem para onde ir: g6, g7, h5 e h7 estão atacadas pela dama; o rei não pode capturar a dama porque ela está protegida pela torre em g4 e pelo cavalo em f3. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -198,7 +198,7 @@
    ],
    "rating": 580,
    "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
-   "explicacao": "A dama vai para g2. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "explicacao": "A dama vai para g2 e dá xeque. O rei em h1 não tem para onde ir: g1 e h2 estão atacadas pela dama; o rei não pode capturar a dama porque ela está protegida pela torre em g4. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -216,7 +216,7 @@
    ],
    "rating": 580,
    "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
-   "explicacao": "A dama vai para g7. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "explicacao": "Um dos mates possíveis: a dama vai para g7 e dá xeque. O rei em h8 não tem para onde ir: g8 e h7 estão atacadas pela dama; o rei não pode capturar a dama porque ela está protegida pela torre em e7. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -233,7 +233,7 @@
    ],
    "rating": 590,
    "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
-   "explicacao": "A dama vai para b2. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "explicacao": "Um dos mates possíveis: a dama vai para b2 e dá xeque. O rei em b1 não tem para onde ir: a1 está ocupada por uma peça dele; a2, c1 e c2 estão atacadas pela dama e pela torre; o rei não pode capturar a dama porque ela está protegida pela torre em f2. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -250,7 +250,7 @@
    ],
    "rating": 590,
    "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
-   "explicacao": "A dama vai para b3. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "explicacao": "Um dos mates possíveis: a dama vai para b3 e dá xeque. O rei em c3 não tem para onde ir: d4 está ocupada por um peão dele; as outras casas ao redor estão atacadas pela dama, pelo bispo e pelo cavalo; o rei não pode capturar a dama porque ela está protegida pelo bispo em c4. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -264,7 +264,7 @@
    ],
    "rating": 590,
    "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
-   "explicacao": "A dama vai para e3. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "explicacao": "A dama vai para e3 e dá xeque. O rei em f3 não tem para onde ir: g2 e g4 estão ocupadas por peças dele; as outras casas ao redor estão atacadas pela dama, pela torre e pelo peão; o rei não pode capturar a dama porque ela está protegida pela torre em e1. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -278,7 +278,7 @@
    ],
    "rating": 590,
    "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
-   "explicacao": "A dama vai para b2. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "explicacao": "A dama vai para b2 e dá xeque. O rei em a1 não tem para onde ir: a2 e b1 estão atacadas pela dama; o rei não pode capturar a dama porque ela está protegida pelo bispo em a3. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -292,7 +292,7 @@
    ],
    "rating": 640,
    "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
-   "explicacao": "A dama vai para d2. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "explicacao": "A dama vai para d2 e dá xeque. O rei em d1 não tem para onde ir: c1, c2, e1 e e2 estão atacadas pelo cavalo e pela dama; o rei não pode capturar a dama porque ela está protegida pelo bispo em h6. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -306,7 +306,7 @@
    ],
    "rating": 660,
    "dica": "Procura um xeque de dama em que o rei não tenha nenhuma casa livre para fugir.",
-   "explicacao": "A dama vai para d2. O rei não pode capturá-la, nenhuma peça bloqueia e todas as casas de fuga estão cobertas. É mate!",
+   "explicacao": "A dama vai para d2 e dá xeque. O rei em e1 não tem para onde ir: f1 e f2 estão ocupadas por peças dele; d1 e e2 estão atacadas pela dama; o rei não pode capturar a dama porque ela está protegida pelo peão em e3. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -321,7 +321,7 @@
    ],
    "rating": 450,
    "dica": "A dama e o bispo atacam a mesma casa. Qual é a casa mais fraca do rei preto?",
-   "explicacao": "A dama captura em f7, protegida pelo bispo em c4. O rei não pode capturar, nem fugir, nem bloquear: é o mate do pastor!",
+   "explicacao": "A dama vai para f7 e dá xeque. O rei em e8 não tem para onde ir: d7, d8 e f8 estão ocupadas por peças dele; e7 está atacada pela dama; o rei não pode capturar a dama porque ela está protegida pelo bispo em c4. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -336,7 +336,7 @@
    ],
    "rating": 450,
    "dica": "A dama e o bispo atacam a mesma casa. Qual é a casa mais fraca do rei preto?",
-   "explicacao": "A dama captura em f7, protegida pelo bispo em c4. O rei não pode capturar, nem fugir, nem bloquear: é o mate do pastor!",
+   "explicacao": "A dama vai para f7 e dá xeque. O rei em e8 não tem para onde ir: d8 e f8 estão ocupadas por peças dele; d7 e e7 estão atacadas pela dama; o rei não pode capturar a dama porque ela está protegida pelo bispo em c4. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -354,7 +354,7 @@
    ],
    "rating": 450,
    "dica": "A dama e o bispo atacam a mesma casa. Qual é a casa mais fraca do rei preto?",
-   "explicacao": "A dama captura em f7, protegida pelo bispo em c4. O rei não pode capturar, nem fugir, nem bloquear: é o mate do pastor!",
+   "explicacao": "Um dos mates possíveis: a dama vai para f7 e dá xeque. O rei em e8 não tem para onde ir: d7, d8, e7 e f8 estão ocupadas por peças dele; o rei não pode capturar a dama porque ela está protegida pelo bispo em c4. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -369,7 +369,7 @@
    ],
    "rating": 450,
    "dica": "A dama e o bispo atacam a mesma casa. Qual é a casa mais fraca do rei preto?",
-   "explicacao": "A dama captura em f7, protegida pelo bispo em c4. O rei não pode capturar, nem fugir, nem bloquear: é o mate do pastor!",
+   "explicacao": "A dama vai para f7 e dá xeque. O rei em e8 não tem para onde ir: d7 e d8 estão ocupadas por peças dele; e7 e f8 estão atacadas pela dama; o rei não pode capturar a dama porque ela está protegida pelo bispo em c4. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -384,7 +384,7 @@
    ],
    "rating": 450,
    "dica": "A dama e o bispo atacam a mesma casa. Qual é a casa mais fraca do rei preto?",
-   "explicacao": "A dama captura em f7, protegida pelo bispo em c4. O rei não pode capturar, nem fugir, nem bloquear: é o mate do pastor!",
+   "explicacao": "A dama vai para f7 e dá xeque. O rei em e8 não tem para onde ir: d7, d8 e e7 estão ocupadas por peças dele; f8 está atacada pela dama; o rei não pode capturar a dama porque ela está protegida pelo bispo em c4. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -399,7 +399,7 @@
    ],
    "rating": 450,
    "dica": "A dama e o bispo atacam a mesma casa. Qual é a casa mais fraca do rei preto?",
-   "explicacao": "A dama captura em f7, protegida pelo bispo em c4. O rei não pode capturar, nem fugir, nem bloquear: é o mate do pastor!",
+   "explicacao": "A dama vai para f7 e dá xeque. O rei em e8 não tem para onde ir: d7, d8 e f8 estão ocupadas por peças dele; e7 está atacada pela dama; o rei não pode capturar a dama porque ela está protegida pelo bispo em c4. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -419,7 +419,7 @@
    ],
    "rating": 560,
    "dica": "As brancas ameaçam mate em f7 (Qxf7#). Defende f7 ou ataca a dama.",
-   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Para escapar tu precisa defender f7 (com a dama ou um cavalo) ou ganhar tempo atacando a dama.",
+   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. g6 ataca a dama e ganha tempo, então o mate do pastor não acontece.",
    "erros": [
     {
      "lance": "f8e7",
@@ -455,7 +455,7 @@
    ],
    "rating": 560,
    "dica": "As brancas ameaçam mate em f7 (Qxf7#). Defende f7 ou ataca a dama.",
-   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Para escapar tu precisa defender f7 (com a dama ou um cavalo) ou ganhar tempo atacando a dama.",
+   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Qe7 põe mais uma peça para defender f7, então o mate do pastor não acontece.",
    "erros": [
     {
      "lance": "b8c6",
@@ -488,7 +488,7 @@
    ],
    "rating": 560,
    "dica": "As brancas ameaçam mate em f7 (Qxf7#). Defende f7 ou ataca a dama.",
-   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Para escapar tu precisa defender f7 (com a dama ou um cavalo) ou ganhar tempo atacando a dama.",
+   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Nxh5 impede o mate, então o mate do pastor não acontece.",
    "erros": [
     {
      "lance": "b8c6",
@@ -521,7 +521,7 @@
    ],
    "rating": 560,
    "dica": "As brancas ameaçam mate em f7 (Qxf7#). Defende f7 ou ataca a dama.",
-   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Para escapar tu precisa defender f7 (com a dama ou um cavalo) ou ganhar tempo atacando a dama.",
+   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. d5 impede o mate, então o mate do pastor não acontece.",
    "erros": [
     {
      "lance": "a7a6",
@@ -551,7 +551,7 @@
    ],
    "rating": 560,
    "dica": "As brancas ameaçam mate em f7 (Qxf7#). Defende f7 ou ataca a dama.",
-   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Para escapar tu precisa defender f7 (com a dama ou um cavalo) ou ganhar tempo atacando a dama.",
+   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Nf6 impede o mate, então o mate do pastor não acontece.",
    "erros": [
     {
      "lance": "f8e7",
@@ -589,7 +589,7 @@
    ],
    "rating": 560,
    "dica": "As brancas ameaçam mate em f7 (Qxf7#). Defende f7 ou ataca a dama.",
-   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Para escapar tu precisa defender f7 (com a dama ou um cavalo) ou ganhar tempo atacando a dama.",
+   "explicacao": "A dama e o bispo miram em f7, e só o rei defende. Nf6 impede o mate, então o mate do pastor não acontece.",
    "erros": [
     {
      "lance": "b8c6",
@@ -624,7 +624,7 @@
    ],
    "rating": 540,
    "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
-   "explicacao": "A torre vai para g2 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "explicacao": "Um dos mates possíveis: a torre vai para g2 e dá xeque. O rei em h2 não tem para onde ir: g3 e h3 estão ocupadas por peões dele; g1 e h1 estão atacadas pela torre e pela dama; o rei não pode capturar a torre porque ela está protegida pela dama em f1. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -641,7 +641,7 @@
    ],
    "rating": 540,
    "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
-   "explicacao": "A torre vai para h7 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "explicacao": "Um dos mates possíveis: a torre vai para h7 e dá xeque. O rei em h6 não tem para onde ir: g5, g6, g7 e h5 estão atacadas pelo peão, pela dama, pela torre e pelo bispo; o rei não pode capturar a torre porque ela está protegida pela dama em e4. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -655,7 +655,7 @@
    ],
    "rating": 550,
    "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
-   "explicacao": "A torre vai para h2 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "explicacao": "A torre vai para h2 e dá xeque. O rei em h4 não tem para onde ir: g4 está ocupada por um peão dele; g3, g5, h3 e h5 estão atacadas pela torre e pelo bispo. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -669,7 +669,7 @@
    ],
    "rating": 560,
    "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
-   "explicacao": "A torre vai para a7 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "explicacao": "A torre vai para a7 e dá xeque. O rei em a5 não tem para onde ir: b5 está ocupada por um peão dele; a4, a6, b4 e b6 estão atacadas pela torre, pela dama e pelo peão. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -687,7 +687,7 @@
    ],
    "rating": 560,
    "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
-   "explicacao": "A torre vai para d4 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "explicacao": "Um dos mates possíveis: a torre vai para d4 e dá xeque. O rei em f4 não tem para onde ir: f5 está ocupada por um peão dele; as outras casas ao redor estão atacadas pelo cavalo, pelo peão, pela torre, pelo bispo e pela dama. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -701,7 +701,7 @@
    ],
    "rating": 560,
    "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
-   "explicacao": "A torre vai para d8 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "explicacao": "A torre vai para d8 e dá xeque. O rei em g8 não tem para onde ir: todas as casas ao redor estão atacadas pela dama e pela torre. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -715,7 +715,7 @@
    ],
    "rating": 560,
    "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
-   "explicacao": "A torre vai para d8 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "explicacao": "A torre vai para d8 e dá xeque. O rei em g8 não tem para onde ir: todas as casas ao redor estão atacadas pela torre e pelo cavalo. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -729,7 +729,7 @@
    ],
    "rating": 570,
    "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
-   "explicacao": "A torre vai para a4 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "explicacao": "A torre vai para a4 e dá xeque. O rei em a1 não tem para onde ir: a2, b1 e b2 estão atacadas pela torre e pela dama. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -743,7 +743,7 @@
    ],
    "rating": 570,
    "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
-   "explicacao": "A torre vai para d8 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "explicacao": "A torre vai para d8 e dá xeque. O rei em c8 não tem para onde ir: b7, b8, c7 e d7 estão atacadas pela torre; o rei não pode capturar a torre porque ela está protegida pelo cavalo em f7. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -757,7 +757,7 @@
    ],
    "rating": 580,
    "dica": "Procura um xeque de torre que deixe o rei sem casas de fuga.",
-   "explicacao": "A torre vai para d3 e dá xeque. O rei não tem para onde ir, ninguém bloqueia e ninguém captura a torre. Mate!",
+   "explicacao": "A torre vai para d3 e dá xeque. O rei em g3 não tem para onde ir: f4, g4 e h4 estão ocupadas por peças dele; as outras casas ao redor estão atacadas pela torre. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -771,7 +771,7 @@
    ],
    "rating": 560,
    "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
-   "explicacao": "O bispo vai para e5: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "explicacao": "O bispo vai para e5 e dá xeque. O rei em g7 não tem para onde ir: h6 está ocupada por um peão dele; as outras casas ao redor estão atacadas pelo bispo e pela torre. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -785,7 +785,7 @@
    ],
    "rating": 560,
    "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
-   "explicacao": "O peão vai para h5: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "explicacao": "O peão vai para h5 e dá xeque. O rei em g6 não tem para onde ir: f6 e h7 estão ocupadas por peões dele; as outras casas ao redor estão atacadas pela dama e pela torre; o rei não pode capturar o peão porque ele está protegido pelo bispo em f3. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -799,7 +799,7 @@
    ],
    "rating": 560,
    "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
-   "explicacao": "A dama vai para g4: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "explicacao": "A dama vai para g4 e dá xeque. O rei em h4 não tem para onde ir: g3, g5, h3 e h5 estão atacadas pela dama e pelo peão; o rei não pode capturar a dama porque ela está protegida pelo cavalo em e5. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -813,7 +813,7 @@
    ],
    "rating": 560,
    "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
-   "explicacao": "A dama vai para d7: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "explicacao": "A dama vai para d7 e dá xeque. O rei em d8 não tem para onde ir: c7, c8, e7 e e8 estão atacadas pela torre e pela dama; o rei não pode capturar a dama porque ela está protegida pela torre em b7. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -827,7 +827,7 @@
    ],
    "rating": 580,
    "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
-   "explicacao": "A dama vai para a7: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "explicacao": "A dama vai para a7 e dá xeque. O rei em a8 não tem para onde ir: b7 e b8 estão atacadas pela dama e pelo cavalo; o rei não pode capturar a dama porque ela está protegida pelo cavalo em c6. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -841,7 +841,7 @@
    ],
    "rating": 580,
    "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
-   "explicacao": "A dama vai para g7: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "explicacao": "A dama vai para g7 e dá xeque. O rei em h8 não tem para onde ir: g8 e h7 estão atacadas pela dama; o rei não pode capturar a dama porque ela está protegida pelo peão em h6. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -855,7 +855,7 @@
    ],
    "rating": 580,
    "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
-   "explicacao": "A dama vai para b4: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "explicacao": "A dama vai para b4 e dá xeque. O rei em c4 não tem para onde ir: todas as casas ao redor estão atacadas pela dama, pelo peão, pela torre e pelo cavalo; o rei não pode capturar a dama porque ela está protegida pelo peão em a5. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -869,7 +869,7 @@
    ],
    "rating": 580,
    "dica": "Confere todos os xeques possíveis. Em qual deles o rei não escapa?",
-   "explicacao": "A dama vai para e3: xeque sem fuga, sem bloqueio e sem captura. Isso é mate em 1 lance!",
+   "explicacao": "A dama vai para e3 e dá xeque. O rei em d2 não tem para onde ir: c2 e c3 estão ocupadas por peças dele; c1, d1, d3 e e2 estão atacadas pela dama e pela torre; o rei não pode capturar a dama porque ela está protegida pela torre em e1. Nada bloqueia o xeque nem captura quem o dá: é xeque-mate!",
    "enunciado": "Dá mate em 1 lance."
   },
   {
@@ -888,7 +888,7 @@
    ],
    "rating": 490,
    "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
-   "explicacao": "O rei foge para g5, uma casa que nenhuma peça inimiga ataca. Foi uma fuga!",
+   "explicacao": "O rei foge para g5, uma casa que nenhuma peça inimiga ataca.",
    "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
   },
   {
@@ -906,7 +906,7 @@
    ],
    "rating": 490,
    "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
-   "explicacao": "O rei foge para g7, uma casa que nenhuma peça inimiga ataca. Foi uma fuga!",
+   "explicacao": "O rei foge para g7, uma casa que nenhuma peça inimiga ataca.",
    "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
   },
   {
@@ -923,7 +923,7 @@
    ],
    "rating": 500,
    "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
-   "explicacao": "O rei foge para d3, uma casa que nenhuma peça inimiga ataca. Foi uma fuga!",
+   "explicacao": "O rei foge para d3, uma casa que nenhuma peça inimiga ataca.",
    "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
   },
   {
@@ -937,7 +937,7 @@
    ],
    "rating": 530,
    "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
-   "explicacao": "O rei foge para e7, uma casa que nenhuma peça inimiga ataca. Foi uma fuga!",
+   "explicacao": "O rei foge para e7, uma casa que nenhuma peça inimiga ataca.",
    "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
   },
   {
@@ -951,7 +951,7 @@
    ],
    "rating": 560,
    "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
-   "explicacao": "Bxa8 captura a peça que dava xeque. Resolver o xeque capturando ainda ganha material!",
+   "explicacao": "Bxa8 captura a peça que dava xeque e resolve a ameaça.",
    "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
   },
   {
@@ -965,7 +965,7 @@
    ],
    "rating": 570,
    "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
-   "explicacao": "Rxe7 captura a peça que dava xeque. Resolver o xeque capturando ainda ganha material!",
+   "explicacao": "Rxe7 captura a peça que dava xeque e resolve a ameaça.",
    "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
   },
   {
@@ -979,7 +979,7 @@
    ],
    "rating": 570,
    "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
-   "explicacao": "Nxd4 captura a peça que dava xeque. Resolver o xeque capturando ainda ganha material!",
+   "explicacao": "Nxd4 captura a peça que dava xeque e resolve a ameaça.",
    "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
   },
   {
@@ -993,7 +993,7 @@
    ],
    "rating": 570,
    "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
-   "explicacao": "Qxc5 captura a peça que dava xeque. Resolver o xeque capturando ainda ganha material!",
+   "explicacao": "Qxc5 captura a peça que dava xeque e resolve a ameaça.",
    "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
   },
   {
@@ -1007,7 +1007,7 @@
    ],
    "rating": 570,
    "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
-   "explicacao": "Bxc1 captura a peça que dava xeque. Resolver o xeque capturando ainda ganha material!",
+   "explicacao": "Bxc1 captura a peça que dava xeque e resolve a ameaça.",
    "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
   },
   {
@@ -1021,7 +1021,7 @@
    ],
    "rating": 590,
    "dica": "Tu está em xeque! As saídas são: mover o rei, bloquear o caminho ou capturar a peça que dá o xeque.",
-   "explicacao": "fxe3 captura a peça que dava xeque. Resolver o xeque capturando ainda ganha material!",
+   "explicacao": "fxe3 captura a peça que dava xeque e resolve a ameaça.",
    "enunciado": "Teu rei está em xeque! Escolhe o melhor jeito de sair."
   }
  ]

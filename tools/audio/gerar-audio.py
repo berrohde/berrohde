@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Gera os áudios dos professores (voz neural Piper, pt-BR) em public/audio.
 
-Uso: python3 tools/audio/gerar-audio.py <falas.jsonl> <pasta-com-modelos-piper>
-- falas.jsonl: uma lista JSON [{"p":"torre","t":"texto"}] por linha (capturada do app pelo gancho window.__falas)
+Uso: npm run audio:gerar   (ou: python3 tools/audio/gerar-audio.py <falas.json> <pasta-com-modelos-piper>)
+- falas.json: lista JSON [{"p":"torre","t":"texto"}] gerada por tools/audio/enumerar-falas.ts (todas as falas do app)
 - modelos: precisa de pt_BR-faber-medium.onnx (+ .json)  (https://huggingface.co/rhasspy/piper-voices)
 A chave do arquivo é o mesmo hash FNV-1a de src/features/audio/voz.ts (chaveFala).
 """
@@ -33,6 +33,14 @@ def main():
         if linha:
             for f in json.loads(linha):
                 unicas[(f['p'], f['t'])] = 1
+    # o app só toca o que está no índice: apaga áudios de falas que não existem mais
+    validas = {chave(p, t) for (p, t) in unicas}
+    for prof in ('torre', 'fischer'):
+        pasta = f'public/audio/{prof}'
+        if os.path.isdir(pasta):
+            for nome in os.listdir(pasta):
+                if nome.endswith('.ogg') and nome[:-4] not in validas:
+                    os.remove(os.path.join(pasta, nome))
     out = 'public/audio'
     indice = []
     from piper import SynthesisConfig
@@ -48,7 +56,7 @@ def main():
             with wave.open(tmp.name, 'wb') as w:
                 voz.synthesize_wav(t, w, syn_config=SynthesisConfig(length_scale=cfg['length']))
             filtro = f"asetrate={int(sr*cfg['tom'])},aresample=22050,atempo={1/cfg['tom']:.4f}" if cfg['tom'] != 1.0 else 'anull'
-            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', tmp.name, '-af', filtro, '-ac', '1', '-c:a', 'libopus', '-b:a', '28k', destino], check=True)
+            subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', tmp.name, '-af', filtro, '-ac', '1', '-c:a', 'libopus', '-b:a', '24k', destino], check=True)
     json.dump(sorted(set(indice)), open(f'{out}/index.json', 'w'))
     print(len(unicas), 'falas;', sum(os.path.getsize(os.path.join(d, f)) for d, _, fs in os.walk(out) for f in fs) // 1024, 'KB')
 

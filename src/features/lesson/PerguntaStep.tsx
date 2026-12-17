@@ -5,6 +5,7 @@ import { Fala } from '../characters/Fala'
 import { sons } from '../audio/sons'
 import type { PassoPergunta, Expressao } from '../content/schema'
 import type { ProfessorId } from '../characters/characters'
+import { falaPerguntaErro } from '../audio/falas'
 
 const norm = (s: string) => s.replace(/[+#!?]/g, '')
 
@@ -70,8 +71,7 @@ export function PerguntaStep({ passo, professor, aoErrar, aoContinuar, bloqueado
       setTremer(true)
       timer.current = setTimeout(() => setTremer(false), 450)
       const esp = passo.errosEspecificos?.find((e) => norm(e.lance) === norm(san) || e.lance === uci)
-      const base = esp ? esp.texto : `${passo.feedback.erro} ${passo.erroComum}`
-      dizer(n >= 2 ? `${base} (A seta verde mostra o caminho.)` : base, 'triste', 'errado')
+      dizer(falaPerguntaErro(esp?.texto, passo.feedback.erro, passo.erroComum, n >= 2), 'triste', 'errado')
       return false
     }
     sons.acerto()

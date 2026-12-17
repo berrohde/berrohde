@@ -10,6 +10,7 @@ import { useStore } from '../progress/store'
 import { aulaLiberada } from '../trail/trilha'
 import { sons } from '../audio/sons'
 import { parar } from '../audio/voz'
+import { FALA } from '../audio/falas'
 import { ProblemSession } from '../problems/ProblemSession'
 import { PerguntaStep } from './PerguntaStep'
 import { AnimarStep } from './AnimarStep'
@@ -165,7 +166,7 @@ function Aula({ idAula, nav }: { idAula: string; nav: ReturnType<typeof useNavig
 
       {atual.tipo === 'passo' && atual.passo.tipo === 'posicao' && (
         <div className="stage" key={idx}>
-          <Fala professor={prof} texto={atual.passo.texto ?? 'Olha essa posição.'} expressao={atual.passo.expressao} />
+          <Fala professor={prof} texto={atual.passo.texto ?? FALA.posicaoPadrao} expressao={atual.passo.expressao} />
           <Board fen={atual.passo.fen} orientacao={atual.passo.orientacao} setas={atual.passo.setas} casas={atual.passo.casas} />
           <div style={{ flex: 1 }} />
           <div className="footer" style={{ position: 'static', background: 'none' }}>
@@ -236,7 +237,7 @@ function ProblemasDaAula(props: {
   if (intro) {
     return (
       <div className="stage">
-        <Fala professor={props.professor} texto={'Hora de praticar! Resolve os problemas sozinho. Errar faz parte.'} expressao="feliz" />
+        <Fala professor={props.professor} texto={FALA.praticar} expressao="feliz" />
         <div style={{ flex: 1 }} />
         <div className="footer" style={{ position: 'static', background: 'none' }}>
           <button className="btn block" onClick={() => setIntro(false)}>Bora!</button>

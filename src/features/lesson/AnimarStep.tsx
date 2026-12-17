@@ -5,6 +5,7 @@ import { Fala } from '../characters/Fala'
 import { sons } from '../audio/sons'
 import type { Seta, Destaque, Expressao } from '../content/schema'
 import type { ProfessorId } from '../characters/characters'
+import { FALA } from '../audio/falas'
 
 interface Props {
   fen: string
@@ -59,7 +60,7 @@ export function AnimarStep({ fen, lances, texto, expressao, professor, setas, ca
 
   return (
     <div className="stage">
-      <Fala professor={professor} expressao={expressao ?? 'neutro'} texto={texto ?? 'Olha só o que acontece…'} />
+      <Fala professor={professor} expressao={expressao ?? 'neutro'} texto={texto ?? FALA.animarPadrao} />
       <Board fen={atual} orientacao={vez} setas={fim ? setas : undefined} casas={fim ? casas : undefined} ultimoLance={ultimo} />
       <div className="row" style={{ justifyContent: 'center' }}>
         <span className="sidebadge" aria-live="polite">

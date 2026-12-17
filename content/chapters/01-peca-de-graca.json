@@ -239,7 +239,7 @@
           "dica": "Um peão pode capturar uma dama. Qual peão ataca g4?",
           "erroComum": "Continuar desenvolvendo e esquecer de olhar o que a dama preta está fazendo. Ela está dentro do alcance de um peão!",
           "feedback": {
-            "acerto": "Sensacional! Peão captura dama. Isso pende o jogo todo.",
+            "acerto": "Sensacional! Peão captura dama. Isso muda o jogo todo.",
             "erro": "Olha o peão em h3: ele ataca g4. A dama está pendurada para um peão."
           },
           "setas": [

@@ -131,7 +131,7 @@
       "passos": [
         {
           "tipo": "fala",
-          "texto": "Todo peão tem três casas-chave: as três casas da fileira duas à frente dele. Se o teu rei chega em uma delas, o peão promove.",
+          "texto": "Todo peão tem casas-chave: se o teu rei chega em uma delas, o peão promove, não importa o que o adversário faça. Se o peão já passou da quarta fileira, são as três casas da fileira logo à frente dele. Se está mais atrás, são as três casas duas fileiras à frente.",
           "expressao": "neutro"
         },
         {

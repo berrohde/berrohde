@@ -16,7 +16,7 @@
    ],
    "rating": 760,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O rei sai de g7 e abre a linha da torre em g8, que passa a atacar a dama em g5. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O rei sai de g7 e abre a linha da torre em g8, que passa a atacar a dama em g5. O ataque vem da peça de trás: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-07",
@@ -32,7 +32,7 @@
    ],
    "rating": 790,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O peão sai de f3 e abre a linha da torre em f7, que passa a atacar a torre em f1. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O peão sai de f3 e captura o bispo e ataca a torre em d1. Ao sair, abre a linha da torre em f7, que passa a atacar a torre em f1. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-16",
@@ -45,7 +45,7 @@
    ],
    "rating": 790,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O rei sai de f1 e abre a linha da torre em a1, que passa a atacar a torre em h1. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O rei sai de f1 e abre a linha da torre em a1, que passa a atacar a torre em h1. O ataque vem da peça de trás: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-02",
@@ -58,7 +58,7 @@
    ],
    "rating": 800,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O peão sai de c5 e abre a linha da torre em c1, que passa a atacar o bispo em c6. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O peão sai de c5 e captura o peão. Ao sair, abre a linha da torre em c1, que passa a atacar o bispo em c6. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-10",
@@ -74,7 +74,7 @@
    ],
    "rating": 800,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "A dama sai de f2 e abre a linha da torre em f1, que passa a atacar o bispo em f3. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "A dama sai de f2 e captura a dama. Ao sair, abre a linha da torre em f1, que passa a atacar o bispo em f3. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-09",
@@ -87,7 +87,7 @@
    ],
    "rating": 810,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O peão sai de e5 e abre a linha da dama em e7, que passa a atacar o bispo em e4. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O peão sai de e5 e captura o bispo. Ao sair, abre a linha da dama em e7, que passa a atacar o bispo em e4. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-17",
@@ -100,7 +100,7 @@
    ],
    "rating": 810,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O peão sai de g2 e abre a linha da torre em g1, que passa a atacar a torre em g8. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O peão sai de g2 e captura o cavalo. Ao sair, abre a linha da torre em g1, que passa a atacar a torre em g8. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-03",
@@ -116,7 +116,7 @@
    ],
    "rating": 820,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O peão sai de e2 e abre a linha da dama em d1, que passa a atacar o cavalo em g4. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O peão sai de e2 e abre a linha da dama em d1, que passa a atacar o cavalo em g4. O ataque vem da peça de trás: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-12",
@@ -129,7 +129,7 @@
    ],
    "rating": 820,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O cavalo sai de c4 e abre a linha da dama em c3, que passa a atacar o bispo em c5. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O cavalo sai de c4 e captura o peão. Ao sair, abre a linha da dama em c3, que passa a atacar o bispo em c5. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-13",
@@ -145,7 +145,7 @@
    ],
    "rating": 820,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O cavalo sai de f3 e abre a linha da dama em d3, que passa a atacar o bispo em h3. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O cavalo sai de f3 e captura o peão. Ao sair, abre a linha da dama em d3, que passa a atacar o bispo em h3. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-05",
@@ -158,7 +158,7 @@
    ],
    "rating": 840,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O peão sai de h6 e abre a linha da torre em h8, que passa a atacar a torre em h1. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O peão sai de h6 e captura o bispo. Ao sair, abre a linha da torre em h8, que passa a atacar a torre em h1. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-06",
@@ -171,7 +171,7 @@
    ],
    "rating": 840,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O cavalo sai de d6 e abre a linha da dama em c7, que passa a atacar o cavalo em e5. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O cavalo sai de d6 e captura o peão. Ao sair, abre a linha da dama em c7, que passa a atacar o cavalo em e5. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-11",
@@ -184,7 +184,7 @@
    ],
    "rating": 840,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O peão sai de h7 e abre a linha da torre em h8, que passa a atacar a dama em h3. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O peão sai de h7 e captura o peão. Ao sair, abre a linha da torre em h8, que passa a atacar a dama em h3. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-14",
@@ -197,7 +197,7 @@
    ],
    "rating": 840,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O cavalo sai de d4 e abre a linha do bispo em e3, que passa a atacar o bispo em c5. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O cavalo sai de d4 e captura o cavalo e ataca a dama em d8. Ao sair, abre a linha do bispo em e3, que passa a atacar o bispo em c5. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-18",
@@ -210,7 +210,7 @@
    ],
    "rating": 840,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "A torre sai de e7 e abre a linha do bispo em g5, que passa a atacar a dama em d8. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "A torre sai de e7 e captura o peão. Ao sair, abre a linha do bispo em g5, que passa a atacar a dama em d8. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-20",
@@ -226,7 +226,7 @@
    ],
    "rating": 840,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O peão sai de e5 e abre a linha da dama em e2, que passa a atacar o bispo em e7. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O peão sai de e5 e captura o peão. Ao sair, abre a linha da dama em e2, que passa a atacar o bispo em e7. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-04",
@@ -239,7 +239,7 @@
    ],
    "rating": 850,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O cavalo sai de e5 e abre a linha do bispo em f4, que passa a atacar a dama em c7. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O cavalo sai de e5 e abre a linha do bispo em f4, que passa a atacar a dama em c7. O ataque vem da peça de trás: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-19",
@@ -252,7 +252,7 @@
    ],
    "rating": 850,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O peão sai de f5 e abre a linha da torre em f8, que passa a atacar o cavalo em f3. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O peão sai de f5 e captura o bispo. Ao sair, abre a linha da torre em f8, que passa a atacar o cavalo em f3. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-01",
@@ -266,7 +266,7 @@
    ],
    "rating": 860,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O cavalo sai de f3 e abre a linha da dama em d1, que passa a atacar o bispo em g4. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O cavalo sai de f3 e captura o cavalo. Ao sair, abre a linha da dama em d1, que passa a atacar o bispo em g4. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-descoberto-08",
@@ -280,7 +280,7 @@
    ],
    "rating": 870,
    "dica": "Tem uma peça tua na frente de outra de longo alcance. Se a da frente sair com ameaça, a de trás ataca também.",
-   "explicacao": "O peão sai de d4 e abre a linha da dama em d1, que passa a atacar o cavalo em d5. São duas ameaças de uma vez: ataque descoberto!"
+   "explicacao": "O peão sai de d4 e captura o peão. Ao sair, abre a linha da dama em d1, que passa a atacar o cavalo em d5. São duas ameaças de uma vez: é um ataque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-06",
@@ -293,7 +293,7 @@
    ],
    "rating": 780,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o cavalo para b5, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O cavalo sai de c3 e captura o peão e ataca a torre em a7, e isso abre a linha do bispo em b4, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-05",
@@ -306,7 +306,7 @@
    ],
    "rating": 790,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o peão para b4, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O peão sai de c5 e captura o peão e ataca o peão em a3, e isso abre a linha da torre em c8, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-10",
@@ -322,7 +322,7 @@
    ],
    "rating": 790,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o peão para f3, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O peão sai de f4 e ataca a torre em e2, e isso abre a linha da dama em c7, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-01",
@@ -335,7 +335,7 @@
    ],
    "rating": 800,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o bispo para d4, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O bispo sai de e3 e ataca a torre em e5, e isso abre a linha da dama em f3, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-03",
@@ -348,7 +348,7 @@
    ],
    "rating": 800,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o bispo para e6, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O bispo sai de f5, e isso abre a linha da dama em f4, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-07",
@@ -361,7 +361,7 @@
    ],
    "rating": 800,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o cavalo para f7, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O cavalo sai de h6 e captura o peão e ataca a dama em d8, e isso abre a linha da dama em h1, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-04",
@@ -374,7 +374,7 @@
    ],
    "rating": 810,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o peão para e5, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O peão sai de d4 e captura a dama, e isso abre a linha da torre em d1, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-14",
@@ -387,7 +387,7 @@
    ],
    "rating": 820,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover a torre para g3, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "A torre sai de g2 e ataca o peão em e3 e a dama em h3, e isso abre a linha da dama em d5, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-11",
@@ -400,7 +400,7 @@
    ],
    "rating": 830,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o cavalo para d8, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O cavalo sai de f7, e isso abre a linha da dama em f4, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-02",
@@ -413,7 +413,7 @@
    ],
    "rating": 840,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o cavalo para e8, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O cavalo sai de d6 e ataca o peão em g7, e isso abre a linha do bispo em f4, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-08",
@@ -426,7 +426,7 @@
    ],
    "rating": 840,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o cavalo para d3, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O cavalo sai de f2 e ataca a dama em e1, e isso abre a linha do bispo em e3, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-09",
@@ -439,7 +439,7 @@
    ],
    "rating": 840,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o peão para f6, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O peão sai de g5 e captura o cavalo e ataca o bispo em e7, e isso abre a linha da torre em g1, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-12",
@@ -453,7 +453,7 @@
    ],
    "rating": 840,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o cavalo para c4, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O cavalo sai de e3 e ataca o peão em b2, e isso abre a linha da torre em e8, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-descoberto-13",
@@ -467,7 +467,7 @@
    ],
    "rating": 840,
    "dica": "Move uma peça que está na frente de outra tua: a de trás dá xeque. E a que se moveu pode fazer outra coisa!",
-   "explicacao": "Ao mover o cavalo para c8, tu libera a linha de outra peça que dá xeque ao rei. O adversário precisa responder ao xeque, e a peça que se moveu ainda faz outra ameaça. Isso é um xeque descoberto!"
+   "explicacao": "O cavalo sai de d6 e ataca a torre em a7 e o cavalo em e7, e isso abre a linha do bispo em f4, que dá xeque. O adversário precisa responder ao xeque. É um xeque descoberto!"
   },
   {
    "id": "c5-xeque-duplo-01",
@@ -480,7 +480,7 @@
    ],
    "rating": 820,
    "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
-   "explicacao": "Rd5+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+   "explicacao": "Rd5+ dá dois xeques ao mesmo tempo: o da peça que se moveu e o da peça que ficou com a linha aberta. Não dá para bloquear dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
   },
   {
    "id": "c5-xeque-duplo-04",
@@ -493,7 +493,7 @@
    ],
    "rating": 820,
    "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
-   "explicacao": "Rexe7+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+   "explicacao": "Rexe7+ dá dois xeques ao mesmo tempo: o da peça que se moveu e o da peça que ficou com a linha aberta. Não dá para bloquear dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
   },
   {
    "id": "c5-xeque-duplo-07",
@@ -506,7 +506,7 @@
    ],
    "rating": 820,
    "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
-   "explicacao": "Rxd5+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+   "explicacao": "Rxd5+ dá dois xeques ao mesmo tempo: o da peça que se moveu e o da peça que ficou com a linha aberta. Não dá para bloquear dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
   },
   {
    "id": "c5-xeque-duplo-08",
@@ -519,7 +519,7 @@
    ],
    "rating": 830,
    "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
-   "explicacao": "Bxd3+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+   "explicacao": "Bxd3+ dá dois xeques ao mesmo tempo: o da peça que se moveu e o da peça que ficou com a linha aberta. Não dá para bloquear dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
   },
   {
    "id": "c5-xeque-duplo-05",
@@ -532,7 +532,7 @@
    ],
    "rating": 850,
    "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
-   "explicacao": "Rxf8+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+   "explicacao": "Rxf8+ dá dois xeques ao mesmo tempo: o da peça que se moveu e o da peça que ficou com a linha aberta. Não dá para bloquear dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
   },
   {
    "id": "c5-xeque-duplo-02",
@@ -545,7 +545,7 @@
    ],
    "rating": 880,
    "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
-   "explicacao": "Ne3+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+   "explicacao": "Ne3+ dá dois xeques ao mesmo tempo: o da peça que se moveu e o da peça que ficou com a linha aberta. Não dá para bloquear dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
   },
   {
    "id": "c5-xeque-duplo-03",
@@ -562,7 +562,7 @@
    ],
    "rating": 880,
    "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
-   "explicacao": "Nf6+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+   "explicacao": "Nf6+ dá dois xeques ao mesmo tempo: o da peça que se moveu e o da peça que ficou com a linha aberta. Não dá para bloquear dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
   },
   {
    "id": "c5-xeque-duplo-06",
@@ -576,7 +576,7 @@
    ],
    "rating": 900,
    "dica": "Procura um lance que faça duas peças darem xeque ao mesmo tempo.",
-   "explicacao": "Nxe6+ abre a linha de uma peça e a peça que se moveu também dá xeque. Dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
+   "explicacao": "Nxe6+ dá dois xeques ao mesmo tempo: o da peça que se moveu e o da peça que ficou com a linha aberta. Não dá para bloquear dois xeques de uma vez: o rei é obrigado a se mover. É um xeque duplo!"
   }
  ]
 }
